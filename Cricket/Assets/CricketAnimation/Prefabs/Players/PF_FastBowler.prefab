@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_Name: PF_FastBowler
+  m_Component:
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+--- !u!95 &9500000
+Animator:
+  m_GameObject: {fileID: 100000}
+  m_Controller: {fileID: 9100000, guid: 42d8b5e30f7b60d3f08fd95d63aa5df4, type: 2}
+  m_ApplyRootMotion: 0

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_Name: PF_CricketBat
+  m_Component:
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_GameObject: {fileID: 100000}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+--- !u!65 &6500000
+BoxCollider:
+  m_GameObject: {fileID: 100000}
+  m_Center: {x: 0, y: -0.56, z: 0}
+  m_Size: {x: 0.108, y: 0.56, z: 0.045}

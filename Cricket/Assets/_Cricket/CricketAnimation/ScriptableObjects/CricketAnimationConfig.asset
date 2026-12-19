@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5664e7090b72f264b8565cc088cafe7a, type: 3}
+  m_Name: CricketAnimationConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CricketGame.Animation.CricketAnimationConfig
+  battingController: {fileID: 9100000, guid: b5a738dbf563eeb498ac0bc48db2829a, type: 2}
+  bowlingController: {fileID: 9100000, guid: e20d77ac2ded4de4cbad3ad1c542e2f2, type: 2}
+  fieldingController: {fileID: 9100000, guid: 939c5d0903c4ad24f80bab2e3a781fad, type: 2}
+  wicketkeeperController: {fileID: 9100000, guid: 0d17ca76980773b4ca91445dd2e456fc, type: 2}
+  runningController: {fileID: 9100000, guid: 6897f1a85fec8cb44b9aa883625c0dda, type: 2}
+  celebrationController: {fileID: 9100000, guid: 59bedfd9d4a6a974f8df3ae46979c205, type: 2}
+  umpireController: {fileID: 9100000, guid: ea413b17cb23bf84ba28291e71cb02c6, type: 2}
+  batPrefab: {fileID: 0}
+  redBallPrefab: {fileID: 0}
+  whiteBallPrefab: {fileID: 0}
+  tennisBallPrefab: {fileID: 0}
+  stumpsPrefab: {fileID: 0}
+  armIkMaxStretch: 1.05
+  legIkMaxStretch: 1.05
+  footIkWeight: 1
+  headLookAtWeight: 1
+  batGripIkWeight: 1
+  batContactLeadTime: 0.03
+  releaseToFollowThrough: 0.12
+  defaultCrossFade: 0.15
+  shotCrossFade: 0.1
+  runSpeedScale: 1
+  bowlingRunUpSpeedScale: 1
+  showDebugOverlay: 1
+  showIkTargets: 1
+  showBallPrediction: 1

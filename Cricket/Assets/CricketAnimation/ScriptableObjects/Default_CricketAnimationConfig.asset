@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_Name: Default_CricketAnimationConfig
+  m_EditorClassIdentifier: 
+  m_Script: {fileID: 11500000, guid: 978d69c2f477ba814e08ee1a92676bcf, type: 3}
+  defaultCrossFadeDuration: 0.15
+  fastReactionCrossFade: 0.08
+  idleReturnCrossFade: 0.22
+  walkSpeed: 1.6
+  jogSpeed: 3.8
+  runBetweenWicketsSpeed: 6.2
+  sprintSpeed: 7.8
+  turnSmoothTime: 0.12
+  headLookAtWeight: 0.85
+  batGripIKWeight: 1
+  catchHandIKWeight: 0.9
+  footGroundIKWeight: 0.8
+  defaultBatImpactNormalizedTime: 0.52
+  defaultBallReleaseNormalizedTime: 0.64
+  defaultCatchContactNormalizedTime: 0.45
+  defaultThrowReleaseNormalizedTime: 0.6
+  registeredClips: []

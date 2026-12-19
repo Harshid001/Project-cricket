@@ -1,0 +1,56 @@
+{
+ "total_entries": 642,
+ "unique_hex": 557,
+ "by_category": {
+  "D. Stadium & Environment": 235,
+  "C. Player Models": 139,
+  "B. Cricket Equipment": 98,
+  "E. Game UI": 71,
+  "A. Cricket Ground": 65,
+  "F. Visual Effects": 34
+ },
+ "by_section": {
+  "1. Ground Palette": 39,
+  "2. Pitch Palette": 24,
+  "3. Player Palette": 138,
+  "4. Equipment Palette": 97,
+  "5. Stadium Palette": 103,
+  "6. UI Palette": 62,
+  "7. Environment Palette": 132,
+  "8. Effects Palette": 24,
+  "Not part of visible palette": 23
+ },
+ "by_origin": {
+  "C# literal": 263,
+  "Material asset": 130,
+  "Texture sample": 88,
+  "Texture seed": 55,
+  "Serialized YAML": 48,
+  "glTF factor": 39,
+  "Shader": 17,
+  "Derived": 2
+ },
+ "by_status": {
+  "Active (main scene)": 243,
+  "Runtime / dynamic": 196,
+  "CricketAnimation asset pack": 77,
+  "Prototype scene": 12,
+  "Superseded / unreferenced": 101,
+  "Editor-only / template": 8,
+  "Non-visual data": 5
+ },
+ "materials_total": 219,
+ "material_color_rows": 465,
+ "materials_unreferenced": 96,
+ "textures_total": 47,
+ "textures_albedo": 29,
+ "textures_technical": 18,
+ "glb_total": 34,
+ "glb_pack": 25,
+ "glb_root_snapshots": 9,
+ "cs_literals": 505,
+ "duplicate_groups": 56,
+ "duplicate_entries": 141,
+ "screenshots": 29,
+ "cs_files_with_colors": 39
+}

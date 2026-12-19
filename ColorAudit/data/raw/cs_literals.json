@@ -1,0 +1,7387 @@
+[
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 255,
+  "kind": "Color",
+  "text": "new Color(0.06f, 0.13f, 0.34f)",
+  "rgba": [
+   0.06,
+   0.13,
+   0.34,
+   1.0
+  ],
+  "hex": "#0F2157",
+  "hdr": false,
+  "statement": "new Color(0.06f, 0.13f, 0.34f), new Color(0.55f, 0.08f, 0.10f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 255,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.08f, 0.10f)",
+  "rgba": [
+   0.55,
+   0.08,
+   0.1,
+   1.0
+  ],
+  "hex": "#8C141A",
+  "hdr": false,
+  "statement": "new Color(0.06f, 0.13f, 0.34f), new Color(0.55f, 0.08f, 0.10f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 256,
+  "kind": "Color",
+  "text": "new Color(0.04f, 0.30f, 0.16f)",
+  "rgba": [
+   0.04,
+   0.3,
+   0.16,
+   1.0
+  ],
+  "hex": "#0A4D29",
+  "hdr": false,
+  "statement": "new Color(0.04f, 0.30f, 0.16f), new Color(0.85f, 0.66f, 0.05f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 256,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.66f, 0.05f)",
+  "rgba": [
+   0.85,
+   0.66,
+   0.05,
+   1.0
+  ],
+  "hex": "#D9A80D",
+  "hdr": false,
+  "statement": "new Color(0.04f, 0.30f, 0.16f), new Color(0.85f, 0.66f, 0.05f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 264,
+  "kind": "Color",
+  "text": "new Color(0.93f, 0.93f, 0.94f)",
+  "rgba": [
+   0.93,
+   0.93,
+   0.94,
+   1.0
+  ],
+  "hex": "#EDEDF0",
+  "hdr": false,
+  "statement": "Color bandColor = new Color(0.93f, 0.93f, 0.94f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 280,
+  "kind": "Color",
+  "text": "new Color(0.90f, 0.90f, 0.88f)",
+  "rgba": [
+   0.9,
+   0.9,
+   0.88,
+   1.0
+  ],
+  "hex": "#E6E6E0",
+  "hdr": false,
+  "statement": "Color white = new Color(0.90f, 0.90f, 0.88f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 281,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.10f, 0.12f)",
+  "rgba": [
+   0.62,
+   0.1,
+   0.12,
+   1.0
+  ],
+  "hex": "#9E1A1F",
+  "hdr": false,
+  "statement": "Color red = new Color(0.62f, 0.10f, 0.12f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 385,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.24f, 0.36f)",
+  "rgba": [
+   0.12,
+   0.24,
+   0.36,
+   1.0
+  ],
+  "hex": "#1F3D5C",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdBlue.mat\", new Color(0.12f, 0.24f, 0.36f), 0.02f, 0.3f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 386,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.38f, 0.12f)",
+  "rgba": [
+   0.55,
+   0.38,
+   0.12,
+   1.0
+  ],
+  "hex": "#8C611F",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdYellow.mat\", new Color(0.55f, 0.38f, 0.12f), 0.02f, 0.3f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 387,
+  "kind": "Color",
+  "text": "new Color(0.43f, 0.15f, 0.15f)",
+  "rgba": [
+   0.43,
+   0.15,
+   0.15,
+   1.0
+  ],
+  "hex": "#6E2626",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdRed.mat\", new Color(0.43f, 0.15f, 0.15f), 0.02f, 0.3f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 388,
+  "kind": "Color",
+  "text": "new Color(0.58f, 0.55f, 0.48f)",
+  "rgba": [
+   0.58,
+   0.55,
+   0.48,
+   1.0
+  ],
+  "hex": "#948C7A",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdWhite.mat\", new Color(0.58f, 0.55f, 0.48f), 0f, 0.32f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 389,
+  "kind": "Color",
+  "text": "new Color(0.16f, 0.32f, 0.20f)",
+  "rgba": [
+   0.16,
+   0.32,
+   0.2,
+   1.0
+  ],
+  "hex": "#295233",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdGreen.mat\", new Color(0.16f, 0.32f, 0.20f), 0.02f, 0.3f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 390,
+  "kind": "Color",
+  "text": "new Color(0.52f, 0.30f, 0.09f)",
+  "rgba": [
+   0.52,
+   0.3,
+   0.09,
+   1.0
+  ],
+  "hex": "#854D17",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdOrange.mat\", new Color(0.52f, 0.30f, 0.09f), 0.02f, 0.3f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 391,
+  "kind": "Color",
+  "text": "new Color(0.28f, 0.16f, 0.36f)",
+  "rgba": [
+   0.28,
+   0.16,
+   0.36,
+   1.0
+  ],
+  "hex": "#47295C",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdPurple.mat\", new Color(0.28f, 0.16f, 0.36f), 0.02f, 0.3f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 392,
+  "kind": "Color",
+  "text": "new Color(0.09f, 0.34f, 0.36f)",
+  "rgba": [
+   0.09,
+   0.34,
+   0.36,
+   1.0
+  ],
+  "hex": "#17575C",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"CrowdTeal.mat\", new Color(0.09f, 0.34f, 0.36f), 0.02f, 0.3f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 397,
+  "kind": "Color",
+  "text": "new Color(0.83f, 0.82f, 0.75f)",
+  "rgba": [
+   0.83,
+   0.82,
+   0.75,
+   1.0
+  ],
+  "hex": "#D4D1BF",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerWhites.mat\", new Color(0.83f, 0.82f, 0.75f), 0f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 398,
+  "kind": "Color",
+  "text": "new Color(0.09f, 0.20f, 0.23f)",
+  "rgba": [
+   0.09,
+   0.2,
+   0.23,
+   1.0
+  ],
+  "hex": "#17333B",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerTrim.mat\", new Color(0.09f, 0.20f, 0.23f), 0f, 0.18f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 399,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.69f, 0.61f)",
+  "rgba": [
+   0.72,
+   0.69,
+   0.61,
+   1.0
+  ],
+  "hex": "#B8B09C",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerPads.mat\", new Color(0.72f, 0.69f, 0.61f), 0f, 0.26f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 400,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.29f, 0.19f)",
+  "rgba": [
+   0.48,
+   0.29,
+   0.19,
+   1.0
+  ],
+  "hex": "#7A4A30",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerSkin.mat\", new Color(0.48f, 0.29f, 0.19f), 0f, 0.29f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 401,
+  "kind": "Color",
+  "text": "new Color(0.035f, 0.065f, 0.075f)",
+  "rgba": [
+   0.035,
+   0.065,
+   0.075,
+   1.0
+  ],
+  "hex": "#091113",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerHelmet.mat\", new Color(0.035f, 0.065f, 0.075f), 0.08f, 0.45f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 402,
+  "kind": "Color",
+  "text": "new Color(0.69f, 0.72f, 0.67f)",
+  "rgba": [
+   0.69,
+   0.72,
+   0.67,
+   1.0
+  ],
+  "hex": "#B0B8AB",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerDetail.mat\", new Color(0.69f, 0.72f, 0.67f), 0f, 0.22f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 403,
+  "kind": "Color",
+  "text": "new Color(0.16f, 0.30f, 0.30f)",
+  "rgba": [
+   0.16,
+   0.3,
+   0.3,
+   1.0
+  ],
+  "hex": "#294D4D",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"PlayerAccent.mat\", new Color(0.16f, 0.30f, 0.30f), 0f, 0.16f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 404,
+  "kind": "Color",
+  "text": "new Color(0.60f, 0.40f, 0.20f)",
+  "rgba": [
+   0.6,
+   0.4,
+   0.2,
+   1.0
+  ],
+  "hex": "#996633",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"BatWillow.mat\", new Color(0.60f, 0.40f, 0.20f), 0f, 0.22f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 405,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.20f, 0.19f)",
+  "rgba": [
+   0.12,
+   0.2,
+   0.19,
+   1.0
+  ],
+  "hex": "#1F3330",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"BatGrip.mat\", new Color(0.12f, 0.20f, 0.19f), 0f, 0.18f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 406,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.035f, 0.045f)",
+  "rgba": [
+   0.48,
+   0.035,
+   0.045,
+   1.0
+  ],
+  "hex": "#7A090B",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"SeamRed.mat\", new Color(0.48f, 0.035f, 0.045f), 0f, 0.12f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 407,
+  "kind": "Color",
+  "text": "new Color(0.28f, 0.34f, 0.37f)",
+  "rgba": [
+   0.28,
+   0.34,
+   0.37,
+   1.0
+  ],
+  "hex": "#47575E",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"RoofMetal.mat\", new Color(0.28f, 0.34f, 0.37f), 0.72f, 0.42f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 408,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.25f, 0.27f)",
+  "rgba": [
+   0.2,
+   0.25,
+   0.27,
+   1.0
+  ],
+  "hex": "#334045",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"RoofTruss.mat\", new Color(0.20f, 0.25f, 0.27f), 0.72f, 0.36f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 409,
+  "kind": "Color",
+  "text": "new Color(0.91f, 0.91f, 0.88f)",
+  "rgba": [
+   0.91,
+   0.91,
+   0.88,
+   1.0
+  ],
+  "hex": "#E8E8E0",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"SightscreenMat.mat\", new Color(0.91f, 0.91f, 0.88f), 0f, 0.30f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 521,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.76f, 0.93f)",
+  "rgba": [
+   0.62,
+   0.76,
+   0.93,
+   1.0
+  ],
+  "hex": "#9EC2ED",
+  "hdr": false,
+  "statement": "if (sky.HasProperty(\"_SkyTint\")) sky.SetColor(\"_SkyTint\", new Color(0.62f, 0.76f, 0.93f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 522,
+  "kind": "Color",
+  "text": "new Color(0.30f, 0.33f, 0.26f)",
+  "rgba": [
+   0.3,
+   0.33,
+   0.26,
+   1.0
+  ],
+  "hex": "#4D5442",
+  "hdr": false,
+  "statement": "if (sky.HasProperty(\"_GroundColor\")) sky.SetColor(\"_GroundColor\", new Color(0.30f, 0.33f, 0.26f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 530,
+  "kind": "Color",
+  "text": "new Color(0.50f, 0.65f, 0.85f)",
+  "rgba": [
+   0.5,
+   0.65,
+   0.85,
+   1.0
+  ],
+  "hex": "#80A6D9",
+  "hdr": false,
+  "statement": "RenderSettings.ambientSkyColor = new Color(0.50f, 0.65f, 0.85f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 531,
+  "kind": "Color",
+  "text": "new Color(0.36f, 0.43f, 0.30f)",
+  "rgba": [
+   0.36,
+   0.43,
+   0.3,
+   1.0
+  ],
+  "hex": "#5C6E4D",
+  "hdr": false,
+  "statement": "RenderSettings.ambientEquatorColor = new Color(0.36f, 0.43f, 0.30f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 532,
+  "kind": "Color",
+  "text": "new Color(0.22f, 0.24f, 0.16f)",
+  "rgba": [
+   0.22,
+   0.24,
+   0.16,
+   1.0
+  ],
+  "hex": "#383D29",
+  "hdr": false,
+  "statement": "RenderSettings.ambientGroundColor = new Color(0.22f, 0.24f, 0.16f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 536,
+  "kind": "Color",
+  "text": "new Color(0.66f, 0.76f, 0.85f)",
+  "rgba": [
+   0.66,
+   0.76,
+   0.85,
+   1.0
+  ],
+  "hex": "#A8C2D9",
+  "hdr": false,
+  "statement": "RenderSettings.fogColor = new Color(0.66f, 0.76f, 0.85f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 549,
+  "kind": "Color",
+  "text": "new Color(0.53f, 0.70f, 0.86f)",
+  "rgba": [
+   0.53,
+   0.7,
+   0.86,
+   1.0
+  ],
+  "hex": "#87B3DB",
+  "hdr": false,
+  "statement": "camera.backgroundColor = new Color(0.53f, 0.70f, 0.86f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 579,
+  "kind": "Color",
+  "text": "new Color(1f, 0.96f, 0.88f)",
+  "rgba": [
+   1.0,
+   0.96,
+   0.88,
+   1.0
+  ],
+  "hex": "#FFF5E0",
+  "hdr": false,
+  "statement": "light.color = new Color(1f, 0.96f, 0.88f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+  "line": 750,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.25f, 0.27f)",
+  "rgba": [
+   0.2,
+   0.25,
+   0.27,
+   1.0
+  ],
+  "hex": "#334045",
+  "hdr": false,
+  "statement": "EnsureMaterial(\"RoofTruss.mat\", new Color(0.20f, 0.25f, 0.27f), 0.72f, 0.36f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketBatAttacher.cs",
+  "line": 43,
+  "kind": "Color",
+  "text": "new Color(0.94f, 0.91f, 0.86f)",
+  "rgba": [
+   0.94,
+   0.91,
+   0.86,
+   1.0
+  ],
+  "hex": "#F0E8DB",
+  "hdr": false,
+  "statement": "Material willow = LoadOrFallbackMaterial(WillowMaterialPath, new Color(0.94f, 0.91f, 0.86f), 0.2f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketBatAttacher.cs",
+  "line": 44,
+  "kind": "Color",
+  "text": "new Color(0.16f, 0.15f, 0.14f)",
+  "rgba": [
+   0.16,
+   0.15,
+   0.14,
+   1.0
+  ],
+  "hex": "#292624",
+  "hdr": false,
+  "statement": "Material gripMat = LoadOrFallbackMaterial(GripMaterialPath, new Color(0.16f, 0.15f, 0.14f), 0.32f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#176C73",
+  "rgba": null,
+  "hex": "#176C73",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#E8BC67",
+  "rgba": null,
+  "hex": "#E8BC67",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#E8BC67",
+  "rgba": null,
+  "hex": "#E8BC67",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#23383A",
+  "rgba": null,
+  "hex": "#23383A",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#123B41",
+  "rgba": null,
+  "hex": "#123B41",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#F2EBDD",
+  "rgba": null,
+  "hex": "#F2EBDD",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 29,
+  "kind": "Hex",
+  "text": "#18292A",
+  "rgba": null,
+  "hex": "#18292A",
+  "hdr": false,
+  "statement": "Hex(\"#176C73\"), Hex(\"#E8BC67\"), Hex(\"#E8BC67\"), Hex(\"#23383A\"), Hex(\"#123B41\"), Hex(\"#F2EBDD\"), Hex(\"#18292A\"), CricketUniformPattern.ShoulderBands);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#8B3343",
+  "rgba": null,
+  "hex": "#8B3343",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#E6D8C3",
+  "rgba": null,
+  "hex": "#E6D8C3",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#E6D8C3",
+  "rgba": null,
+  "hex": "#E6D8C3",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#35323A",
+  "rgba": null,
+  "hex": "#35323A",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#48202B",
+  "rgba": null,
+  "hex": "#48202B",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#F0E5D4",
+  "rgba": null,
+  "hex": "#F0E5D4",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 31,
+  "kind": "Hex",
+  "text": "#22242B",
+  "rgba": null,
+  "hex": "#22242B",
+  "hdr": false,
+  "statement": "Hex(\"#8B3343\"), Hex(\"#E6D8C3\"), Hex(\"#E6D8C3\"), Hex(\"#35323A\"), Hex(\"#48202B\"), Hex(\"#F0E5D4\"), Hex(\"#22242B\"), CricketUniformPattern.ChestHoop);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 33,
+  "kind": "Hex",
+  "text": "#8D5C3F",
+  "rgba": null,
+  "hex": "#8D5C3F",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Ayaan_Roy\", \"Ayaan Roy\", 18, CricketPlayerRole.OpeningBatsman, CricketPlayerBuild.Athletic, 1.78f, Hex(\"#8D5C3F\"), Hex(\"#20150F\"), Hex(\"#20150F\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 33,
+  "kind": "Hex",
+  "text": "#20150F",
+  "rgba": null,
+  "hex": "#20150F",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Ayaan_Roy\", \"Ayaan Roy\", 18, CricketPlayerRole.OpeningBatsman, CricketPlayerBuild.Athletic, 1.78f, Hex(\"#8D5C3F\"), Hex(\"#20150F\"), Hex(\"#20150F\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 33,
+  "kind": "Hex",
+  "text": "#20150F",
+  "rgba": null,
+  "hex": "#20150F",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Ayaan_Roy\", \"Ayaan Roy\", 18, CricketPlayerRole.OpeningBatsman, CricketPlayerBuild.Athletic, 1.78f, Hex(\"#8D5C3F\"), Hex(\"#20150F\"), Hex(\"#20150F\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 34,
+  "kind": "Hex",
+  "text": "#D0A27B",
+  "rgba": null,
+  "hex": "#D0A27B",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Tomas_Vale\", \"Tomas Vale\", 7, CricketPlayerRole.MiddleOrderBatsman, CricketPlayerBuild.Lean, 1.83f, Hex(\"#D0A27B\"), Hex(\"#563B2D\"), Hex(\"#563B2D\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 34,
+  "kind": "Hex",
+  "text": "#563B2D",
+  "rgba": null,
+  "hex": "#563B2D",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Tomas_Vale\", \"Tomas Vale\", 7, CricketPlayerRole.MiddleOrderBatsman, CricketPlayerBuild.Lean, 1.83f, Hex(\"#D0A27B\"), Hex(\"#563B2D\"), Hex(\"#563B2D\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 34,
+  "kind": "Hex",
+  "text": "#563B2D",
+  "rgba": null,
+  "hex": "#563B2D",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Tomas_Vale\", \"Tomas Vale\", 7, CricketPlayerRole.MiddleOrderBatsman, CricketPlayerBuild.Lean, 1.83f, Hex(\"#D0A27B\"), Hex(\"#563B2D\"), Hex(\"#563B2D\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 35,
+  "kind": "Hex",
+  "text": "#6B4332",
+  "rgba": null,
+  "hex": "#6B4332",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Jamil_Cruz\", \"Jamil Cruz\", 44, CricketPlayerRole.PowerHitter, CricketPlayerBuild.Powerful, 1.86f, Hex(\"#6B4332\"), Hex(\"#17120F\"), Hex(\"#17120F\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 35,
+  "kind": "Hex",
+  "text": "#17120F",
+  "rgba": null,
+  "hex": "#17120F",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Jamil_Cruz\", \"Jamil Cruz\", 44, CricketPlayerRole.PowerHitter, CricketPlayerBuild.Powerful, 1.86f, Hex(\"#6B4332\"), Hex(\"#17120F\"), Hex(\"#17120F\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 35,
+  "kind": "Hex",
+  "text": "#17120F",
+  "rgba": null,
+  "hex": "#17120F",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Jamil_Cruz\", \"Jamil Cruz\", 44, CricketPlayerRole.PowerHitter, CricketPlayerBuild.Powerful, 1.86f, Hex(\"#6B4332\"), Hex(\"#17120F\"), Hex(\"#17120F\"), meridian, true, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 36,
+  "kind": "Hex",
+  "text": "#70472F",
+  "rgba": null,
+  "hex": "#70472F",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Kofi_Mensah\", \"Kofi Mensah\", 12, CricketPlayerRole.FastBowler, CricketPlayerBuild.Powerful, 1.94f, Hex(\"#70472F\"), Hex(\"#17120E\"), Hex(\"#17120E\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 36,
+  "kind": "Hex",
+  "text": "#17120E",
+  "rgba": null,
+  "hex": "#17120E",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Kofi_Mensah\", \"Kofi Mensah\", 12, CricketPlayerRole.FastBowler, CricketPlayerBuild.Powerful, 1.94f, Hex(\"#70472F\"), Hex(\"#17120E\"), Hex(\"#17120E\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 36,
+  "kind": "Hex",
+  "text": "#17120E",
+  "rgba": null,
+  "hex": "#17120E",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Kofi_Mensah\", \"Kofi Mensah\", 12, CricketPlayerRole.FastBowler, CricketPlayerBuild.Powerful, 1.94f, Hex(\"#70472F\"), Hex(\"#17120E\"), Hex(\"#17120E\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 37,
+  "kind": "Hex",
+  "text": "#AD7957",
+  "rgba": null,
+  "hex": "#AD7957",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Ravi_Sen\", \"Ravi Sen\", 29, CricketPlayerRole.SwingBowler, CricketPlayerBuild.Athletic, 1.82f, Hex(\"#AD7957\"), Hex(\"#211710\"), Hex(\"#211710\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 37,
+  "kind": "Hex",
+  "text": "#211710",
+  "rgba": null,
+  "hex": "#211710",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Ravi_Sen\", \"Ravi Sen\", 29, CricketPlayerRole.SwingBowler, CricketPlayerBuild.Athletic, 1.82f, Hex(\"#AD7957\"), Hex(\"#211710\"), Hex(\"#211710\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 37,
+  "kind": "Hex",
+  "text": "#211710",
+  "rgba": null,
+  "hex": "#211710",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Ravi_Sen\", \"Ravi Sen\", 29, CricketPlayerRole.SwingBowler, CricketPlayerBuild.Athletic, 1.82f, Hex(\"#AD7957\"), Hex(\"#211710\"), Hex(\"#211710\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 38,
+  "kind": "Hex",
+  "text": "#C68B67",
+  "rgba": null,
+  "hex": "#C68B67",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Mateo_Silva\", \"Mateo Silva\", 8, CricketPlayerRole.SpinBowler, CricketPlayerBuild.Lean, 1.74f, Hex(\"#C68B67\"), Hex(\"#3B2419\"), Hex(\"#3B2419\"), meridian, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 38,
+  "kind": "Hex",
+  "text": "#3B2419",
+  "rgba": null,
+  "hex": "#3B2419",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Mateo_Silva\", \"Mateo Silva\", 8, CricketPlayerRole.SpinBowler, CricketPlayerBuild.Lean, 1.74f, Hex(\"#C68B67\"), Hex(\"#3B2419\"), Hex(\"#3B2419\"), meridian, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 38,
+  "kind": "Hex",
+  "text": "#3B2419",
+  "rgba": null,
+  "hex": "#3B2419",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Mateo_Silva\", \"Mateo Silva\", 8, CricketPlayerRole.SpinBowler, CricketPlayerBuild.Lean, 1.74f, Hex(\"#C68B67\"), Hex(\"#3B2419\"), Hex(\"#3B2419\"), meridian, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 39,
+  "kind": "Hex",
+  "text": "#A97654",
+  "rgba": null,
+  "hex": "#A97654",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Dev_Nair\", \"Dev Nair\", 23, CricketPlayerRole.AllRounder, CricketPlayerBuild.Athletic, 1.79f, Hex(\"#A97654\"), Hex(\"#251A14\"), Hex(\"#251A14\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 39,
+  "kind": "Hex",
+  "text": "#251A14",
+  "rgba": null,
+  "hex": "#251A14",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Dev_Nair\", \"Dev Nair\", 23, CricketPlayerRole.AllRounder, CricketPlayerBuild.Athletic, 1.79f, Hex(\"#A97654\"), Hex(\"#251A14\"), Hex(\"#251A14\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 39,
+  "kind": "Hex",
+  "text": "#251A14",
+  "rgba": null,
+  "hex": "#251A14",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Dev_Nair\", \"Dev Nair\", 23, CricketPlayerRole.AllRounder, CricketPlayerBuild.Athletic, 1.79f, Hex(\"#A97654\"), Hex(\"#251A14\"), Hex(\"#251A14\"), redcliff, false, false);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 40,
+  "kind": "Hex",
+  "text": "#865638",
+  "rgba": null,
+  "hex": "#865638",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Elias_Okoro\", \"Elias Okoro\", 1, CricketPlayerRole.Wicketkeeper, CricketPlayerBuild.Agile, 1.76f, Hex(\"#865638\"), Hex(\"#1A120D\"), Hex(\"#1A120D\"), meridian, true, true);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 40,
+  "kind": "Hex",
+  "text": "#1A120D",
+  "rgba": null,
+  "hex": "#1A120D",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Elias_Okoro\", \"Elias Okoro\", 1, CricketPlayerRole.Wicketkeeper, CricketPlayerBuild.Agile, 1.76f, Hex(\"#865638\"), Hex(\"#1A120D\"), Hex(\"#1A120D\"), meridian, true, true);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterCatalogBuilder.cs",
+  "line": 40,
+  "kind": "Hex",
+  "text": "#1A120D",
+  "rgba": null,
+  "hex": "#1A120D",
+  "hdr": false,
+  "statement": "EnsurePlayer(\"Elias_Okoro\", \"Elias Okoro\", 1, CricketPlayerRole.Wicketkeeper, CricketPlayerBuild.Agile, 1.76f, Hex(\"#865638\"), Hex(\"#1A120D\"), Hex(\"#1A120D\"), meridian, true, true);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 101,
+  "kind": "Color",
+  "text": "new Color(0.025f, 0.045f, 0.052f)",
+  "rgba": [
+   0.025,
+   0.045,
+   0.052,
+   1.0
+  ],
+  "hex": "#060B0D",
+  "hdr": false,
+  "statement": "Material shell = EnsureMaterial(\"BattingHelmetShell.mat\", new Color(0.025f, 0.045f, 0.052f), 0.08f, 0.45f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 102,
+  "kind": "Color",
+  "text": "new Color(0.59f, 0.63f, 0.62f)",
+  "rgba": [
+   0.59,
+   0.63,
+   0.62,
+   1.0
+  ],
+  "hex": "#96A19E",
+  "hdr": false,
+  "statement": "Material metal = EnsureMaterial(\"BattingHelmetGrille.mat\", new Color(0.59f, 0.63f, 0.62f), 0.85f, 0.55f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 103,
+  "kind": "Color",
+  "text": "new Color(0.085f, 0.09f, 0.082f)",
+  "rgba": [
+   0.085,
+   0.09,
+   0.082,
+   1.0
+  ],
+  "hex": "#161715",
+  "hdr": false,
+  "statement": "Material padding = EnsureMaterial(\"BattingHelmetPadding.mat\", new Color(0.085f, 0.09f, 0.082f), 0f, 0.30f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 104,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.84f, 0.77f)",
+  "rgba": [
+   0.86,
+   0.84,
+   0.77,
+   1.0
+  ],
+  "hex": "#DBD6C4",
+  "hdr": false,
+  "statement": "Material pad = EnsureMaterial(\"BattingPadShell.mat\", new Color(0.86f, 0.84f, 0.77f), 0f, 0.26f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 105,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.94f, 0.88f)",
+  "rgba": [
+   0.95,
+   0.94,
+   0.88,
+   1.0
+  ],
+  "hex": "#F2F0E0",
+  "hdr": false,
+  "statement": "Material rib = EnsureMaterial(\"BattingPadRibs.mat\", new Color(0.95f, 0.94f, 0.88f), 0f, 0.24f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 106,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.20f, 0.20f)",
+  "rgba": [
+   0.18,
+   0.2,
+   0.2,
+   1.0
+  ],
+  "hex": "#2E3333",
+  "hdr": false,
+  "statement": "Material strap = EnsureMaterial(\"BattingPadStraps.mat\", new Color(0.18f, 0.20f, 0.20f), 0f, 0.15f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 107,
+  "kind": "Color",
+  "text": "new Color(0.89f, 0.87f, 0.80f)",
+  "rgba": [
+   0.89,
+   0.87,
+   0.8,
+   1.0
+  ],
+  "hex": "#E3DECC",
+  "hdr": false,
+  "statement": "Material glove = EnsureMaterial(\"BattingGloveShell.mat\", new Color(0.89f, 0.87f, 0.80f), 0f, 0.22f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+  "line": 108,
+  "kind": "Color",
+  "text": "new Color(0.97f, 0.95f, 0.89f)",
+  "rgba": [
+   0.97,
+   0.95,
+   0.89,
+   1.0
+  ],
+  "hex": "#F7F2E3",
+  "hdr": false,
+  "statement": "Material glovePad = EnsureMaterial(\"BattingGloveFingerPads.mat\", new Color(0.97f, 0.95f, 0.89f), 0f, 0.22f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 168,
+  "kind": "Color",
+  "text": "new Color(0.36f, 0.22f, 0.15f)",
+  "rgba": [
+   0.36,
+   0.22,
+   0.15,
+   1.0
+  ],
+  "hex": "#5C3826",
+  "hdr": false,
+  "statement": "? new Color(0.36f, 0.22f, 0.15f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 169,
+  "kind": "Color",
+  "text": "new Color(0.56f, 0.37f, 0.25f)",
+  "rgba": [
+   0.56,
+   0.37,
+   0.25,
+   1.0
+  ],
+  "hex": "#8F5E40",
+  "hdr": false,
+  "statement": ": new Color(0.56f, 0.37f, 0.25f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 171,
+  "kind": "Color",
+  "text": "new Color(0.50f, 0.15f, 0.19f)",
+  "rgba": [
+   0.5,
+   0.15,
+   0.19,
+   1.0
+  ],
+  "hex": "#802630",
+  "hdr": false,
+  "statement": "? new Color(0.50f, 0.15f, 0.19f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 172,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.38f, 0.41f)",
+  "rgba": [
+   0.08,
+   0.38,
+   0.41,
+   1.0
+  ],
+  "hex": "#146169",
+  "hdr": false,
+  "statement": ": new Color(0.08f, 0.38f, 0.41f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 174,
+  "kind": "Color",
+  "text": "new Color(0.36f, 0.12f, 0.15f)",
+  "rgba": [
+   0.36,
+   0.12,
+   0.15,
+   1.0
+  ],
+  "hex": "#5C1F26",
+  "hdr": false,
+  "statement": "? new Color(0.36f, 0.12f, 0.15f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 175,
+  "kind": "Color",
+  "text": "new Color(0.06f, 0.28f, 0.31f)",
+  "rgba": [
+   0.06,
+   0.28,
+   0.31,
+   1.0
+  ],
+  "hex": "#0F474F",
+  "hdr": false,
+  "statement": ": new Color(0.06f, 0.28f, 0.31f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 177,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.17f, 0.20f)",
+  "rgba": [
+   0.18,
+   0.17,
+   0.2,
+   1.0
+  ],
+  "hex": "#2E2B33",
+  "hdr": false,
+  "statement": "? new Color(0.18f, 0.17f, 0.20f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 178,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.19f, 0.20f)",
+  "rgba": [
+   0.12,
+   0.19,
+   0.2,
+   1.0
+  ],
+  "hex": "#1F3033",
+  "hdr": false,
+  "statement": ": new Color(0.12f, 0.19f, 0.20f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 204,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.81f, 0.78f)",
+  "rgba": [
+   0.84,
+   0.81,
+   0.78,
+   1.0
+  ],
+  "hex": "#D6CFC7",
+  "hdr": false,
+  "statement": "SetColor(mat, \"_BaseColor\", new Color(0.84f, 0.81f, 0.78f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 210,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "Color baseSkin = src != null && src.HasProperty(\"_BaseColor\") && src.GetColor(\"_BaseColor\").maxColorComponent > 0.05f && src.GetColor(\"_BaseColor\") != Color.white"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 225,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.43f, 0.38f)",
+  "rgba": [
+   0.46,
+   0.43,
+   0.38,
+   1.0
+  ],
+  "hex": "#756E61",
+  "hdr": false,
+  "statement": "SetColor(mat, \"_BaseColor\", new Color(0.46f, 0.43f, 0.38f)); // Naturally shaded inside mouth shadow"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 232,
+  "kind": "Color",
+  "text": "new Color(0.32f, 0.13f, 0.12f)",
+  "rgba": [
+   0.32,
+   0.13,
+   0.12,
+   1.0
+  ],
+  "hex": "#52211F",
+  "hdr": false,
+  "statement": "SetColor(mat, \"_BaseColor\", new Color(0.32f, 0.13f, 0.12f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 239,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.10f, 0.12f)",
+  "rgba": [
+   0.11,
+   0.1,
+   0.12,
+   1.0
+  ],
+  "hex": "#1C1A1F",
+  "hdr": false,
+  "statement": "? new Color(0.11f, 0.10f, 0.12f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 240,
+  "kind": "Color",
+  "text": "new Color(0.06f, 0.12f, 0.22f)",
+  "rgba": [
+   0.06,
+   0.12,
+   0.22,
+   1.0
+  ],
+  "hex": "#0F1F38",
+  "hdr": false,
+  "statement": ": (charName == \"Elias_Okoro\" ? new Color(0.06f, 0.12f, 0.22f) : new Color(0.05f, 0.17f, 0.19f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 240,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.17f, 0.19f)",
+  "rgba": [
+   0.05,
+   0.17,
+   0.19,
+   1.0
+  ],
+  "hex": "#0D2B30",
+  "hdr": false,
+  "statement": ": (charName == \"Elias_Okoro\" ? new Color(0.06f, 0.12f, 0.22f) : new Color(0.05f, 0.17f, 0.19f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 251,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.06f, 0.05f)",
+  "rgba": [
+   0.08,
+   0.06,
+   0.05,
+   1.0
+  ],
+  "hex": "#140F0D",
+  "hdr": false,
+  "statement": "SetColor(mat, \"_BaseColor\", new Color(0.08f, 0.06f, 0.05f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 288,
+  "kind": "Color",
+  "text": "new Color(0.10f, 0.14f, 0.18f)",
+  "rgba": [
+   0.1,
+   0.14,
+   0.18,
+   1.0
+  ],
+  "hex": "#1A242E",
+  "hdr": false,
+  "statement": "Color numCol = low.Contains(\"outline\") ? new Color(0.10f, 0.14f, 0.18f) : new Color(0.86f, 0.70f, 0.28f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 288,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.70f, 0.28f)",
+  "rgba": [
+   0.86,
+   0.7,
+   0.28,
+   1.0
+  ],
+  "hex": "#DBB347",
+  "hdr": false,
+  "statement": "Color numCol = low.Contains(\"outline\") ? new Color(0.10f, 0.14f, 0.18f) : new Color(0.86f, 0.70f, 0.28f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 295,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.34f, 0.38f)",
+  "rgba": [
+   0.08,
+   0.34,
+   0.38,
+   1.0
+  ],
+  "hex": "#145761",
+  "hdr": false,
+  "statement": "SetColor(mat, \"_BaseColor\", low.Contains(\"strap\") ? new Color(0.08f, 0.34f, 0.38f) : new Color(0.86f, 0.85f, 0.82f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 295,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.85f, 0.82f)",
+  "rgba": [
+   0.86,
+   0.85,
+   0.82,
+   1.0
+  ],
+  "hex": "#DBD9D1",
+  "hdr": false,
+  "statement": "SetColor(mat, \"_BaseColor\", low.Contains(\"strap\") ? new Color(0.08f, 0.34f, 0.38f) : new Color(0.86f, 0.85f, 0.82f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 303,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.84f, 0.82f)",
+  "rgba": [
+   0.84,
+   0.84,
+   0.82,
+   1.0
+  ],
+  "hex": "#D6D6D1",
+  "hdr": false,
+  "statement": "if (low.Contains(\"midsole\")) SetColor(mat, \"_BaseColor\", new Color(0.84f, 0.84f, 0.82f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 304,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.13f, 0.15f)",
+  "rgba": [
+   0.12,
+   0.13,
+   0.15,
+   1.0
+  ],
+  "hex": "#1F2126",
+  "hdr": false,
+  "statement": "else if (low.Contains(\"outsole\")) SetColor(mat, \"_BaseColor\", new Color(0.12f, 0.13f, 0.15f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 305,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.72f, 0.28f)",
+  "rgba": [
+   0.88,
+   0.72,
+   0.28,
+   1.0
+  ],
+  "hex": "#E0B847",
+  "hdr": false,
+  "statement": "else if (low.Contains(\"laces\")) SetColor(mat, \"_BaseColor\", new Color(0.88f, 0.72f, 0.28f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 306,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.15f, 0.17f)",
+  "rgba": [
+   0.18,
+   0.15,
+   0.17,
+   1.0
+  ],
+  "hex": "#2E262B",
+  "hdr": false,
+  "statement": "else SetColor(mat, \"_BaseColor\", charName == \"Kofi_Mensah\" ? new Color(0.18f, 0.15f, 0.17f) : new Color(0.10f, 0.20f, 0.22f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 306,
+  "kind": "Color",
+  "text": "new Color(0.10f, 0.20f, 0.22f)",
+  "rgba": [
+   0.1,
+   0.2,
+   0.22,
+   1.0
+  ],
+  "hex": "#1A3338",
+  "hdr": false,
+  "statement": "else SetColor(mat, \"_BaseColor\", charName == \"Kofi_Mensah\" ? new Color(0.18f, 0.15f, 0.17f) : new Color(0.10f, 0.20f, 0.22f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 430,
+  "kind": "Color",
+  "text": "new Color(0.60f, 0.56f, 0.54f, 1f)",
+  "rgba": [
+   0.6,
+   0.56,
+   0.54,
+   1.0
+  ],
+  "hex": "#998F8A",
+  "hdr": false,
+  "statement": "Color sclera = new Color(0.60f, 0.56f, 0.54f, 1f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 432,
+  "kind": "Color",
+  "text": "new Color(0.65f, 0.50f, 0.46f, 1f)",
+  "rgba": [
+   0.65,
+   0.5,
+   0.46,
+   1.0
+  ],
+  "hex": "#A68075",
+  "hdr": false,
+  "statement": "sclera = Color.Lerp(sclera, new Color(0.65f, 0.50f, 0.46f, 1f), edgeVein * 0.25f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 442,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.065f, 0.035f, 1f)",
+  "rgba": [
+   0.11,
+   0.065,
+   0.035,
+   1.0
+  ],
+  "hex": "#1C1109",
+  "hdr": false,
+  "statement": "Color deepBrown = new Color(0.11f, 0.065f, 0.035f, 1f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 443,
+  "kind": "Color",
+  "text": "new Color(0.32f, 0.19f, 0.09f, 1f)",
+  "rgba": [
+   0.32,
+   0.19,
+   0.09,
+   1.0
+  ],
+  "hex": "#523017",
+  "hdr": false,
+  "statement": "Color warmHazel = new Color(0.32f, 0.19f, 0.09f, 1f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 444,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.035f, 0.025f, 1f)",
+  "rgba": [
+   0.05,
+   0.035,
+   0.025,
+   1.0
+  ],
+  "hex": "#0D0906",
+  "hdr": false,
+  "statement": "Color limbalDark = new Color(0.05f, 0.035f, 0.025f, 1f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 452,
+  "kind": "Color",
+  "text": "new Color(0.015f, 0.015f, 0.02f, 1f)",
+  "rgba": [
+   0.015,
+   0.015,
+   0.02,
+   1.0
+  ],
+  "hex": "#040405",
+  "hdr": false,
+  "statement": "iris = Color.Lerp(iris, new Color(0.015f, 0.015f, 0.02f, 1f), pupilMask);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+  "line": 581,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "if (src.maxColorComponent < 0.05f || src == Color.white) return fallback;"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 79,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.84f, 0.80f)",
+  "rgba": [
+   0.85,
+   0.84,
+   0.8,
+   1.0
+  ],
+  "hex": "#D9D6CC",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingGloveShell.mat\", new Color(0.85f, 0.84f, 0.80f), 0f, 0.24f, leatherAlb, leatherNrm, new Vector2(2f, 2f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 80,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.87f, 0.83f)",
+  "rgba": [
+   0.88,
+   0.87,
+   0.83,
+   1.0
+  ],
+  "hex": "#E0DED4",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingGloveFingerPads.mat\", new Color(0.88f, 0.87f, 0.83f), 0f, 0.22f, leatherAlb, leatherNrm, new Vector2(3f, 2f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 81,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.85f, 0.81f)",
+  "rgba": [
+   0.86,
+   0.85,
+   0.81,
+   1.0
+  ],
+  "hex": "#DBD9CF",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingPadShell.mat\", new Color(0.86f, 0.85f, 0.81f), 0f, 0.26f, leatherAlb, leatherNrm, new Vector2(2f, 3f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 82,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.87f, 0.84f)",
+  "rgba": [
+   0.88,
+   0.87,
+   0.84,
+   1.0
+  ],
+  "hex": "#E0DED6",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingPadRibs.mat\", new Color(0.88f, 0.87f, 0.84f), 0f, 0.30f, leatherAlb, leatherNrm, new Vector2(2f, 3f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 83,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.24f, 0.28f)",
+  "rgba": [
+   0.08,
+   0.24,
+   0.28,
+   1.0
+  ],
+  "hex": "#143D47",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingPadStraps.mat\", new Color(0.08f, 0.24f, 0.28f), 0f, 0.20f, null, leatherNrm, new Vector2(4f, 1f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 84,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.24f, 0.27f)",
+  "rgba": [
+   0.08,
+   0.24,
+   0.27,
+   1.0
+  ],
+  "hex": "#143D45",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingHelmetShell.mat\", new Color(0.08f, 0.24f, 0.27f), 0.08f, 0.34f, null, helmetNrm, new Vector2(4f, 4f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 85,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.12f, 0.14f)",
+  "rgba": [
+   0.11,
+   0.12,
+   0.14,
+   1.0
+  ],
+  "hex": "#1C1F24",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingHelmetPadding.mat\", new Color(0.11f, 0.12f, 0.14f), 0f, 0.14f, null, helmetNrm, new Vector2(6f, 6f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 86,
+  "kind": "Color",
+  "text": "new Color(0.76f, 0.78f, 0.82f)",
+  "rgba": [
+   0.76,
+   0.78,
+   0.82,
+   1.0
+  ],
+  "hex": "#C2C7D1",
+  "hdr": false,
+  "statement": "UpdateEquipMaterial($\"{EquipFolder}/BattingHelmetGrille.mat\", new Color(0.76f, 0.78f, 0.82f), 0.86f, 0.72f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 175,
+  "kind": "Color",
+  "text": "new Color(0.58f, 0.085f, 0.075f)",
+  "rgba": [
+   0.58,
+   0.085,
+   0.075,
+   1.0
+  ],
+  "hex": "#941613",
+  "hdr": false,
+  "statement": "m.SetColor(\"_BaseColor\", new Color(0.58f, 0.085f, 0.075f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+  "line": 190,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.85f, 0.76f)",
+  "rgba": [
+   0.88,
+   0.85,
+   0.76,
+   1.0
+  ],
+  "hex": "#E0D9C2",
+  "hdr": false,
+  "statement": "m.SetColor(\"_BaseColor\", new Color(0.88f, 0.85f, 0.76f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 163,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.85f, 0.87f)",
+  "rgba": [
+   0.84,
+   0.85,
+   0.87,
+   1.0
+  ],
+  "hex": "#D6D9DE",
+  "hdr": false,
+  "statement": "\"Concrete_Albedo.png\", \"Concrete_Normal.png\", new Color(0.84f, 0.85f, 0.87f), 0f, 0.16f, 0.9f, new Vector2(12f, 12f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 165,
+  "kind": "Color",
+  "text": "new Color(0.76f, 0.78f, 0.82f)",
+  "rgba": [
+   0.76,
+   0.78,
+   0.82,
+   1.0
+  ],
+  "hex": "#C2C7D1",
+  "hdr": false,
+  "statement": "\"BrushedSteel_Albedo.png\", \"BrushedSteel_Normal.png\", new Color(0.76f, 0.78f, 0.82f), 0.78f, 0.44f, 0.7f, new Vector2(6f, 6f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 167,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.82f, 0.85f)",
+  "rgba": [
+   0.78,
+   0.82,
+   0.85,
+   1.0
+  ],
+  "hex": "#C7D1D9",
+  "hdr": false,
+  "statement": "\"RoofCladding_Albedo.png\", \"RoofCladding_Normal.png\", new Color(0.78f, 0.82f, 0.85f), 0.65f, 0.46f, 1.0f, new Vector2(24f, 6f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 169,
+  "kind": "Color",
+  "text": "new Color(0.28f, 0.32f, 0.36f)",
+  "rgba": [
+   0.28,
+   0.32,
+   0.36,
+   1.0
+  ],
+  "hex": "#47525C",
+  "hdr": false,
+  "statement": "\"BrushedSteel_Albedo.png\", \"BrushedSteel_Normal.png\", new Color(0.28f, 0.32f, 0.36f), 0.75f, 0.38f, 0.7f, new Vector2(4f, 4f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 171,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.90f, 0.86f)",
+  "rgba": [
+   0.92,
+   0.9,
+   0.86,
+   1.0
+  ],
+  "hex": "#EBE6DB",
+  "hdr": false,
+  "statement": "\"WoodStump_Albedo.png\", \"WoodStump_Normal.png\", new Color(0.92f, 0.90f, 0.86f), 0f, 0.24f, 0.8f, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 173,
+  "kind": "Color",
+  "text": "new Color(0.94f, 0.93f, 0.91f)",
+  "rgba": [
+   0.94,
+   0.93,
+   0.91,
+   1.0
+  ],
+  "hex": "#F0EDE8",
+  "hdr": false,
+  "statement": "\"BoundaryRope_Albedo.png\", \"BoundaryRope_Normal.png\", new Color(0.94f, 0.93f, 0.91f), 0f, 0.16f, 0.8f, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 175,
+  "kind": "Color",
+  "text": "new Color(0.94f, 0.91f, 0.86f)",
+  "rgba": [
+   0.94,
+   0.91,
+   0.86,
+   1.0
+  ],
+  "hex": "#F0E8DB",
+  "hdr": false,
+  "statement": "\"Willow_Albedo.png\", \"Willow_Normal.png\", new Color(0.94f, 0.91f, 0.86f), 0f, 0.20f, 0.9f, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 177,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "\"BatGrip_Albedo.png\", \"BatGrip_Normal.png\", Color.white, 0f, 0.20f, 1.2f, new Vector2(2f, 3f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 193,
+  "kind": "Color",
+  "text": "new Color(0.82f, 0.86f, 0.80f)",
+  "rgba": [
+   0.82,
+   0.86,
+   0.8,
+   1.0
+  ],
+  "hex": "#D1DBCC",
+  "hdr": false,
+  "statement": "if (grassMat.HasProperty(\"_BaseColor\")) grassMat.SetColor(\"_BaseColor\", new Color(0.82f, 0.86f, 0.80f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 201,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.92f, 0.89f)",
+  "rgba": [
+   0.92,
+   0.92,
+   0.89,
+   1.0
+  ],
+  "hex": "#EBEBE3",
+  "hdr": false,
+  "statement": "sightscreen.color = new Color(0.92f, 0.92f, 0.89f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 202,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.92f, 0.89f)",
+  "rgba": [
+   0.92,
+   0.92,
+   0.89,
+   1.0
+  ],
+  "hex": "#EBEBE3",
+  "hdr": false,
+  "statement": "if (sightscreen.HasProperty(\"_BaseColor\")) sightscreen.SetColor(\"_BaseColor\", new Color(0.92f, 0.92f, 0.89f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 219,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.95f, 1.0f, 0.10f)",
+  "rgba": [
+   0.92,
+   0.95,
+   1.0,
+   0.1
+  ],
+  "hex": "#EBF2FF",
+  "hdr": false,
+  "statement": "beamMat.SetColor(\"_BeamColor\", new Color(0.92f, 0.95f, 1.0f, 0.10f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 296,
+  "kind": "Color",
+  "text": "new Color(0.47f, 0.50f, 0.55f, 1f)",
+  "rgba": [
+   0.47,
+   0.5,
+   0.55,
+   1.0
+  ],
+  "hex": "#78808C",
+  "hdr": false,
+  "statement": "split.shadows.value = new Color(0.47f, 0.50f, 0.55f, 1f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+  "line": 298,
+  "kind": "Color",
+  "text": "new Color(0.54f, 0.51f, 0.47f, 1f)",
+  "rgba": [
+   0.54,
+   0.51,
+   0.47,
+   1.0
+  ],
+  "hex": "#8A8278",
+  "hdr": false,
+  "statement": "split.highlights.value = new Color(0.54f, 0.51f, 0.47f, 1f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 74,
+  "kind": "Color",
+  "text": "new Color(0.145f, 0.325f, 0.088f)",
+  "rgba": [
+   0.145,
+   0.325,
+   0.088,
+   1.0
+  ],
+  "hex": "#255316",
+  "hdr": false,
+  "statement": "Color lush = new Color(0.145f, 0.325f, 0.088f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 75,
+  "kind": "Color",
+  "text": "new Color(0.095f, 0.245f, 0.062f)",
+  "rgba": [
+   0.095,
+   0.245,
+   0.062,
+   1.0
+  ],
+  "hex": "#183E10",
+  "hdr": false,
+  "statement": "Color deep = new Color(0.095f, 0.245f, 0.062f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 77,
+  "kind": "Color",
+  "text": "new Color(0.28f, 0.36f, 0.13f)",
+  "rgba": [
+   0.28,
+   0.36,
+   0.13,
+   1.0
+  ],
+  "hex": "#475C21",
+  "hdr": false,
+  "statement": "baseCol = Color.Lerp(baseCol, new Color(0.28f, 0.36f, 0.13f), dryTip);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 129,
+  "kind": "Color",
+  "text": "new Color(0.56f, 0.45f, 0.31f)",
+  "rgba": [
+   0.56,
+   0.45,
+   0.31,
+   1.0
+  ],
+  "hex": "#8F734F",
+  "hdr": false,
+  "statement": "Color freshClay = new Color(0.56f, 0.45f, 0.31f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 130,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.52f, 0.37f)",
+  "rgba": [
+   0.62,
+   0.52,
+   0.37,
+   1.0
+  ],
+  "hex": "#9E855E",
+  "hdr": false,
+  "statement": "Color rolledCentre = new Color(0.62f, 0.52f, 0.37f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 131,
+  "kind": "Color",
+  "text": "new Color(0.41f, 0.32f, 0.22f)",
+  "rgba": [
+   0.41,
+   0.32,
+   0.22,
+   1.0
+  ],
+  "hex": "#695238",
+  "hdr": false,
+  "statement": "Color footmarkDust = new Color(0.41f, 0.32f, 0.22f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 132,
+  "kind": "Color",
+  "text": "new Color(0.24f, 0.35f, 0.16f)",
+  "rgba": [
+   0.24,
+   0.35,
+   0.16,
+   1.0
+  ],
+  "hex": "#3D5929",
+  "hdr": false,
+  "statement": "Color grassEdge = new Color(0.24f, 0.35f, 0.16f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 139,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.85f, 0.80f)",
+  "rgba": [
+   0.86,
+   0.85,
+   0.8,
+   1.0
+  ],
+  "hex": "#DBD9CC",
+  "hdr": false,
+  "statement": "col = Color.Lerp(col, new Color(0.86f, 0.85f, 0.80f), chalk);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 179,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.48f, 0.29f)",
+  "rgba": [
+   0.62,
+   0.48,
+   0.29,
+   1.0
+  ],
+  "hex": "#9E7A4A",
+  "hdr": false,
+  "statement": "Color paleWillow = new Color(0.62f, 0.48f, 0.29f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 180,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.32f, 0.17f)",
+  "rgba": [
+   0.46,
+   0.32,
+   0.17,
+   1.0
+  ],
+  "hex": "#75522B",
+  "hdr": false,
+  "statement": "Color warmWillow = new Color(0.46f, 0.32f, 0.17f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 183,
+  "kind": "Color",
+  "text": "new Color(0.52f, 0.14f, 0.11f)",
+  "rgba": [
+   0.52,
+   0.14,
+   0.11,
+   1.0
+  ],
+  "hex": "#85241C",
+  "hdr": false,
+  "statement": "c = Color.Lerp(c, new Color(0.52f, 0.14f, 0.11f), sweetScuff);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 211,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.12f, 0.14f)",
+  "rgba": [
+   0.08,
+   0.12,
+   0.14,
+   1.0
+  ],
+  "hex": "#141F24",
+  "hdr": false,
+  "statement": "Color rubber = Color.Lerp(new Color(0.08f, 0.12f, 0.14f), new Color(0.14f, 0.22f, 0.24f), dimple);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 211,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.22f, 0.24f)",
+  "rgba": [
+   0.14,
+   0.22,
+   0.24,
+   1.0
+  ],
+  "hex": "#24383D",
+  "hdr": false,
+  "statement": "Color rubber = Color.Lerp(new Color(0.08f, 0.12f, 0.14f), new Color(0.14f, 0.22f, 0.24f), dimple);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 241,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.045f, 0.055f)",
+  "rgba": [
+   0.46,
+   0.045,
+   0.055,
+   1.0
+  ],
+  "hex": "#750B0E",
+  "hdr": false,
+  "statement": "Color baseLeather = Color.Lerp(new Color(0.46f, 0.045f, 0.055f), new Color(0.62f, 0.08f, 0.09f), pebble);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 241,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.08f, 0.09f)",
+  "rgba": [
+   0.62,
+   0.08,
+   0.09,
+   1.0
+  ],
+  "hex": "#9E1417",
+  "hdr": false,
+  "statement": "Color baseLeather = Color.Lerp(new Color(0.46f, 0.045f, 0.055f), new Color(0.62f, 0.08f, 0.09f), pebble);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 242,
+  "kind": "Color",
+  "text": "new Color(0.35f, 0.05f, 0.05f)",
+  "rgba": [
+   0.35,
+   0.05,
+   0.05,
+   1.0
+  ],
+  "hex": "#590D0D",
+  "hdr": false,
+  "statement": "baseLeather = Color.Lerp(baseLeather, new Color(0.35f, 0.05f, 0.05f), quarterSeam * 0.6f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 243,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.24f, 0.18f)",
+  "rgba": [
+   0.55,
+   0.24,
+   0.18,
+   1.0
+  ],
+  "hex": "#8C3D2E",
+  "hdr": false,
+  "statement": "baseLeather = Color.Lerp(baseLeather, new Color(0.55f, 0.24f, 0.18f), scuff);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 424,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.19f, 0.38f)",
+  "rgba": [
+   0.08,
+   0.19,
+   0.38,
+   1.0
+  ],
+  "hex": "#143061",
+  "hdr": false,
+  "statement": "Color navy = new Color(0.08f, 0.19f, 0.38f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 425,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.65f, 0.14f)",
+  "rgba": [
+   0.86,
+   0.65,
+   0.14,
+   1.0
+  ],
+  "hex": "#DBA624",
+  "hdr": false,
+  "statement": "Color gold = new Color(0.86f, 0.65f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 426,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.91f, 0.86f)",
+  "rgba": [
+   0.92,
+   0.91,
+   0.86,
+   1.0
+  ],
+  "hex": "#EBE8DB",
+  "hdr": false,
+  "statement": "Color cream = new Color(0.92f, 0.91f, 0.86f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 455,
+  "kind": "Color",
+  "text": "new Color(0.56f, 0.40f, 0.21f)",
+  "rgba": [
+   0.56,
+   0.4,
+   0.21,
+   1.0
+  ],
+  "hex": "#8F6636",
+  "hdr": false,
+  "statement": "Color wood = Color.Lerp(new Color(0.56f, 0.40f, 0.21f), new Color(0.69f, 0.53f, 0.30f), grain);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 455,
+  "kind": "Color",
+  "text": "new Color(0.69f, 0.53f, 0.30f)",
+  "rgba": [
+   0.69,
+   0.53,
+   0.3,
+   1.0
+  ],
+  "hex": "#B0874D",
+  "hdr": false,
+  "statement": "Color wood = Color.Lerp(new Color(0.56f, 0.40f, 0.21f), new Color(0.69f, 0.53f, 0.30f), grain);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 456,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.20f, 0.30f)",
+  "rgba": [
+   0.08,
+   0.2,
+   0.3,
+   1.0
+  ],
+  "hex": "#14334D",
+  "hdr": false,
+  "statement": "if (band) wood = new Color(0.08f, 0.20f, 0.30f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 457,
+  "kind": "Color",
+  "text": "new Color(0.76f, 0.56f, 0.12f)",
+  "rgba": [
+   0.76,
+   0.56,
+   0.12,
+   1.0
+  ],
+  "hex": "#C28F1F",
+  "hdr": false,
+  "statement": "else if (goldStripe) wood = new Color(0.76f, 0.56f, 0.12f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 474,
+  "kind": "Color",
+  "text": "new Color(0.04f, 0.12f, 0.28f)",
+  "rgba": [
+   0.04,
+   0.12,
+   0.28,
+   1.0
+  ],
+  "hex": "#0A1F47",
+  "hdr": false,
+  "statement": "new Color(0.04f, 0.12f, 0.28f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 475,
+  "kind": "Color",
+  "text": "new Color(0.38f, 0.05f, 0.08f)",
+  "rgba": [
+   0.38,
+   0.05,
+   0.08,
+   1.0
+  ],
+  "hex": "#610D14",
+  "hdr": false,
+  "statement": "new Color(0.38f, 0.05f, 0.08f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 476,
+  "kind": "Color",
+  "text": "new Color(0.04f, 0.24f, 0.16f)",
+  "rgba": [
+   0.04,
+   0.24,
+   0.16,
+   1.0
+  ],
+  "hex": "#0A3D29",
+  "hdr": false,
+  "statement": "new Color(0.04f, 0.24f, 0.16f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 477,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.09f, 0.13f)",
+  "rgba": [
+   0.08,
+   0.09,
+   0.13,
+   1.0
+  ],
+  "hex": "#141721",
+  "hdr": false,
+  "statement": "new Color(0.08f, 0.09f, 0.13f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 481,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.72f, 0.12f)",
+  "rgba": [
+   0.95,
+   0.72,
+   0.12,
+   1.0
+  ],
+  "hex": "#F2B81F",
+  "hdr": false,
+  "statement": "new Color(0.95f, 0.72f, 0.12f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 482,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.94f, 0.90f)",
+  "rgba": [
+   0.96,
+   0.94,
+   0.9,
+   1.0
+  ],
+  "hex": "#F5F0E6",
+  "hdr": false,
+  "statement": "new Color(0.96f, 0.94f, 0.90f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 483,
+  "kind": "Color",
+  "text": "new Color(0.24f, 0.86f, 0.56f)",
+  "rgba": [
+   0.24,
+   0.86,
+   0.56,
+   1.0
+  ],
+  "hex": "#3DDB8F",
+  "hdr": false,
+  "statement": "new Color(0.24f, 0.86f, 0.56f),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 484,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.72f, 0.96f)",
+  "rgba": [
+   0.18,
+   0.72,
+   0.96,
+   1.0
+  ],
+  "hex": "#2EB8F5",
+  "hdr": false,
+  "statement": "new Color(0.18f, 0.72f, 0.96f)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 510,
+  "kind": "Color",
+  "text": "new Color(0.02f, 0.02f, 0.03f)",
+  "rgba": [
+   0.02,
+   0.02,
+   0.03,
+   1.0
+  ],
+  "hex": "#050508",
+  "hdr": false,
+  "statement": "col = new Color(0.02f, 0.02f, 0.03f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+  "line": 518,
+  "kind": "Color",
+  "text": "new Color(0.97f, 0.97f, 0.98f)",
+  "rgba": [
+   0.97,
+   0.97,
+   0.98,
+   1.0
+  ],
+  "hex": "#F7F7FA",
+  "hdr": false,
+  "statement": "col = new Color(0.97f, 0.97f, 0.98f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 115,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.95f, 0.78f)",
+  "rgba": [
+   0.84,
+   0.95,
+   0.78,
+   1.0
+  ],
+  "hex": "#D6F2C7",
+  "hdr": false,
+  "statement": "SetColor(turfMat, \"_LushColor\", new Color(0.84f, 0.95f, 0.78f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 116,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.89f, 0.62f)",
+  "rgba": [
+   0.96,
+   0.89,
+   0.62,
+   1.0
+  ],
+  "hex": "#F5E39E",
+  "hdr": false,
+  "statement": "SetColor(turfMat, \"_DryPatchColor\", new Color(0.96f, 0.89f, 0.62f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 117,
+  "kind": "Color",
+  "text": "new Color(0.42f, 0.64f, 0.18f)",
+  "rgba": [
+   0.42,
+   0.64,
+   0.18,
+   1.0
+  ],
+  "hex": "#6BA32E",
+  "hdr": false,
+  "statement": "SetColor(turfMat, \"_BacklitColor\", new Color(0.42f, 0.64f, 0.18f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 130,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.94f, 0.90f)",
+  "rgba": [
+   0.96,
+   0.94,
+   0.9,
+   1.0
+  ],
+  "hex": "#F5F0E6",
+  "hdr": false,
+  "statement": "SetColor(pitchMat, \"_BaseColor\", new Color(0.96f, 0.94f, 0.90f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 136,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.29f, 0.08f)",
+  "rgba": [
+   0.14,
+   0.29,
+   0.08,
+   1.0
+  ],
+  "hex": "#244A14",
+  "hdr": false,
+  "statement": "SetColor(pitchMat, \"_EdgeTurfColor\", new Color(0.14f, 0.29f, 0.08f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 143,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "SetColor(ledPerim, \"_BaseColor\", Color.white);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 144,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "SetColor(ledPerim, \"_EmissionColor\", Color.white);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 157,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.96f, 1.0f)",
+  "rgba": [
+   0.92,
+   0.96,
+   1.0,
+   1.0
+  ],
+  "hex": "#EBF5FF",
+  "hdr": false,
+  "statement": "SetColor(ledRibbon, \"_BaseColor\", new Color(0.92f, 0.96f, 1.0f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 158,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "SetColor(ledRibbon, \"_EmissionColor\", Color.white);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 169,
+  "kind": "Color",
+  "text": "new Color(0.06f, 0.34f, 0.38f)",
+  "rgba": [
+   0.06,
+   0.34,
+   0.38,
+   1.0
+  ],
+  "hex": "#0F5761",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/SeatTeal.mat\", new Color(0.06f, 0.34f, 0.38f), 0.0f, 0.36f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 170,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.17f, 0.22f)",
+  "rgba": [
+   0.14,
+   0.17,
+   0.22,
+   1.0
+  ],
+  "hex": "#242B38",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/SeatSlate.mat\", new Color(0.14f, 0.17f, 0.22f), 0.0f, 0.32f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 171,
+  "kind": "Color",
+  "text": "new Color(0.76f, 0.56f, 0.14f)",
+  "rgba": [
+   0.76,
+   0.56,
+   0.14,
+   1.0
+  ],
+  "hex": "#C28F24",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/SeatGold.mat\", new Color(0.76f, 0.56f, 0.14f), 0.0f, 0.36f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 172,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.19f, 0.21f)",
+  "rgba": [
+   0.18,
+   0.19,
+   0.21,
+   1.0
+  ],
+  "hex": "#2E3036",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/TrackAsphalt.mat\", new Color(0.18f, 0.19f, 0.21f), 0f, 0.18f, \"Concrete_Albedo.png\", \"Concrete_Normal.png\", new Vector2(18f, 18f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 173,
+  "kind": "Color",
+  "text": "new Color(0.44f, 0.46f, 0.49f)",
+  "rgba": [
+   0.44,
+   0.46,
+   0.49,
+   1.0
+  ],
+  "hex": "#70757D",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/DarkConcrete.mat\", new Color(0.44f, 0.46f, 0.49f), 0f, 0.14f, \"Concrete_Albedo.png\", \"Concrete_Normal.png\", new Vector2(14f, 14f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 174,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.71f, 0.68f)",
+  "rgba": [
+   0.72,
+   0.71,
+   0.68,
+   1.0
+  ],
+  "hex": "#B8B5AD",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/PavilionStone.mat\", new Color(0.72f, 0.71f, 0.68f), 0f, 0.18f, \"Concrete_Albedo.png\", \"Concrete_Normal.png\", new Vector2(8f, 8f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 175,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.33f, 0.19f)",
+  "rgba": [
+   0.48,
+   0.33,
+   0.19,
+   1.0
+  ],
+  "hex": "#7A5430",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/PavilionTimber.mat\", new Color(0.48f, 0.33f, 0.19f), 0f, 0.28f, \"Willow_Albedo.png\", \"Willow_Normal.png\", new Vector2(6f, 2f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 176,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.93f, 0.92f)",
+  "rgba": [
+   0.92,
+   0.93,
+   0.92,
+   1.0
+  ],
+  "hex": "#EBEDEB",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/WhitePaint.mat\", new Color(0.92f, 0.93f, 0.92f), 0f, 0.10f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 177,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.16f, 0.09f)",
+  "rgba": [
+   0.11,
+   0.16,
+   0.09,
+   1.0
+  ],
+  "hex": "#1C2917",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/ExteriorGround.mat\", new Color(0.11f, 0.16f, 0.09f), 0f, 0.06f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 178,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.24f, 0.30f)",
+  "rgba": [
+   0.2,
+   0.24,
+   0.3,
+   1.0
+  ],
+  "hex": "#333D4D",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/SkylineTower.mat\", new Color(0.20f, 0.24f, 0.30f), 0.25f, 0.42f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 179,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.24f, 0.09f)",
+  "rgba": [
+   0.11,
+   0.24,
+   0.09,
+   1.0
+  ],
+  "hex": "#1C3D17",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/ParkFoliage.mat\", new Color(0.11f, 0.24f, 0.09f), 0f, 0.08f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 182,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.18f, 0.24f)",
+  "rgba": [
+   0.11,
+   0.18,
+   0.24,
+   1.0
+  ],
+  "hex": "#1C2E3D",
+  "hdr": false,
+  "statement": "Material glass = CreateSimpleLit(MaterialFolder + \"/TintedGlass.mat\", new Color(0.11f, 0.18f, 0.24f), 0.18f, 0.90f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 187,
+  "kind": "Color",
+  "text": "new Color(0.24f, 0.21f, 0.16f)",
+  "rgba": [
+   0.24,
+   0.21,
+   0.16,
+   1.0
+  ],
+  "hex": "#3D3629",
+  "hdr": false,
+  "statement": "Material warmInterior = CreateSimpleLit(MaterialFolder + \"/InteriorGlow.mat\", new Color(0.24f, 0.21f, 0.16f), 0f, 0.2f, null, null, Vector2.one);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 189,
+  "kind": "Color",
+  "text": "new Color(1.35f, 1.05f, 0.65f)",
+  "rgba": [
+   1.35,
+   1.05,
+   0.65,
+   1.0
+  ],
+  "hex": "#FFFFA6",
+  "hdr": true,
+  "statement": "warmInterior.SetColor(\"_EmissionColor\", new Color(1.35f, 1.05f, 0.65f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 193,
+  "kind": "Color",
+  "text": "new Color(0.06f, 0.36f, 0.40f)",
+  "rgba": [
+   0.06,
+   0.36,
+   0.4,
+   1.0
+  ],
+  "hex": "#0F5C66",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/CushionTeal.mat\", new Color(0.06f, 0.36f, 0.40f), 0f, 0.34f, \"LeatherPad_Albedo.png\", \"LeatherPad_Normal.png\", new Vector2(2f, 1f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 194,
+  "kind": "Color",
+  "text": "new Color(0.80f, 0.60f, 0.14f)",
+  "rgba": [
+   0.8,
+   0.6,
+   0.14,
+   1.0
+  ],
+  "hex": "#CC9924",
+  "hdr": false,
+  "statement": "CreateSimpleLit(MaterialFolder + \"/CushionGold.mat\", new Color(0.80f, 0.60f, 0.14f), 0f, 0.34f, \"LeatherPad_Albedo.png\", \"LeatherPad_Normal.png\", new Vector2(2f, 1f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 795,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.95f, 1.0f)",
+  "rgba": [
+   0.92,
+   0.95,
+   1.0,
+   1.0
+  ],
+  "hex": "#EBF2FF",
+  "hdr": false,
+  "statement": "SetColor(lampMat, \"_BaseColor\", new Color(0.92f, 0.95f, 1.0f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 797,
+  "kind": "Color",
+  "text": "new Color(3.6f, 3.8f, 4.2f)",
+  "rgba": [
+   3.6,
+   3.8,
+   4.2,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": true,
+  "statement": "SetColor(lampMat, \"_EmissionColor\", new Color(3.6f, 3.8f, 4.2f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 866,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.98f, 1.0f)",
+  "rgba": [
+   0.96,
+   0.98,
+   1.0,
+   1.0
+  ],
+  "hex": "#F5FAFF",
+  "hdr": false,
+  "statement": "spot.color = new Color(0.96f, 0.98f, 1.0f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 893,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.97f, 1.0f)",
+  "rgba": [
+   0.95,
+   0.97,
+   1.0,
+   1.0
+  ],
+  "hex": "#F2F7FF",
+  "hdr": false,
+  "statement": "podSpot.color = new Color(0.95f, 0.97f, 1.0f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+  "line": 968,
+  "kind": "Color",
+  "text": "new Color(1.0f, 0.88f, 0.68f)",
+  "rgba": [
+   1.0,
+   0.88,
+   0.68,
+   1.0
+  ],
+  "hex": "#FFE0AD",
+  "hdr": false,
+  "statement": "pt.color = new Color(1.0f, 0.88f, 0.68f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 28,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "Grass = Make(\"Grass\", Color.white, GrassTexture());"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 29,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "Pitch = Make(\"PitchClay\", Color.white, PitchTexture());"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 30,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.95f, 0.92f)",
+  "rgba": [
+   0.95,
+   0.95,
+   0.92,
+   1.0
+  ],
+  "hex": "#F2F2EB",
+  "hdr": false,
+  "statement": "Paint = Make(\"CreasePaint\", new Color(0.95f, 0.95f, 0.92f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 31,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.70f, 0.45f)",
+  "rgba": [
+   0.86,
+   0.7,
+   0.45,
+   1.0
+  ],
+  "hex": "#DBB373",
+  "hdr": false,
+  "statement": "Wood = Make(\"Wood\", new Color(0.86f, 0.70f, 0.45f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 32,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.95f, 0.95f)",
+  "rgba": [
+   0.95,
+   0.95,
+   0.95,
+   1.0
+  ],
+  "hex": "#F2F2F2",
+  "hdr": false,
+  "statement": "Rope = Make(\"BoundaryRope\", new Color(0.95f, 0.95f, 0.95f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 33,
+  "kind": "Color",
+  "text": "new Color(0.45f, 0.47f, 0.52f)",
+  "rgba": [
+   0.45,
+   0.47,
+   0.52,
+   1.0
+  ],
+  "hex": "#737885",
+  "hdr": false,
+  "statement": "Concrete = Make(\"Concrete\", new Color(0.45f, 0.47f, 0.52f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 34,
+  "kind": "Color",
+  "text": "new Color(0.33f, 0.34f, 0.38f)",
+  "rgba": [
+   0.33,
+   0.34,
+   0.38,
+   1.0
+  ],
+  "hex": "#545761",
+  "hdr": false,
+  "statement": "ConcreteShade = Make(\"ConcreteShade\", new Color(0.33f, 0.34f, 0.38f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 35,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.22f, 0.62f)",
+  "rgba": [
+   0.05,
+   0.22,
+   0.62,
+   1.0
+  ],
+  "hex": "#0D389E",
+  "hdr": false,
+  "statement": "Boards = Make(\"Boards\", new Color(0.05f, 0.22f, 0.62f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 36,
+  "kind": "Color",
+  "text": "new Color(0.91f, 0.91f, 0.88f)",
+  "rgba": [
+   0.91,
+   0.91,
+   0.88,
+   1.0
+  ],
+  "hex": "#E8E8E0",
+  "hdr": false,
+  "statement": "Sightscreen = Make(\"Sightscreen\", new Color(0.91f, 0.91f, 0.88f)); // crisp off-white, matte (covers the ball at both ends)"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 37,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.64f, 0.67f)",
+  "rgba": [
+   0.62,
+   0.64,
+   0.67,
+   1.0
+  ],
+  "hex": "#9EA3AB",
+  "hdr": false,
+  "statement": "Metal = Make(\"Metal\", new Color(0.62f, 0.64f, 0.67f));"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 39,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "Lamp = Make(\"Lamp\", Color.white);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 42,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "Lamp.SetColor(\"_EmissionColor\", Color.white * 1.5f);"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 46,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.35f, 0.80f)",
+  "rgba": [
+   0.12,
+   0.35,
+   0.8,
+   1.0
+  ],
+  "hex": "#1F59CC",
+  "hdr": false,
+  "statement": "Make(\"CrowdBlue\", new Color(0.12f, 0.35f, 0.80f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 47,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.76f, 0.10f)",
+  "rgba": [
+   0.95,
+   0.76,
+   0.1,
+   1.0
+  ],
+  "hex": "#F2C21A",
+  "hdr": false,
+  "statement": "Make(\"CrowdYellow\", new Color(0.95f, 0.76f, 0.10f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 48,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.14f, 0.14f)",
+  "rgba": [
+   0.75,
+   0.14,
+   0.14,
+   1.0
+  ],
+  "hex": "#BF2424",
+  "hdr": false,
+  "statement": "Make(\"CrowdRed\", new Color(0.75f, 0.14f, 0.14f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 49,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.88f, 0.88f)",
+  "rgba": [
+   0.88,
+   0.88,
+   0.88,
+   1.0
+  ],
+  "hex": "#E0E0E0",
+  "hdr": false,
+  "statement": "Make(\"CrowdWhite\", new Color(0.88f, 0.88f, 0.88f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 50,
+  "kind": "Color",
+  "text": "new Color(0.16f, 0.42f, 0.26f)",
+  "rgba": [
+   0.16,
+   0.42,
+   0.26,
+   1.0
+  ],
+  "hex": "#296B42",
+  "hdr": false,
+  "statement": "Make(\"CrowdGreen\", new Color(0.16f, 0.42f, 0.26f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 51,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.42f, 0.10f)",
+  "rgba": [
+   0.88,
+   0.42,
+   0.1,
+   1.0
+  ],
+  "hex": "#E06B1A",
+  "hdr": false,
+  "statement": "Make(\"CrowdOrange\", new Color(0.88f, 0.42f, 0.10f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 52,
+  "kind": "Color",
+  "text": "new Color(0.38f, 0.20f, 0.55f)",
+  "rgba": [
+   0.38,
+   0.2,
+   0.55,
+   1.0
+  ],
+  "hex": "#61338C",
+  "hdr": false,
+  "statement": "Make(\"CrowdPurple\", new Color(0.38f, 0.20f, 0.55f)),"
+ },
+ {
+  "file": "Assets/CricketArena/Editor/StadiumMaterials.cs",
+  "line": 53,
+  "kind": "Color",
+  "text": "new Color(0.10f, 0.52f, 0.55f)",
+  "rgba": [
+   0.1,
+   0.52,
+   0.55,
+   1.0
+  ],
+  "hex": "#1A858C",
+  "hdr": false,
+  "statement": "Make(\"CrowdTeal\", new Color(0.10f, 0.52f, 0.55f))"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/PitchAnchors.cs",
+  "line": 19,
+  "kind": "Named",
+  "text": "Color.cyan",
+  "rgba": [
+   0,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#00FFFF",
+  "hdr": false,
+  "statement": "Draw(batterStance, Color.cyan);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/PitchAnchors.cs",
+  "line": 20,
+  "kind": "Named",
+  "text": "Color.yellow",
+  "rgba": [
+   1,
+   0.92,
+   0.016,
+   1.0
+  ],
+  "hex": "#FFEB04",
+  "hdr": false,
+  "statement": "Draw(bowlerRunUpStart, Color.yellow);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/PitchAnchors.cs",
+  "line": 21,
+  "kind": "Named",
+  "text": "Color.red",
+  "rgba": [
+   1,
+   0,
+   0,
+   1.0
+  ],
+  "hex": "#FF0000",
+  "hdr": false,
+  "statement": "Draw(ballReleasePoint, Color.red);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 68,
+  "kind": "Color",
+  "text": "new Color(0.02f, 0.03f, 0.08f)",
+  "rgba": [
+   0.02,
+   0.03,
+   0.08,
+   1.0
+  ],
+  "hex": "#050814",
+  "hdr": false,
+  "statement": "matchCamera.backgroundColor = new Color(0.02f, 0.03f, 0.08f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 73,
+  "kind": "Color",
+  "text": "new Color(0.10f, 0.13f, 0.20f)",
+  "rgba": [
+   0.1,
+   0.13,
+   0.2,
+   1.0
+  ],
+  "hex": "#1A2133",
+  "hdr": false,
+  "statement": "? new Color(0.10f, 0.13f, 0.20f)"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 74,
+  "kind": "Color",
+  "text": "new Color(0.50f, 0.65f, 0.85f)",
+  "rgba": [
+   0.5,
+   0.65,
+   0.85,
+   1.0
+  ],
+  "hex": "#80A6D9",
+  "hdr": false,
+  "statement": ": new Color(0.50f, 0.65f, 0.85f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 76,
+  "kind": "Color",
+  "text": "new Color(0.075f, 0.09f, 0.13f)",
+  "rgba": [
+   0.075,
+   0.09,
+   0.13,
+   1.0
+  ],
+  "hex": "#131721",
+  "hdr": false,
+  "statement": "? new Color(0.075f, 0.09f, 0.13f)"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 77,
+  "kind": "Color",
+  "text": "new Color(0.36f, 0.43f, 0.30f)",
+  "rgba": [
+   0.36,
+   0.43,
+   0.3,
+   1.0
+  ],
+  "hex": "#5C6E4D",
+  "hdr": false,
+  "statement": ": new Color(0.36f, 0.43f, 0.30f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 79,
+  "kind": "Color",
+  "text": "new Color(0.025f, 0.03f, 0.045f)",
+  "rgba": [
+   0.025,
+   0.03,
+   0.045,
+   1.0
+  ],
+  "hex": "#06080B",
+  "hdr": false,
+  "statement": "? new Color(0.025f, 0.03f, 0.045f)"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 80,
+  "kind": "Color",
+  "text": "new Color(0.22f, 0.24f, 0.16f)",
+  "rgba": [
+   0.22,
+   0.24,
+   0.16,
+   1.0
+  ],
+  "hex": "#383D29",
+  "hdr": false,
+  "statement": ": new Color(0.22f, 0.24f, 0.16f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs",
+  "line": 85,
+  "kind": "Color",
+  "text": "new Color(0.66f, 0.76f, 0.85f)",
+  "rgba": [
+   0.66,
+   0.76,
+   0.85,
+   1.0
+  ],
+  "hex": "#A8C2D9",
+  "hdr": false,
+  "statement": "RenderSettings.fogColor = new Color(0.66f, 0.76f, 0.85f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 308,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.20f, 0.22f)",
+  "rgba": [
+   0.18,
+   0.2,
+   0.22,
+   1.0
+  ],
+  "hex": "#2E3338",
+  "hdr": false,
+  "statement": "Color em = Color.Lerp(new Color(0.18f, 0.20f, 0.22f), new Color(3.6f, 3.8f, 4.1f), s.floodlightFactor);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 308,
+  "kind": "Color",
+  "text": "new Color(3.6f, 3.8f, 4.1f)",
+  "rgba": [
+   3.6,
+   3.8,
+   4.1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": true,
+  "statement": "Color em = Color.Lerp(new Color(0.18f, 0.20f, 0.22f), new Color(3.6f, 3.8f, 4.1f), s.floodlightFactor);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 360,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.95f, 1.00f)",
+  "rgba": [
+   0.92,
+   0.95,
+   1.0,
+   1.0
+  ],
+  "hex": "#EBF2FF",
+  "hdr": false,
+  "statement": "sunColor = new Color(0.92f, 0.95f, 1.00f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 363,
+  "kind": "Color",
+  "text": "new Color(0.32f, 0.40f, 0.50f)",
+  "rgba": [
+   0.32,
+   0.4,
+   0.5,
+   1.0
+  ],
+  "hex": "#526680",
+  "hdr": false,
+  "statement": "skyTop = new Color(0.32f, 0.40f, 0.50f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 364,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.54f, 0.62f)",
+  "rgba": [
+   0.48,
+   0.54,
+   0.62,
+   1.0
+  ],
+  "hex": "#7A8A9E",
+  "hdr": false,
+  "statement": "skyMid = new Color(0.48f, 0.54f, 0.62f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 365,
+  "kind": "Color",
+  "text": "new Color(0.64f, 0.69f, 0.74f)",
+  "rgba": [
+   0.64,
+   0.69,
+   0.74,
+   1.0
+  ],
+  "hex": "#A3B0BD",
+  "hdr": false,
+  "statement": "skyHorizon = new Color(0.64f, 0.69f, 0.74f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 366,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.23f, 0.19f)",
+  "rgba": [
+   0.2,
+   0.23,
+   0.19,
+   1.0
+  ],
+  "hex": "#333B30",
+  "hdr": false,
+  "statement": "skyGround = new Color(0.20f, 0.23f, 0.19f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 367,
+  "kind": "Color",
+  "text": "new Color(0.90f, 0.92f, 0.96f)",
+  "rgba": [
+   0.9,
+   0.92,
+   0.96,
+   1.0
+  ],
+  "hex": "#E6EBF5",
+  "hdr": false,
+  "statement": "sunDiscColor = new Color(0.90f, 0.92f, 0.96f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 368,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.79f, 0.85f)",
+  "rgba": [
+   0.75,
+   0.79,
+   0.85,
+   1.0
+  ],
+  "hex": "#BFC9D9",
+  "hdr": false,
+  "statement": "sunHaloColor = new Color(0.75f, 0.79f, 0.85f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 369,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.50f, 0.56f)",
+  "rgba": [
+   0.46,
+   0.5,
+   0.56,
+   1.0
+  ],
+  "hex": "#75808F",
+  "hdr": false,
+  "statement": "cloudShadow = new Color(0.46f, 0.50f, 0.56f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 370,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.82f, 0.86f)",
+  "rgba": [
+   0.78,
+   0.82,
+   0.86,
+   1.0
+  ],
+  "hex": "#C7D1DB",
+  "hdr": false,
+  "statement": "cloudLight = new Color(0.78f, 0.82f, 0.86f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 376,
+  "kind": "Color",
+  "text": "new Color(0.56f, 0.62f, 0.70f)",
+  "rgba": [
+   0.56,
+   0.62,
+   0.7,
+   1.0
+  ],
+  "hex": "#8F9EB3",
+  "hdr": false,
+  "statement": "ambientSky = new Color(0.56f, 0.62f, 0.70f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 377,
+  "kind": "Color",
+  "text": "new Color(0.38f, 0.42f, 0.40f)",
+  "rgba": [
+   0.38,
+   0.42,
+   0.4,
+   1.0
+  ],
+  "hex": "#616B66",
+  "hdr": false,
+  "statement": "ambientEquator = new Color(0.38f, 0.42f, 0.40f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 378,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.22f, 0.16f)",
+  "rgba": [
+   0.2,
+   0.22,
+   0.16,
+   1.0
+  ],
+  "hex": "#333829",
+  "hdr": false,
+  "statement": "ambientGround = new Color(0.20f, 0.22f, 0.16f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 379,
+  "kind": "Color",
+  "text": "new Color(0.62f, 0.67f, 0.72f)",
+  "rgba": [
+   0.62,
+   0.67,
+   0.72,
+   1.0
+  ],
+  "hex": "#9EABB8",
+  "hdr": false,
+  "statement": "fogColor = new Color(0.62f, 0.67f, 0.72f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 394,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.66f, 0.36f)",
+  "rgba": [
+   1.0,
+   0.66,
+   0.36,
+   1.0
+  ],
+  "hex": "#FFA85C",
+  "hdr": false,
+  "statement": "sunColor = new Color(1.00f, 0.66f, 0.36f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 397,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.24f, 0.48f)",
+  "rgba": [
+   0.14,
+   0.24,
+   0.48,
+   1.0
+  ],
+  "hex": "#243D7A",
+  "hdr": false,
+  "statement": "skyTop = new Color(0.14f, 0.24f, 0.48f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 398,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.38f, 0.50f)",
+  "rgba": [
+   0.46,
+   0.38,
+   0.5,
+   1.0
+  ],
+  "hex": "#756180",
+  "hdr": false,
+  "statement": "skyMid = new Color(0.46f, 0.38f, 0.50f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 399,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.56f, 0.30f)",
+  "rgba": [
+   0.95,
+   0.56,
+   0.3,
+   1.0
+  ],
+  "hex": "#F28F4D",
+  "hdr": false,
+  "statement": "skyHorizon = new Color(0.95f, 0.56f, 0.30f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 400,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.16f, 0.12f)",
+  "rgba": [
+   0.2,
+   0.16,
+   0.12,
+   1.0
+  ],
+  "hex": "#33291F",
+  "hdr": false,
+  "statement": "skyGround = new Color(0.20f, 0.16f, 0.12f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 401,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.78f, 0.42f)",
+  "rgba": [
+   1.0,
+   0.78,
+   0.42,
+   1.0
+  ],
+  "hex": "#FFC76B",
+  "hdr": false,
+  "statement": "sunDiscColor = new Color(1.00f, 0.78f, 0.42f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 402,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.52f, 0.22f)",
+  "rgba": [
+   1.0,
+   0.52,
+   0.22,
+   1.0
+  ],
+  "hex": "#FF8538",
+  "hdr": false,
+  "statement": "sunHaloColor = new Color(1.00f, 0.52f, 0.22f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 403,
+  "kind": "Color",
+  "text": "new Color(0.42f, 0.30f, 0.38f)",
+  "rgba": [
+   0.42,
+   0.3,
+   0.38,
+   1.0
+  ],
+  "hex": "#6B4D61",
+  "hdr": false,
+  "statement": "cloudShadow = new Color(0.42f, 0.30f, 0.38f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 404,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.70f, 0.44f)",
+  "rgba": [
+   1.0,
+   0.7,
+   0.44,
+   1.0
+  ],
+  "hex": "#FFB370",
+  "hdr": false,
+  "statement": "cloudLight = new Color(1.00f, 0.70f, 0.44f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 410,
+  "kind": "Color",
+  "text": "new Color(0.44f, 0.40f, 0.55f)",
+  "rgba": [
+   0.44,
+   0.4,
+   0.55,
+   1.0
+  ],
+  "hex": "#70668C",
+  "hdr": false,
+  "statement": "ambientSky = new Color(0.44f, 0.40f, 0.55f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 411,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.36f, 0.28f)",
+  "rgba": [
+   0.48,
+   0.36,
+   0.28,
+   1.0
+  ],
+  "hex": "#7A5C47",
+  "hdr": false,
+  "statement": "ambientEquator = new Color(0.48f, 0.36f, 0.28f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 412,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.16f, 0.11f)",
+  "rgba": [
+   0.2,
+   0.16,
+   0.11,
+   1.0
+  ],
+  "hex": "#33291C",
+  "hdr": false,
+  "statement": "ambientGround = new Color(0.20f, 0.16f, 0.11f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 413,
+  "kind": "Color",
+  "text": "new Color(0.76f, 0.55f, 0.42f)",
+  "rgba": [
+   0.76,
+   0.55,
+   0.42,
+   1.0
+  ],
+  "hex": "#C28C6B",
+  "hdr": false,
+  "statement": "fogColor = new Color(0.76f, 0.55f, 0.42f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 428,
+  "kind": "Color",
+  "text": "new Color(0.94f, 0.54f, 0.34f)",
+  "rgba": [
+   0.94,
+   0.54,
+   0.34,
+   1.0
+  ],
+  "hex": "#F08A57",
+  "hdr": false,
+  "statement": "sunColor = new Color(0.94f, 0.54f, 0.34f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 431,
+  "kind": "Color",
+  "text": "new Color(0.04f, 0.08f, 0.22f)",
+  "rgba": [
+   0.04,
+   0.08,
+   0.22,
+   1.0
+  ],
+  "hex": "#0A1438",
+  "hdr": false,
+  "statement": "skyTop = new Color(0.04f, 0.08f, 0.22f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 432,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.16f, 0.34f)",
+  "rgba": [
+   0.14,
+   0.16,
+   0.34,
+   1.0
+  ],
+  "hex": "#242957",
+  "hdr": false,
+  "statement": "skyMid = new Color(0.14f, 0.16f, 0.34f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 433,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.30f, 0.34f)",
+  "rgba": [
+   0.48,
+   0.3,
+   0.34,
+   1.0
+  ],
+  "hex": "#7A4D57",
+  "hdr": false,
+  "statement": "skyHorizon = new Color(0.48f, 0.30f, 0.34f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 434,
+  "kind": "Color",
+  "text": "new Color(0.07f, 0.08f, 0.10f)",
+  "rgba": [
+   0.07,
+   0.08,
+   0.1,
+   1.0
+  ],
+  "hex": "#12141A",
+  "hdr": false,
+  "statement": "skyGround = new Color(0.07f, 0.08f, 0.10f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 435,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.62f, 0.32f)",
+  "rgba": [
+   1.0,
+   0.62,
+   0.32,
+   1.0
+  ],
+  "hex": "#FF9E52",
+  "hdr": false,
+  "statement": "sunDiscColor = new Color(1.00f, 0.62f, 0.32f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 436,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.42f, 0.26f)",
+  "rgba": [
+   0.85,
+   0.42,
+   0.26,
+   1.0
+  ],
+  "hex": "#D96B42",
+  "hdr": false,
+  "statement": "sunHaloColor = new Color(0.85f, 0.42f, 0.26f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 437,
+  "kind": "Color",
+  "text": "new Color(0.16f, 0.16f, 0.26f)",
+  "rgba": [
+   0.16,
+   0.16,
+   0.26,
+   1.0
+  ],
+  "hex": "#292942",
+  "hdr": false,
+  "statement": "cloudShadow = new Color(0.16f, 0.16f, 0.26f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 438,
+  "kind": "Color",
+  "text": "new Color(0.68f, 0.42f, 0.38f)",
+  "rgba": [
+   0.68,
+   0.42,
+   0.38,
+   1.0
+  ],
+  "hex": "#AD6B61",
+  "hdr": false,
+  "statement": "cloudLight = new Color(0.68f, 0.42f, 0.38f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 444,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.22f, 0.36f)",
+  "rgba": [
+   0.18,
+   0.22,
+   0.36,
+   1.0
+  ],
+  "hex": "#2E385C",
+  "hdr": false,
+  "statement": "ambientSky = new Color(0.18f, 0.22f, 0.36f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 445,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.16f, 0.22f)",
+  "rgba": [
+   0.18,
+   0.16,
+   0.22,
+   1.0
+  ],
+  "hex": "#2E2938",
+  "hdr": false,
+  "statement": "ambientEquator = new Color(0.18f, 0.16f, 0.22f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 446,
+  "kind": "Color",
+  "text": "new Color(0.07f, 0.08f, 0.06f)",
+  "rgba": [
+   0.07,
+   0.08,
+   0.06,
+   1.0
+  ],
+  "hex": "#12140F",
+  "hdr": false,
+  "statement": "ambientGround = new Color(0.07f, 0.08f, 0.06f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 447,
+  "kind": "Color",
+  "text": "new Color(0.24f, 0.20f, 0.28f)",
+  "rgba": [
+   0.24,
+   0.2,
+   0.28,
+   1.0
+  ],
+  "hex": "#3D3347",
+  "hdr": false,
+  "statement": "fogColor = new Color(0.24f, 0.20f, 0.28f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 462,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.68f, 0.95f)",
+  "rgba": [
+   0.55,
+   0.68,
+   0.95,
+   1.0
+  ],
+  "hex": "#8CADF2",
+  "hdr": false,
+  "statement": "sunColor = new Color(0.55f, 0.68f, 0.95f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 465,
+  "kind": "Color",
+  "text": "new Color(0.012f, 0.020f, 0.055f)",
+  "rgba": [
+   0.012,
+   0.02,
+   0.055,
+   1.0
+  ],
+  "hex": "#03050E",
+  "hdr": false,
+  "statement": "skyTop = new Color(0.012f, 0.020f, 0.055f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 466,
+  "kind": "Color",
+  "text": "new Color(0.022f, 0.036f, 0.085f)",
+  "rgba": [
+   0.022,
+   0.036,
+   0.085,
+   1.0
+  ],
+  "hex": "#060916",
+  "hdr": false,
+  "statement": "skyMid = new Color(0.022f, 0.036f, 0.085f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 467,
+  "kind": "Color",
+  "text": "new Color(0.055f, 0.075f, 0.135f)",
+  "rgba": [
+   0.055,
+   0.075,
+   0.135,
+   1.0
+  ],
+  "hex": "#0E1322",
+  "hdr": false,
+  "statement": "skyHorizon = new Color(0.055f, 0.075f, 0.135f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 468,
+  "kind": "Color",
+  "text": "new Color(0.015f, 0.018f, 0.025f)",
+  "rgba": [
+   0.015,
+   0.018,
+   0.025,
+   1.0
+  ],
+  "hex": "#040506",
+  "hdr": false,
+  "statement": "skyGround = new Color(0.015f, 0.018f, 0.025f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 469,
+  "kind": "Color",
+  "text": "new Color(0.70f, 0.80f, 1.00f)",
+  "rgba": [
+   0.7,
+   0.8,
+   1.0,
+   1.0
+  ],
+  "hex": "#B3CCFF",
+  "hdr": false,
+  "statement": "sunDiscColor = new Color(0.70f, 0.80f, 1.00f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 470,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.28f, 0.45f)",
+  "rgba": [
+   0.2,
+   0.28,
+   0.45,
+   1.0
+  ],
+  "hex": "#334773",
+  "hdr": false,
+  "statement": "sunHaloColor = new Color(0.20f, 0.28f, 0.45f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 471,
+  "kind": "Color",
+  "text": "new Color(0.03f, 0.04f, 0.08f)",
+  "rgba": [
+   0.03,
+   0.04,
+   0.08,
+   1.0
+  ],
+  "hex": "#080A14",
+  "hdr": false,
+  "statement": "cloudShadow = new Color(0.03f, 0.04f, 0.08f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 472,
+  "kind": "Color",
+  "text": "new Color(0.09f, 0.11f, 0.18f)",
+  "rgba": [
+   0.09,
+   0.11,
+   0.18,
+   1.0
+  ],
+  "hex": "#171C2E",
+  "hdr": false,
+  "statement": "cloudLight = new Color(0.09f, 0.11f, 0.18f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 478,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.14f, 0.24f)",
+  "rgba": [
+   0.11,
+   0.14,
+   0.24,
+   1.0
+  ],
+  "hex": "#1C243D",
+  "hdr": false,
+  "statement": "ambientSky = new Color(0.11f, 0.14f, 0.24f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 479,
+  "kind": "Color",
+  "text": "new Color(0.085f, 0.10f, 0.15f)",
+  "rgba": [
+   0.085,
+   0.1,
+   0.15,
+   1.0
+  ],
+  "hex": "#161A26",
+  "hdr": false,
+  "statement": "ambientEquator = new Color(0.085f, 0.10f, 0.15f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 480,
+  "kind": "Color",
+  "text": "new Color(0.035f, 0.042f, 0.032f)",
+  "rgba": [
+   0.035,
+   0.042,
+   0.032,
+   1.0
+  ],
+  "hex": "#090B08",
+  "hdr": false,
+  "statement": "ambientGround = new Color(0.035f, 0.042f, 0.032f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 481,
+  "kind": "Color",
+  "text": "new Color(0.04f, 0.055f, 0.10f)",
+  "rgba": [
+   0.04,
+   0.055,
+   0.1,
+   1.0
+  ],
+  "hex": "#0A0E1A",
+  "hdr": false,
+  "statement": "fogColor = new Color(0.04f, 0.055f, 0.10f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 496,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.89f, 0.96f)",
+  "rgba": [
+   0.84,
+   0.89,
+   0.96,
+   1.0
+  ],
+  "hex": "#D6E3F5",
+  "hdr": false,
+  "statement": "sunColor = new Color(0.84f, 0.89f, 0.96f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 499,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.26f, 0.34f)",
+  "rgba": [
+   0.2,
+   0.26,
+   0.34,
+   1.0
+  ],
+  "hex": "#334257",
+  "hdr": false,
+  "statement": "skyTop = new Color(0.20f, 0.26f, 0.34f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 500,
+  "kind": "Color",
+  "text": "new Color(0.32f, 0.38f, 0.45f)",
+  "rgba": [
+   0.32,
+   0.38,
+   0.45,
+   1.0
+  ],
+  "hex": "#526173",
+  "hdr": false,
+  "statement": "skyMid = new Color(0.32f, 0.38f, 0.45f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 501,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.52f, 0.58f)",
+  "rgba": [
+   0.46,
+   0.52,
+   0.58,
+   1.0
+  ],
+  "hex": "#758594",
+  "hdr": false,
+  "statement": "skyHorizon = new Color(0.46f, 0.52f, 0.58f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 502,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.17f, 0.14f)",
+  "rgba": [
+   0.14,
+   0.17,
+   0.14,
+   1.0
+  ],
+  "hex": "#242B24",
+  "hdr": false,
+  "statement": "skyGround = new Color(0.14f, 0.17f, 0.14f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 503,
+  "kind": "Color",
+  "text": "new Color(0.82f, 0.86f, 0.92f)",
+  "rgba": [
+   0.82,
+   0.86,
+   0.92,
+   1.0
+  ],
+  "hex": "#D1DBEB",
+  "hdr": false,
+  "statement": "sunDiscColor = new Color(0.82f, 0.86f, 0.92f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 504,
+  "kind": "Color",
+  "text": "new Color(0.65f, 0.70f, 0.78f)",
+  "rgba": [
+   0.65,
+   0.7,
+   0.78,
+   1.0
+  ],
+  "hex": "#A6B3C7",
+  "hdr": false,
+  "statement": "sunHaloColor = new Color(0.65f, 0.70f, 0.78f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 505,
+  "kind": "Color",
+  "text": "new Color(0.28f, 0.32f, 0.38f)",
+  "rgba": [
+   0.28,
+   0.32,
+   0.38,
+   1.0
+  ],
+  "hex": "#475261",
+  "hdr": false,
+  "statement": "cloudShadow = new Color(0.28f, 0.32f, 0.38f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 506,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.60f, 0.66f)",
+  "rgba": [
+   0.55,
+   0.6,
+   0.66,
+   1.0
+  ],
+  "hex": "#8C99A8",
+  "hdr": false,
+  "statement": "cloudLight = new Color(0.55f, 0.60f, 0.66f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 512,
+  "kind": "Color",
+  "text": "new Color(0.46f, 0.52f, 0.60f)",
+  "rgba": [
+   0.46,
+   0.52,
+   0.6,
+   1.0
+  ],
+  "hex": "#758599",
+  "hdr": false,
+  "statement": "ambientSky = new Color(0.46f, 0.52f, 0.60f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 513,
+  "kind": "Color",
+  "text": "new Color(0.32f, 0.36f, 0.35f)",
+  "rgba": [
+   0.32,
+   0.36,
+   0.35,
+   1.0
+  ],
+  "hex": "#525C59",
+  "hdr": false,
+  "statement": "ambientEquator = new Color(0.32f, 0.36f, 0.35f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 514,
+  "kind": "Color",
+  "text": "new Color(0.16f, 0.18f, 0.13f)",
+  "rgba": [
+   0.16,
+   0.18,
+   0.13,
+   1.0
+  ],
+  "hex": "#292E21",
+  "hdr": false,
+  "statement": "ambientGround = new Color(0.16f, 0.18f, 0.13f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 515,
+  "kind": "Color",
+  "text": "new Color(0.45f, 0.51f, 0.57f)",
+  "rgba": [
+   0.45,
+   0.51,
+   0.57,
+   1.0
+  ],
+  "hex": "#738291",
+  "hdr": false,
+  "statement": "fogColor = new Color(0.45f, 0.51f, 0.57f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 531,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.95f, 0.87f)",
+  "rgba": [
+   1.0,
+   0.95,
+   0.87,
+   1.0
+  ],
+  "hex": "#FFF2DE",
+  "hdr": false,
+  "statement": "sunColor = new Color(1.00f, 0.95f, 0.87f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 534,
+  "kind": "Color",
+  "text": "new Color(0.13f, 0.35f, 0.72f)",
+  "rgba": [
+   0.13,
+   0.35,
+   0.72,
+   1.0
+  ],
+  "hex": "#2159B8",
+  "hdr": false,
+  "statement": "skyTop = new Color(0.13f, 0.35f, 0.72f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 535,
+  "kind": "Color",
+  "text": "new Color(0.34f, 0.59f, 0.87f)",
+  "rgba": [
+   0.34,
+   0.59,
+   0.87,
+   1.0
+  ],
+  "hex": "#5796DE",
+  "hdr": false,
+  "statement": "skyMid = new Color(0.34f, 0.59f, 0.87f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 536,
+  "kind": "Color",
+  "text": "new Color(0.70f, 0.83f, 0.93f)",
+  "rgba": [
+   0.7,
+   0.83,
+   0.93,
+   1.0
+  ],
+  "hex": "#B3D4ED",
+  "hdr": false,
+  "statement": "skyHorizon = new Color(0.70f, 0.83f, 0.93f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 537,
+  "kind": "Color",
+  "text": "new Color(0.20f, 0.24f, 0.16f)",
+  "rgba": [
+   0.2,
+   0.24,
+   0.16,
+   1.0
+  ],
+  "hex": "#333D29",
+  "hdr": false,
+  "statement": "skyGround = new Color(0.20f, 0.24f, 0.16f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 538,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.95f, 0.82f)",
+  "rgba": [
+   1.0,
+   0.95,
+   0.82,
+   1.0
+  ],
+  "hex": "#FFF2D1",
+  "hdr": false,
+  "statement": "sunDiscColor = new Color(1.00f, 0.95f, 0.82f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 539,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.86f, 0.66f)",
+  "rgba": [
+   1.0,
+   0.86,
+   0.66,
+   1.0
+  ],
+  "hex": "#FFDBA8",
+  "hdr": false,
+  "statement": "sunHaloColor = new Color(1.00f, 0.86f, 0.66f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 540,
+  "kind": "Color",
+  "text": "new Color(0.68f, 0.74f, 0.82f)",
+  "rgba": [
+   0.68,
+   0.74,
+   0.82,
+   1.0
+  ],
+  "hex": "#ADBDD1",
+  "hdr": false,
+  "statement": "cloudShadow = new Color(0.68f, 0.74f, 0.82f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 541,
+  "kind": "Color",
+  "text": "new Color(1.00f, 0.99f, 0.96f)",
+  "rgba": [
+   1.0,
+   0.99,
+   0.96,
+   1.0
+  ],
+  "hex": "#FFFCF5",
+  "hdr": false,
+  "statement": "cloudLight = new Color(1.00f, 0.99f, 0.96f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 547,
+  "kind": "Color",
+  "text": "new Color(0.52f, 0.68f, 0.90f)",
+  "rgba": [
+   0.52,
+   0.68,
+   0.9,
+   1.0
+  ],
+  "hex": "#85ADE6",
+  "hdr": false,
+  "statement": "ambientSky = new Color(0.52f, 0.68f, 0.90f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 548,
+  "kind": "Color",
+  "text": "new Color(0.38f, 0.45f, 0.34f)",
+  "rgba": [
+   0.38,
+   0.45,
+   0.34,
+   1.0
+  ],
+  "hex": "#617357",
+  "hdr": false,
+  "statement": "ambientEquator = new Color(0.38f, 0.45f, 0.34f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 549,
+  "kind": "Color",
+  "text": "new Color(0.22f, 0.25f, 0.17f)",
+  "rgba": [
+   0.22,
+   0.25,
+   0.17,
+   1.0
+  ],
+  "hex": "#38402B",
+  "hdr": false,
+  "statement": "ambientGround = new Color(0.22f, 0.25f, 0.17f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs",
+  "line": 550,
+  "kind": "Color",
+  "text": "new Color(0.68f, 0.79f, 0.90f)",
+  "rgba": [
+   0.68,
+   0.79,
+   0.9,
+   1.0
+  ],
+  "hex": "#ADC9E6",
+  "hdr": false,
+  "statement": "fogColor = new Color(0.68f, 0.79f, 0.90f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs",
+  "line": 58,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.87f, 0.83f)",
+  "rgba": [
+   0.88,
+   0.87,
+   0.83,
+   1.0
+  ],
+  "hex": "#E0DED4",
+  "hdr": false,
+  "statement": "leatherCol = new Color(0.88f, 0.87f, 0.83f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs",
+  "line": 59,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.28f, 0.16f)",
+  "rgba": [
+   0.14,
+   0.28,
+   0.16,
+   1.0
+  ],
+  "hex": "#244729",
+  "hdr": false,
+  "statement": "seamCol = new Color(0.14f, 0.28f, 0.16f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs",
+  "line": 63,
+  "kind": "Color",
+  "text": "new Color(0.86f, 0.28f, 0.44f)",
+  "rgba": [
+   0.86,
+   0.28,
+   0.44,
+   1.0
+  ],
+  "hex": "#DB4770",
+  "hdr": false,
+  "statement": "leatherCol = new Color(0.86f, 0.28f, 0.44f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs",
+  "line": 64,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.12f, 0.14f)",
+  "rgba": [
+   0.14,
+   0.12,
+   0.14,
+   1.0
+  ],
+  "hex": "#241F24",
+  "hdr": false,
+  "statement": "seamCol = new Color(0.14f, 0.12f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs",
+  "line": 68,
+  "kind": "Color",
+  "text": "new Color(0.56f, 0.08f, 0.07f)",
+  "rgba": [
+   0.56,
+   0.08,
+   0.07,
+   1.0
+  ],
+  "hex": "#8F1412",
+  "hdr": false,
+  "statement": "leatherCol = new Color(0.56f, 0.08f, 0.07f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs",
+  "line": 69,
+  "kind": "Color",
+  "text": "new Color(0.88f, 0.85f, 0.76f)",
+  "rgba": [
+   0.88,
+   0.85,
+   0.76,
+   1.0
+  ],
+  "hex": "#E0D9C2",
+  "hdr": false,
+  "statement": "seamCol = new Color(0.88f, 0.85f, 0.76f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 35,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.72f, 0.14f)",
+  "rgba": [
+   0.95,
+   0.72,
+   0.14,
+   1.0
+  ],
+  "hex": "#F2B824",
+  "hdr": false,
+  "statement": "private Color eventBannerColor = new Color(0.95f, 0.72f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 137,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.18f, 0.16f)",
+  "rgba": [
+   0.95,
+   0.18,
+   0.16,
+   1.0
+  ],
+  "hex": "#F22E29",
+  "hdr": false,
+  "statement": "eventBannerColor = new Color(0.95f, 0.18f, 0.16f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 143,
+  "kind": "Color",
+  "text": "new Color(0.98f, 0.72f, 0.10f)",
+  "rgba": [
+   0.98,
+   0.72,
+   0.1,
+   1.0
+  ],
+  "hex": "#FAB81A",
+  "hdr": false,
+  "statement": "eventBannerColor = new Color(0.98f, 0.72f, 0.10f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 149,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.78f, 0.84f)",
+  "rgba": [
+   0.12,
+   0.78,
+   0.84,
+   1.0
+  ],
+  "hex": "#1FC7D6",
+  "hdr": false,
+  "statement": "eventBannerColor = new Color(0.12f, 0.78f, 0.84f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 188,
+  "kind": "Color32",
+  "text": "new Color32(10, 17, 29, 255)",
+  "rgba": [
+   0.0392156862745098,
+   0.06666666666666667,
+   0.11372549019607843,
+   1.0
+  ],
+  "hex": "#0A111D",
+  "hdr": false,
+  "statement": "Color32 bg = new Color32(10, 17, 29, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 189,
+  "kind": "Color32",
+  "text": "new Color32(12, 68, 76, 255)",
+  "rgba": [
+   0.047058823529411764,
+   0.26666666666666666,
+   0.2980392156862745,
+   1.0
+  ],
+  "hex": "#0C444C",
+  "hdr": false,
+  "statement": "Color32 headerBg = new Color32(12, 68, 76, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 190,
+  "kind": "Color32",
+  "text": "new Color32(18, 29, 46, 255)",
+  "rgba": [
+   0.07058823529411765,
+   0.11372549019607843,
+   0.1803921568627451,
+   1.0
+  ],
+  "hex": "#121D2E",
+  "hdr": false,
+  "statement": "Color32 cardBg = new Color32(18, 29, 46, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 191,
+  "kind": "Color32",
+  "text": "new Color32(236, 184, 52, 255)",
+  "rgba": [
+   0.9254901960784314,
+   0.7215686274509804,
+   0.20392156862745098,
+   1.0
+  ],
+  "hex": "#ECB834",
+  "hdr": false,
+  "statement": "Color32 gold = new Color32(236, 184, 52, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 192,
+  "kind": "Color32",
+  "text": "new Color32(94, 212, 224, 255)",
+  "rgba": [
+   0.3686274509803922,
+   0.8313725490196079,
+   0.8784313725490196,
+   1.0
+  ],
+  "hex": "#5ED4E0",
+  "hdr": false,
+  "statement": "Color32 cyan = new Color32(94, 212, 224, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 193,
+  "kind": "Color32",
+  "text": "new Color32(242, 246, 252, 255)",
+  "rgba": [
+   0.9490196078431372,
+   0.9647058823529412,
+   0.9882352941176471,
+   1.0
+  ],
+  "hex": "#F2F6FC",
+  "hdr": false,
+  "statement": "Color32 white = new Color32(242, 246, 252, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs",
+  "line": 194,
+  "kind": "Color32",
+  "text": "new Color32(158, 178, 200, 255)",
+  "rgba": [
+   0.6196078431372549,
+   0.6980392156862745,
+   0.7843137254901961,
+   1.0
+  ],
+  "hex": "#9EB2C8",
+  "hdr": false,
+  "statement": "Color32 muted = new Color32(158, 178, 200, 255);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketQualityManager.cs",
+  "line": 120,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "style.normal.textColor = Color.white;"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 174,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.58f, 0.42f, 0.24f)",
+  "rgba": [
+   0.72,
+   0.58,
+   0.42,
+   0.24
+  ],
+  "hex": "#B8946B",
+  "hdr": false,
+  "statement": "pitchDustPool = CreateBurstPool(root, \"PitchBounceDust\", new Color(0.72f, 0.58f, 0.42f, 0.24f), 0.14f, 0.34f, 0.55f, 1.35f, 45f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 176,
+  "kind": "Color",
+  "text": "new Color(0.90f, 0.87f, 0.78f, 0.32f)",
+  "rgba": [
+   0.9,
+   0.87,
+   0.78,
+   0.32
+  ],
+  "hex": "#E6DEC7",
+  "hdr": false,
+  "statement": "batImpactPool = CreateBurstPool(root, \"BatImpactChalk\", new Color(0.90f, 0.87f, 0.78f, 0.32f), 0.05f, 0.14f, 0.28f, 2.2f, 25f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 178,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.72f, 0.52f, 0.38f)",
+  "rgba": [
+   0.84,
+   0.72,
+   0.52,
+   0.38
+  ],
+  "hex": "#D6B885",
+  "hdr": false,
+  "statement": "stumpBreakPool = CreateBurstPool(root, \"StumpImpactDust\", new Color(0.84f, 0.72f, 0.52f, 0.38f), 0.08f, 0.22f, 0.55f, 2.6f, 35f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 236,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.94f, 0.88f, 0.14f)",
+  "rgba": [
+   0.95,
+   0.94,
+   0.88,
+   0.14
+  ],
+  "hex": "#F2F0E0",
+  "hdr": false,
+  "statement": "main.startColor = new Color(0.95f, 0.94f, 0.88f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 264,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.83f, 0.92f, 0.36f)",
+  "rgba": [
+   0.75,
+   0.83,
+   0.92,
+   0.36
+  ],
+  "hex": "#BFD4EB",
+  "hdr": false,
+  "statement": "main.startColor = new Color(0.75f, 0.83f, 0.92f, 0.36f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 306,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "puffMaterial.SetColor(BaseColorId, Color.white);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs",
+  "line": 311,
+  "kind": "Color",
+  "text": "new Color(0.8f, 0.88f, 0.96f, 0.45f)",
+  "rgba": [
+   0.8,
+   0.88,
+   0.96,
+   0.45
+  ],
+  "hex": "#CCE0F5",
+  "hdr": false,
+  "statement": "rainMaterial.SetColor(BaseColorId, new Color(0.8f, 0.88f, 0.96f, 0.45f));"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 159,
+  "kind": "Color",
+  "text": "new Color(0.06f, 0.34f, 0.38f)",
+  "rgba": [
+   0.06,
+   0.34,
+   0.38,
+   1.0
+  ],
+  "hex": "#0F5761",
+  "hdr": false,
+  "statement": "new Color(0.06f, 0.34f, 0.38f), // Meridian teal"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 160,
+  "kind": "Color",
+  "text": "new Color(0.76f, 0.56f, 0.14f)",
+  "rgba": [
+   0.76,
+   0.56,
+   0.14,
+   1.0
+  ],
+  "hex": "#C28F24",
+  "hdr": false,
+  "statement": "new Color(0.76f, 0.56f, 0.14f), // Meridian gold"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 161,
+  "kind": "Color",
+  "text": "new Color(0.68f, 0.14f, 0.16f)",
+  "rgba": [
+   0.68,
+   0.14,
+   0.16,
+   1.0
+  ],
+  "hex": "#AD2429",
+  "hdr": false,
+  "statement": "new Color(0.68f, 0.14f, 0.16f), // Redcliff crimson"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 162,
+  "kind": "Color",
+  "text": "new Color(0.11f, 0.18f, 0.36f)",
+  "rgba": [
+   0.11,
+   0.18,
+   0.36,
+   1.0
+  ],
+  "hex": "#1C2E5C",
+  "hdr": false,
+  "statement": "new Color(0.11f, 0.18f, 0.36f), // Deep navy"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 163,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.85f, 0.86f)",
+  "rgba": [
+   0.84,
+   0.85,
+   0.86,
+   1.0
+  ],
+  "hex": "#D6D9DB",
+  "hdr": false,
+  "statement": "new Color(0.84f, 0.85f, 0.86f), // Cream / white shirt"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 164,
+  "kind": "Color",
+  "text": "new Color(0.22f, 0.25f, 0.30f)",
+  "rgba": [
+   0.22,
+   0.25,
+   0.3,
+   1.0
+  ],
+  "hex": "#38404D",
+  "hdr": false,
+  "statement": "new Color(0.22f, 0.25f, 0.30f), // Charcoal slate"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 165,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.36f, 0.24f)",
+  "rgba": [
+   0.14,
+   0.36,
+   0.24,
+   1.0
+  ],
+  "hex": "#245C3D",
+  "hdr": false,
+  "statement": "new Color(0.14f, 0.36f, 0.24f), // Forest green"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 166,
+  "kind": "Color",
+  "text": "new Color(0.68f, 0.32f, 0.14f)",
+  "rgba": [
+   0.68,
+   0.32,
+   0.14,
+   1.0
+  ],
+  "hex": "#AD5224",
+  "hdr": false,
+  "statement": "new Color(0.68f, 0.32f, 0.14f), // Terracotta"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 167,
+  "kind": "Color",
+  "text": "new Color(0.42f, 0.20f, 0.34f)",
+  "rgba": [
+   0.42,
+   0.2,
+   0.34,
+   1.0
+  ],
+  "hex": "#6B3357",
+  "hdr": false,
+  "statement": "new Color(0.42f, 0.20f, 0.34f), // Burgundy"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 168,
+  "kind": "Color",
+  "text": "new Color(0.56f, 0.66f, 0.78f)",
+  "rgba": [
+   0.56,
+   0.66,
+   0.78,
+   1.0
+  ],
+  "hex": "#8FA8C7",
+  "hdr": false,
+  "statement": "new Color(0.56f, 0.66f, 0.78f), // Powder blue"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 173,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.59f, 0.48f)",
+  "rgba": [
+   0.78,
+   0.59,
+   0.48,
+   1.0
+  ],
+  "hex": "#C7967A",
+  "hdr": false,
+  "statement": "new Color(0.78f, 0.59f, 0.48f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 174,
+  "kind": "Color",
+  "text": "new Color(0.66f, 0.46f, 0.35f)",
+  "rgba": [
+   0.66,
+   0.46,
+   0.35,
+   1.0
+  ],
+  "hex": "#A87559",
+  "hdr": false,
+  "statement": "new Color(0.66f, 0.46f, 0.35f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 175,
+  "kind": "Color",
+  "text": "new Color(0.52f, 0.34f, 0.23f)",
+  "rgba": [
+   0.52,
+   0.34,
+   0.23,
+   1.0
+  ],
+  "hex": "#85573B",
+  "hdr": false,
+  "statement": "new Color(0.52f, 0.34f, 0.23f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 176,
+  "kind": "Color",
+  "text": "new Color(0.36f, 0.23f, 0.16f)",
+  "rgba": [
+   0.36,
+   0.23,
+   0.16,
+   1.0
+  ],
+  "hex": "#5C3B29",
+  "hdr": false,
+  "statement": "new Color(0.36f, 0.23f, 0.16f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 177,
+  "kind": "Color",
+  "text": "new Color(0.84f, 0.68f, 0.57f)",
+  "rgba": [
+   0.84,
+   0.68,
+   0.57,
+   1.0
+  ],
+  "hex": "#D6AD91",
+  "hdr": false,
+  "statement": "new Color(0.84f, 0.68f, 0.57f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 182,
+  "kind": "Color",
+  "text": "new Color(0.10f, 0.12f, 0.16f)",
+  "rgba": [
+   0.1,
+   0.12,
+   0.16,
+   1.0
+  ],
+  "hex": "#1A1F29",
+  "hdr": false,
+  "statement": "new Color(0.10f, 0.12f, 0.16f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 183,
+  "kind": "Color",
+  "text": "new Color(0.15f, 0.18f, 0.24f)",
+  "rgba": [
+   0.15,
+   0.18,
+   0.24,
+   1.0
+  ],
+  "hex": "#262E3D",
+  "hdr": false,
+  "statement": "new Color(0.15f, 0.18f, 0.24f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 184,
+  "kind": "Color",
+  "text": "new Color(0.24f, 0.22f, 0.19f)",
+  "rgba": [
+   0.24,
+   0.22,
+   0.19,
+   1.0
+  ],
+  "hex": "#3D3830",
+  "hdr": false,
+  "statement": "new Color(0.24f, 0.22f, 0.19f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 185,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.22f, 0.28f)",
+  "rgba": [
+   0.18,
+   0.22,
+   0.28,
+   1.0
+  ],
+  "hex": "#2E3847",
+  "hdr": false,
+  "statement": "new Color(0.18f, 0.22f, 0.28f),"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 371,
+  "kind": "Color",
+  "text": "new Color(1f, 0f, 0f, 0.72f)",
+  "rgba": [
+   1.0,
+   0.0,
+   0.0,
+   0.72
+  ],
+  "hex": "#FF0000",
+  "hdr": false,
+  "statement": "Color shirt = new Color(1f, 0f, 0f, 0.72f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 372,
+  "kind": "Color",
+  "text": "new Color(0f, 1f, 0f, 0.92f)",
+  "rgba": [
+   0.0,
+   1.0,
+   0.0,
+   0.92
+  ],
+  "hex": "#00FF00",
+  "hdr": false,
+  "statement": "Color skin = new Color(0f, 1f, 0f, 0.92f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 373,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 1f, 0.25f)",
+  "rgba": [
+   0.0,
+   0.0,
+   1.0,
+   0.25
+  ],
+  "hex": "#0000FF",
+  "hdr": false,
+  "statement": "Color trouser = new Color(0f, 0f, 1f, 0.25f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs",
+  "line": 392,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.05f, 0.95f, 0.98f)",
+  "rgba": [
+   0.05,
+   0.05,
+   0.95,
+   0.98
+  ],
+  "hex": "#0D0DF2",
+  "hdr": false,
+  "statement": "Color darkHair = new Color(0.05f, 0.05f, 0.95f, 0.98f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumLedBoardController.cs",
+  "line": 24,
+  "kind": "Color",
+  "text": "new Color(1f, 0.78f, 0.14f)",
+  "rgba": [
+   1.0,
+   0.78,
+   0.14,
+   1.0
+  ],
+  "hex": "#FFC724",
+  "hdr": false,
+  "statement": "private Color flashColor = new Color(1f, 0.78f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumLedBoardController.cs",
+  "line": 103,
+  "kind": "Color",
+  "text": "new Color(0.98f, 0.16f, 0.14f)",
+  "rgba": [
+   0.98,
+   0.16,
+   0.14,
+   1.0
+  ],
+  "hex": "#FA2924",
+  "hdr": false,
+  "statement": "flashColor = new Color(0.98f, 0.16f, 0.14f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumLedBoardController.cs",
+  "line": 108,
+  "kind": "Color",
+  "text": "new Color(1.0f, 0.78f, 0.10f)",
+  "rgba": [
+   1.0,
+   0.78,
+   0.1,
+   1.0
+  ],
+  "hex": "#FFC71A",
+  "hdr": false,
+  "statement": "flashColor = new Color(1.0f, 0.78f, 0.10f);"
+ },
+ {
+  "file": "Assets/CricketArena/Scripts/Visuals/StadiumLedBoardController.cs",
+  "line": 113,
+  "kind": "Color",
+  "text": "new Color(0.10f, 0.85f, 0.90f)",
+  "rgba": [
+   0.1,
+   0.85,
+   0.9,
+   1.0
+  ],
+  "hex": "#1AD9E6",
+  "hdr": false,
+  "statement": "flashColor = new Color(0.10f, 0.85f, 0.90f);"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 128,
+  "kind": "Color",
+  "text": "new Color(0.13f, 0.35f, 0.17f)",
+  "rgba": [
+   0.13,
+   0.35,
+   0.17,
+   1.0
+  ],
+  "hex": "#21592B",
+  "hdr": false,
+  "statement": "Mat(\"Grass\", new Color(0.13f, 0.35f, 0.17f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 129,
+  "kind": "Color",
+  "text": "new Color(0.6f, 0.45f, 0.28f)",
+  "rgba": [
+   0.6,
+   0.45,
+   0.28,
+   1.0
+  ],
+  "hex": "#997347",
+  "hdr": false,
+  "statement": "Mat(\"Pitch\", new Color(0.6f, 0.45f, 0.28f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 130,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.92f, 0.85f)",
+  "rgba": [
+   0.92,
+   0.92,
+   0.85,
+   1.0
+  ],
+  "hex": "#EBEBD9",
+  "hdr": false,
+  "statement": "Mat(\"Crease\", new Color(0.92f, 0.92f, 0.85f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 131,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.07f, 0.05f)",
+  "rgba": [
+   0.75,
+   0.07,
+   0.05,
+   1.0
+  ],
+  "hex": "#BF120D",
+  "hdr": false,
+  "statement": "Mat(\"BallRed\", new Color(0.75f, 0.07f, 0.05f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 132,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "Mat(\"BallWhite\", Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 133,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.85f, 0.2f)",
+  "rgba": [
+   0.75,
+   0.85,
+   0.2,
+   1.0
+  ],
+  "hex": "#BFD933",
+  "hdr": false,
+  "statement": "Mat(\"BallTennis\", new Color(0.75f, 0.85f, 0.2f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 134,
+  "kind": "Color",
+  "text": "new Color(0.7f, 0.5f, 0.25f)",
+  "rgba": [
+   0.7,
+   0.5,
+   0.25,
+   1.0
+  ],
+  "hex": "#B38040",
+  "hdr": false,
+  "statement": "Mat(\"BatWood\", new Color(0.7f, 0.5f, 0.25f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 135,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.38f, 0.2f)",
+  "rgba": [
+   0.55,
+   0.38,
+   0.2,
+   1.0
+  ],
+  "hex": "#8C6133",
+  "hdr": false,
+  "statement": "Mat(\"StumpWood\", new Color(0.55f, 0.38f, 0.2f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 136,
+  "kind": "Color",
+  "text": "new Color(0.6f, 0.42f, 0.32f)",
+  "rgba": [
+   0.6,
+   0.42,
+   0.32,
+   1.0
+  ],
+  "hex": "#996B52",
+  "hdr": false,
+  "statement": "Mat(\"PlayerSkin\", new Color(0.6f, 0.42f, 0.32f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 137,
+  "kind": "Color",
+  "text": "new Color(0.2f, 0.4f, 0.75f)",
+  "rgba": [
+   0.2,
+   0.4,
+   0.75,
+   1.0
+  ],
+  "hex": "#3366BF",
+  "hdr": false,
+  "statement": "Mat(\"Jersey\", new Color(0.2f, 0.4f, 0.75f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 138,
+  "kind": "Color",
+  "text": "new Color(0.9f, 0.9f, 0.9f)",
+  "rgba": [
+   0.9,
+   0.9,
+   0.9,
+   1.0
+  ],
+  "hex": "#E6E6E6",
+  "hdr": false,
+  "statement": "Mat(\"Pad\", new Color(0.9f, 0.9f, 0.9f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 139,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.85f, 0.85f)",
+  "rgba": [
+   0.85,
+   0.85,
+   0.85,
+   1.0
+  ],
+  "hex": "#D9D9D9",
+  "hdr": false,
+  "statement": "Mat(\"Glove\", new Color(0.85f, 0.85f, 0.85f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 140,
+  "kind": "Color",
+  "text": "new Color(0.1f, 0.1f, 0.1f)",
+  "rgba": [
+   0.1,
+   0.1,
+   0.1,
+   1.0
+  ],
+  "hex": "#1A1A1A",
+  "hdr": false,
+  "statement": "Mat(\"Shoe\", new Color(0.1f, 0.1f, 0.1f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 141,
+  "kind": "Color",
+  "text": "new Color(0.15f, 0.15f, 0.2f)",
+  "rgba": [
+   0.15,
+   0.15,
+   0.2,
+   1.0
+  ],
+  "hex": "#262633",
+  "hdr": false,
+  "statement": "Mat(\"UmpireCoat\", new Color(0.15f, 0.15f, 0.2f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 165,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.07f, 0.05f)",
+  "rgba": [
+   0.75,
+   0.07,
+   0.05,
+   1.0
+  ],
+  "hex": "#BF120D",
+  "hdr": false,
+  "statement": "var redBall = CreateBallPrefab(\"RedCricketBall\", Mat(\"BallRed\", new Color(0.75f, 0.07f, 0.05f)), 0.072f, 0.16f);"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 166,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "var whiteBall = CreateBallPrefab(\"WhiteCricketBall\", Mat(\"BallWhite\", Color.white), 0.072f, 0.16f);"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 167,
+  "kind": "Color",
+  "text": "new Color(0.75f, 0.85f, 0.2f)",
+  "rgba": [
+   0.75,
+   0.85,
+   0.2,
+   1.0
+  ],
+  "hex": "#BFD933",
+  "hdr": false,
+  "statement": "var tennisBall = CreateBallPrefab(\"TennisCricketBall\", Mat(\"BallTennis\", new Color(0.75f, 0.85f, 0.2f)), 0.072f, 0.14f);"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 187,
+  "kind": "Color",
+  "text": "new Color(0.7f, 0.5f, 0.25f)",
+  "rgba": [
+   0.7,
+   0.5,
+   0.25,
+   1.0
+  ],
+  "hex": "#B38040",
+  "hdr": false,
+  "statement": "meshRenderer.sharedMaterial = Mat(\"BatWood\", new Color(0.7f, 0.5f, 0.25f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 234,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.38f, 0.2f)",
+  "rgba": [
+   0.55,
+   0.38,
+   0.2,
+   1.0
+  ],
+  "hex": "#8C6133",
+  "hdr": false,
+  "statement": "var wood = Mat(\"StumpWood\", new Color(0.55f, 0.38f, 0.2f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 1554,
+  "kind": "Color",
+  "text": "new Color(0.13f, 0.35f, 0.17f)",
+  "rgba": [
+   0.13,
+   0.35,
+   0.17,
+   1.0
+  ],
+  "hex": "#21592B",
+  "hdr": false,
+  "statement": "ground.GetComponent<Renderer>().sharedMaterial = Mat(\"Grass\", new Color(0.13f, 0.35f, 0.17f));"
+ },
+ {
+  "file": "Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+  "line": 1559,
+  "kind": "Color",
+  "text": "new Color(0.6f, 0.45f, 0.28f)",
+  "rgba": [
+   0.6,
+   0.45,
+   0.28,
+   1.0
+  ],
+  "hex": "#997347",
+  "hdr": false,
+  "statement": "pitch.GetComponent<Renderer>().sharedMaterial = Mat(\"Pitch\", new Color(0.6f, 0.45f, 0.28f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 19,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.32f, 0.16f)",
+  "rgba": [
+   0.12,
+   0.32,
+   0.16,
+   1.0
+  ],
+  "hex": "#1F5229",
+  "hdr": false,
+  "statement": "Material grass = MakeMaterial(\"Grass\", new Color(0.12f, 0.32f, 0.16f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 20,
+  "kind": "Color",
+  "text": "new Color(0.58f, 0.43f, 0.27f)",
+  "rgba": [
+   0.58,
+   0.43,
+   0.27,
+   1.0
+  ],
+  "hex": "#946E45",
+  "hdr": false,
+  "statement": "Material pitchMat = MakeMaterial(\"Pitch\", new Color(0.58f, 0.43f, 0.27f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 21,
+  "kind": "Color",
+  "text": "new Color(0.9f, 0.9f, 0.82f)",
+  "rgba": [
+   0.9,
+   0.9,
+   0.82,
+   1.0
+  ],
+  "hex": "#E6E6D1",
+  "hdr": false,
+  "statement": "Material white = MakeMaterial(\"Crease\", new Color(0.9f, 0.9f, 0.82f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 22,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.06f, 0.04f)",
+  "rgba": [
+   0.72,
+   0.06,
+   0.04,
+   1.0
+  ],
+  "hex": "#B80F0A",
+  "hdr": false,
+  "statement": "Material red = MakeMaterial(\"Ball\", new Color(0.72f, 0.06f, 0.04f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 23,
+  "kind": "Color",
+  "text": "new Color(0.08f, 0.28f, 0.72f)",
+  "rgba": [
+   0.08,
+   0.28,
+   0.72,
+   1.0
+  ],
+  "hex": "#1447B8",
+  "hdr": false,
+  "statement": "Material blue = MakeMaterial(\"Player Blue\", new Color(0.08f, 0.28f, 0.72f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 24,
+  "kind": "Color",
+  "text": "new Color(0.68f, 0.48f, 0.23f)",
+  "rgba": [
+   0.68,
+   0.48,
+   0.23,
+   1.0
+  ],
+  "hex": "#AD7A3B",
+  "hdr": false,
+  "statement": "Material wood = MakeMaterial(\"Bat Wood\", new Color(0.68f, 0.48f, 0.23f));"
+ },
+ {
+  "file": "Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+  "line": 28,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.58f, 0.62f)",
+  "rgba": [
+   0.55,
+   0.58,
+   0.62,
+   1.0
+  ],
+  "hex": "#8C949E",
+  "hdr": false,
+  "statement": "RenderSettings.ambientLight = new Color(0.55f, 0.58f, 0.62f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/CricketPrototypeGame.cs",
+  "line": 438,
+  "kind": "Named",
+  "text": "Color.green",
+  "rgba": [
+   0,
+   1,
+   0,
+   1.0
+  ],
+  "hex": "#00FF00",
+  "hdr": false,
+  "statement": "GUIStyle cueStyle = new GUIStyle(GUI.skin.label) { fontSize = 15, fontStyle = FontStyle.Bold, normal = { textColor = Color.green } };"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Gameplay/Animation/CricketAnimationIK.cs",
+  "line": 152,
+  "kind": "Named",
+  "text": "Color.green",
+  "rgba": [
+   0,
+   1,
+   0,
+   1.0
+  ],
+  "hex": "#00FF00",
+  "hdr": false,
+  "statement": "Gizmos.color = Color.green;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Gameplay/Animation/CricketAnimationIK.cs",
+  "line": 157,
+  "kind": "Named",
+  "text": "Color.red",
+  "rgba": [
+   1,
+   0,
+   0,
+   1.0
+  ],
+  "hex": "#FF0000",
+  "hdr": false,
+  "statement": "Gizmos.color = Color.red;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Gameplay/Bowling/BowlerInputController.cs",
+  "line": 188,
+  "kind": "Color",
+  "text": "new Color(1f, 0.55f, 0.1f, 1f)",
+  "rgba": [
+   1.0,
+   0.55,
+   0.1,
+   1.0
+  ],
+  "hex": "#FF8C1A",
+  "hdr": false,
+  "statement": "Color tint = new Color(1f, 0.55f, 0.1f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Gameplay/Fielding/FieldingManager.cs",
+  "line": 26,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.35f, 0.2f, 1f)",
+  "rgba": [
+   0.85,
+   0.35,
+   0.2,
+   1.0
+  ],
+  "hex": "#D95933",
+  "hdr": false,
+  "statement": "public Color fielderTint = new Color(0.85f, 0.35f, 0.2f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Gameplay/Fielding/FieldingManager.cs",
+  "line": 285,
+  "kind": "Named",
+  "text": "Color.clear",
+  "rgba": [
+   0,
+   0,
+   0,
+   0.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "if (renderer == null || fielderTint == Color.clear) return;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/Camera/CricketCameraDirector.cs",
+  "line": 740,
+  "kind": "Named",
+  "text": "Color.black",
+  "rgba": [
+   0,
+   0,
+   0,
+   1.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "cam.backgroundColor = Color.black;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearance.cs",
+  "line": 42,
+  "kind": "Color",
+  "text": "new Color(0.48f, 0.31f, 0.22f)",
+  "rgba": [
+   0.48,
+   0.31,
+   0.22,
+   1.0
+  ],
+  "hex": "#7A4F38",
+  "hdr": false,
+  "statement": "[SerializeField] private Color skinTone = new Color(0.48f, 0.31f, 0.22f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearance.cs",
+  "line": 43,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.09f, 0.07f)",
+  "rgba": [
+   0.12,
+   0.09,
+   0.07,
+   1.0
+  ],
+  "hex": "#1F1712",
+  "hdr": false,
+  "statement": "[SerializeField] private Color hairColor = new Color(0.12f, 0.09f, 0.07f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearance.cs",
+  "line": 44,
+  "kind": "Color",
+  "text": "new Color(0.12f, 0.09f, 0.07f)",
+  "rgba": [
+   0.12,
+   0.09,
+   0.07,
+   1.0
+  ],
+  "hex": "#1F1712",
+  "hdr": false,
+  "statement": "[SerializeField] private Color facialHairColor = new Color(0.12f, 0.09f, 0.07f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1034,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "color = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1089,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "text.color = team != null ? team.Secondary : Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1139,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "color = team != null ? Color.Lerp(team.Gloves, Color.white, 0.55f) : Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1139,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "color = team != null ? Color.Lerp(team.Gloves, Color.white, 0.55f) : Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1144,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.20f, 0.20f)",
+  "rgba": [
+   0.18,
+   0.2,
+   0.2,
+   1.0
+  ],
+  "hex": "#2E3333",
+  "hdr": false,
+  "statement": "color = team != null ? team.Helmet : new Color(0.18f, 0.20f, 0.20f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1148,
+  "kind": "Color",
+  "text": "new Color(0.14f, 0.09f, 0.06f)",
+  "rgba": [
+   0.14,
+   0.09,
+   0.06,
+   1.0
+  ],
+  "hex": "#24170F",
+  "hdr": false,
+  "statement": "if (ContainsAny(key, \"iris\", \"pupil\")) { color = new Color(0.14f, 0.09f, 0.06f); return true; }"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1149,
+  "kind": "Named",
+  "text": "Color.black",
+  "rgba": [
+   0,
+   0,
+   0,
+   1.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "if (ContainsAny(key, \"eyebrow\", \"eyelash\")) { color = Color.Lerp(appearance.HairColor, Color.black, 0.35f); return true; }"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1150,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.91f, 0.89f)",
+  "rgba": [
+   0.92,
+   0.91,
+   0.89,
+   1.0
+  ],
+  "hex": "#EBE8E3",
+  "hdr": false,
+  "statement": "if (ContainsAny(key, \"eyes\", \"sclera\", \"eyeball\")) { color = new Color(0.92f, 0.91f, 0.89f); return true; }"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+  "line": 1151,
+  "kind": "Color",
+  "text": "new Color(0.90f, 0.88f, 0.84f)",
+  "rgba": [
+   0.9,
+   0.88,
+   0.84,
+   1.0
+  ],
+  "hex": "#E6E0D6",
+  "hdr": false,
+  "statement": "if (ContainsAny(key, \"teeth\")) { color = new Color(0.90f, 0.88f, 0.84f); return true; }"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 20,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color primary = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 21,
+  "kind": "Named",
+  "text": "Color.gray",
+  "rgba": [
+   0.5,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "hex": "#808080",
+  "hdr": false,
+  "statement": "[SerializeField] private Color secondary = Color.gray;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 22,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color sleeves = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 23,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color trousers = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 24,
+  "kind": "Named",
+  "text": "Color.black",
+  "rgba": [
+   0,
+   0,
+   0,
+   1.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "[SerializeField] private Color helmet = Color.black;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 25,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color gloves = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs",
+  "line": 26,
+  "kind": "Named",
+  "text": "Color.black",
+  "rgba": [
+   0,
+   0,
+   0,
+   1.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "[SerializeField] private Color shoes = Color.black;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/BallTrackingSystem.cs",
+  "line": 41,
+  "kind": "Color",
+  "text": "new Color(1f, 0.25f, 0.2f, 0.9f)",
+  "rgba": [
+   1.0,
+   0.25,
+   0.2,
+   0.9
+  ],
+  "hex": "#FF4033",
+  "hdr": false,
+  "statement": "[SerializeField] private Color deliveryColor = new Color(1f, 0.25f, 0.2f, 0.9f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/BallTrackingSystem.cs",
+  "line": 42,
+  "kind": "Color",
+  "text": "new Color(1f, 0.8f, 0.1f, 0.95f)",
+  "rgba": [
+   1.0,
+   0.8,
+   0.1,
+   0.95
+  ],
+  "hex": "#FFCC1A",
+  "hdr": false,
+  "statement": "[SerializeField] private Color pitchedColor = new Color(1f, 0.8f, 0.1f, 0.95f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/BallTrackingSystem.cs",
+  "line": 43,
+  "kind": "Color",
+  "text": "new Color(0.15f, 0.95f, 1f, 0.95f)",
+  "rgba": [
+   0.15,
+   0.95,
+   1.0,
+   0.95
+  ],
+  "hex": "#26F2FF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color hitColor = new Color(0.15f, 0.95f, 1f, 0.95f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/BallTrackingSystem.cs",
+  "line": 371,
+  "kind": "Color",
+  "text": "new Color(1f, 0.35f, 0.2f)",
+  "rgba": [
+   1.0,
+   0.35,
+   0.2,
+   1.0
+  ],
+  "hex": "#FF5933",
+  "hdr": false,
+  "statement": "new[] { new GradientColorKey(new Color(1f, 0.35f, 0.2f), 0f), new GradientColorKey(new Color(0.2f, 0.95f, 1f), 1f) },"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/BallTrackingSystem.cs",
+  "line": 371,
+  "kind": "Color",
+  "text": "new Color(0.2f, 0.95f, 1f)",
+  "rgba": [
+   0.2,
+   0.95,
+   1.0,
+   1.0
+  ],
+  "hex": "#33F2FF",
+  "hdr": false,
+  "statement": "new[] { new GradientColorKey(new Color(1f, 0.35f, 0.2f), 0f), new GradientColorKey(new Color(0.2f, 0.95f, 1f), 1f) },"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CameraSwitcher.cs",
+  "line": 47,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.35f, 0.16f, 0.96f)",
+  "rgba": [
+   0.05,
+   0.35,
+   0.16,
+   0.96
+  ],
+  "hex": "#0D5929",
+  "hdr": false,
+  "statement": "[SerializeField] private Color frameColor = new Color(0.05f, 0.35f, 0.16f, 0.96f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CameraSwitcher.cs",
+  "line": 49,
+  "kind": "Color",
+  "text": "new Color(0.02f, 0.16f, 0.07f, 0.98f)",
+  "rgba": [
+   0.02,
+   0.16,
+   0.07,
+   0.98
+  ],
+  "hex": "#052912",
+  "hdr": false,
+  "statement": "[SerializeField] private Color frameHeaderColor = new Color(0.02f, 0.16f, 0.07f, 0.98f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CameraSwitcher.cs",
+  "line": 54,
+  "kind": "Color",
+  "text": "new Color(0.03f, 0.10f, 0.05f, 0.88f)",
+  "rgba": [
+   0.03,
+   0.1,
+   0.05,
+   0.88
+  ],
+  "hex": "#081A0D",
+  "hdr": false,
+  "statement": "[SerializeField] private Color minimapBackground = new Color(0.03f, 0.10f, 0.05f, 0.88f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CameraSwitcher.cs",
+  "line": 368,
+  "kind": "Color",
+  "text": "new Color(0.72f, 1f, 0.80f)",
+  "rgba": [
+   0.72,
+   1.0,
+   0.8,
+   1.0
+  ],
+  "hex": "#B8FFCC",
+  "hdr": false,
+  "statement": "frameTitleText.color = new Color(0.72f, 1f, 0.80f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CameraSwitcher.cs",
+  "line": 385,
+  "kind": "Color",
+  "text": "new Color(0.55f, 0.85f, 0.65f, 0.9f)",
+  "rgba": [
+   0.55,
+   0.85,
+   0.65,
+   0.9
+  ],
+  "hex": "#8CD9A6",
+  "hdr": false,
+  "statement": "hintText.color = new Color(0.55f, 0.85f, 0.65f, 0.9f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CricketPitchVisualizer.cs",
+  "line": 36,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color pitchLineColor = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CricketPitchVisualizer.cs",
+  "line": 37,
+  "kind": "Color",
+  "text": "new Color(1f, 1f, 1f, 0.55f)",
+  "rgba": [
+   1.0,
+   1.0,
+   1.0,
+   0.55
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color innerCircleColor = new Color(1f, 1f, 1f, 0.55f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/CricketPitchVisualizer.cs",
+  "line": 38,
+  "kind": "Color",
+  "text": "new Color(1f, 0.85f, 0.1f, 0.9f)",
+  "rgba": [
+   1.0,
+   0.85,
+   0.1,
+   0.9
+  ],
+  "hex": "#FFD91A",
+  "hdr": false,
+  "statement": "[SerializeField] private Color boundaryColor = new Color(1f, 0.85f, 0.1f, 0.9f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 47,
+  "kind": "Color",
+  "text": "new Color(0.1f, 0.85f, 1f, 1f)",
+  "rgba": [
+   0.1,
+   0.85,
+   1.0,
+   1.0
+  ],
+  "hex": "#1AD9FF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color strikerColor = new Color(0.1f, 0.85f, 1f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 48,
+  "kind": "Color",
+  "text": "new Color(0.35f, 0.65f, 1f, 1f)",
+  "rgba": [
+   0.35,
+   0.65,
+   1.0,
+   1.0
+  ],
+  "hex": "#59A6FF",
+  "hdr": false,
+  "statement": "[SerializeField] private Color nonStrikerColor = new Color(0.35f, 0.65f, 1f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 49,
+  "kind": "Color",
+  "text": "new Color(1f, 0.45f, 0.1f, 1f)",
+  "rgba": [
+   1.0,
+   0.45,
+   0.1,
+   1.0
+  ],
+  "hex": "#FF731A",
+  "hdr": false,
+  "statement": "[SerializeField] private Color bowlerColor = new Color(1f, 0.45f, 0.1f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 50,
+  "kind": "Color",
+  "text": "new Color(1f, 0.85f, 0.15f, 1f)",
+  "rgba": [
+   1.0,
+   0.85,
+   0.15,
+   1.0
+  ],
+  "hex": "#FFD926",
+  "hdr": false,
+  "statement": "[SerializeField] private Color wicketkeeperColor = new Color(1f, 0.85f, 0.15f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 51,
+  "kind": "Color",
+  "text": "new Color(0.2f, 0.95f, 0.45f, 1f)",
+  "rgba": [
+   0.2,
+   0.95,
+   0.45,
+   1.0
+  ],
+  "hex": "#33F273",
+  "hdr": false,
+  "statement": "[SerializeField] private Color fielderColor = new Color(0.2f, 0.95f, 0.45f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 216,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "label.color = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/PlayerPositionTracker.cs",
+  "line": 225,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 0f, 0.85f)",
+  "rgba": [
+   0.0,
+   0.0,
+   0.0,
+   0.85
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "outline.effectColor = new Color(0f, 0f, 0f, 0.85f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 36,
+  "kind": "Color",
+  "text": "new Color(0.045f, 0.075f, 0.12f, 0.9f)",
+  "rgba": [
+   0.045,
+   0.075,
+   0.12,
+   0.9
+  ],
+  "hex": "#0B131F",
+  "hdr": false,
+  "statement": "private static readonly Color PanelBackground = new Color(0.045f, 0.075f, 0.12f, 0.9f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 37,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.82f, 0.95f, 1f)",
+  "rgba": [
+   0.72,
+   0.82,
+   0.95,
+   1.0
+  ],
+  "hex": "#B8D1F2",
+  "hdr": false,
+  "statement": "private static readonly Color MutedTextColor = new Color(0.72f, 0.82f, 0.95f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 38,
+  "kind": "Color",
+  "text": "new Color(1f, 0.85f, 0.1f, 1f)",
+  "rgba": [
+   1.0,
+   0.85,
+   0.1,
+   1.0
+  ],
+  "hex": "#FFD91A",
+  "hdr": false,
+  "statement": "private static readonly Color AccentTextColor = new Color(1f, 0.85f, 0.1f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 39,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.72f, 0.30f, 1f)",
+  "rgba": [
+   0.18,
+   0.72,
+   0.3,
+   1.0
+  ],
+  "hex": "#2EB84D",
+  "hdr": false,
+  "statement": "private static readonly Color ToggleOnColor = new Color(0.18f, 0.72f, 0.30f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 40,
+  "kind": "Color",
+  "text": "new Color(0.25f, 0.3f, 0.38f, 1f)",
+  "rgba": [
+   0.25,
+   0.3,
+   0.38,
+   1.0
+  ],
+  "hex": "#404D61",
+  "hdr": false,
+  "statement": "private static readonly Color ToggleOffColor = new Color(0.25f, 0.3f, 0.38f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 114,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "ballSpeedText = CreateText(panelRoot.transform, \"Speed\", \"SPEED: 0.0 km/h\", 18, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/TacticalMap/TacticalMapUI.cs",
+  "line": 153,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "var text = CreateText(go.transform, \"Label\", label, 16, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 139,
+  "kind": "Color",
+  "text": "new Color(0.25f, 0.85f, 0.38f, 1f)",
+  "rgba": [
+   0.25,
+   0.85,
+   0.38,
+   1.0
+  ],
+  "hex": "#40D961",
+  "hdr": false,
+  "statement": "public void ShowFour() => ShowBanner(\"FOUR!\", new Color(0.25f, 0.85f, 0.38f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 140,
+  "kind": "Color",
+  "text": "new Color(0.2f, 0.85f, 0.95f, 1f)",
+  "rgba": [
+   0.2,
+   0.85,
+   0.95,
+   1.0
+  ],
+  "hex": "#33D9F2",
+  "hdr": false,
+  "statement": "public void ShowSix() => ShowBanner(\"SIX!\", new Color(0.2f, 0.85f, 0.95f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 141,
+  "kind": "Color",
+  "text": "new Color(0.95f, 0.18f, 0.16f, 1f)",
+  "rgba": [
+   0.95,
+   0.18,
+   0.16,
+   1.0
+  ],
+  "hex": "#F22E29",
+  "hdr": false,
+  "statement": "public void ShowWicket() => ShowBanner(\"WICKET!\", new Color(0.95f, 0.18f, 0.16f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 142,
+  "kind": "Color",
+  "text": "new Color(1f, 0.6f, 0.15f, 1f)",
+  "rgba": [
+   1.0,
+   0.6,
+   0.15,
+   1.0
+  ],
+  "hex": "#FF9926",
+  "hdr": false,
+  "statement": "public void ShowNoBall() => ShowBanner(\"NO BALL\", new Color(1f, 0.6f, 0.15f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 143,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "public void ShowFreeHit() => ShowBanner(\"FREE HIT\", new Color(0.96f, 0.88f, 0.18f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 144,
+  "kind": "Color",
+  "text": "new Color(1f, 0.72f, 0.2f, 1f)",
+  "rgba": [
+   1.0,
+   0.72,
+   0.2,
+   1.0
+  ],
+  "hex": "#FFB833",
+  "hdr": false,
+  "statement": "public void ShowWide() => ShowBanner(\"WIDE\", new Color(1f, 0.72f, 0.2f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 145,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.84f, 0.9f, 1f)",
+  "rgba": [
+   0.78,
+   0.84,
+   0.9,
+   1.0
+  ],
+  "hex": "#C7D6E6",
+  "hdr": false,
+  "statement": "public void ShowDotBall() => ShowBanner(\"DOT BALL\", new Color(0.78f, 0.84f, 0.9f, 1f), 1.1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 146,
+  "kind": "Color",
+  "text": "new Color(0.4f, 0.75f, 1f, 1f)",
+  "rgba": [
+   0.4,
+   0.75,
+   1.0,
+   1.0
+  ],
+  "hex": "#66BFFF",
+  "hdr": false,
+  "statement": "public void ShowOverComplete() => ShowBanner(\"OVER COMPLETE\", new Color(0.4f, 0.75f, 1f, 1f), 1.4f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 318,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "text.color = Color.white;"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketHudEventBanner.cs",
+  "line": 330,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 0f, 0.85f)",
+  "rgba": [
+   0.0,
+   0.0,
+   0.0,
+   0.85
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "shadow.effectColor = new Color(0f, 0f, 0f, 0.85f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 34,
+  "kind": "Color",
+  "text": "new Color(0.045f, 0.075f, 0.12f, 0.94f)",
+  "rgba": [
+   0.045,
+   0.075,
+   0.12,
+   0.94
+  ],
+  "hex": "#0B131F",
+  "hdr": false,
+  "statement": "private static readonly Color ScoreboardBackground = new Color(0.045f, 0.075f, 0.12f, 0.94f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 35,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.16f, 0.14f, 1f)",
+  "rgba": [
+   0.92,
+   0.16,
+   0.14,
+   1.0
+  ],
+  "hex": "#EB2924",
+  "hdr": false,
+  "statement": "private static readonly Color WicketColor = new Color(0.92f, 0.16f, 0.14f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 36,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "private static readonly Color FreeHitColor = new Color(0.96f, 0.88f, 0.18f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 37,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.82f, 0.95f, 1f)",
+  "rgba": [
+   0.72,
+   0.82,
+   0.95,
+   1.0
+  ],
+  "hex": "#B8D1F2",
+  "hdr": false,
+  "statement": "private static readonly Color MutedTextColor = new Color(0.72f, 0.82f, 0.95f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 38,
+  "kind": "Color",
+  "text": "new Color(0.65f, 0.9f, 0.7f, 1f)",
+  "rgba": [
+   0.65,
+   0.9,
+   0.7,
+   1.0
+  ],
+  "hex": "#A6E6B3",
+  "hdr": false,
+  "statement": "private static readonly Color GuardTextColor = new Color(0.65f, 0.9f, 0.7f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 39,
+  "kind": "Color",
+  "text": "new Color(0.18f, 0.72f, 0.30f, 1f)",
+  "rgba": [
+   0.18,
+   0.72,
+   0.3,
+   1.0
+  ],
+  "hex": "#2EB84D",
+  "hdr": false,
+  "statement": "private static readonly Color MeterGreen = new Color(0.18f, 0.72f, 0.30f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 40,
+  "kind": "Color",
+  "text": "new Color(0.82f, 0.16f, 0.14f, 1f)",
+  "rgba": [
+   0.82,
+   0.16,
+   0.14,
+   1.0
+  ],
+  "hex": "#D12924",
+  "hdr": false,
+  "statement": "private static readonly Color MeterRed = new Color(0.82f, 0.16f, 0.14f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 41,
+  "kind": "Color",
+  "text": "new Color(1f, 0.82f, 0.15f, 1f)",
+  "rgba": [
+   1.0,
+   0.82,
+   0.15,
+   1.0
+  ],
+  "hex": "#FFD126",
+  "hdr": false,
+  "statement": "private static readonly Color TimingPerfectColor = new Color(1f, 0.82f, 0.15f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 42,
+  "kind": "Color",
+  "text": "new Color(0.30f, 0.90f, 0.35f, 1f)",
+  "rgba": [
+   0.3,
+   0.9,
+   0.35,
+   1.0
+  ],
+  "hex": "#4DE659",
+  "hdr": false,
+  "statement": "private static readonly Color TimingGoodColor = new Color(0.30f, 0.90f, 0.35f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 43,
+  "kind": "Color",
+  "text": "new Color(1f, 0.55f, 0.10f, 1f)",
+  "rgba": [
+   1.0,
+   0.55,
+   0.1,
+   1.0
+  ],
+  "hex": "#FF8C1A",
+  "hdr": false,
+  "statement": "private static readonly Color TimingMistimedColor = new Color(1f, 0.55f, 0.10f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 44,
+  "kind": "Color",
+  "text": "new Color(0.92f, 0.20f, 0.16f, 1f)",
+  "rgba": [
+   0.92,
+   0.2,
+   0.16,
+   1.0
+  ],
+  "hex": "#EB3329",
+  "hdr": false,
+  "statement": "private static readonly Color TimingMissedColor = new Color(0.92f, 0.20f, 0.16f, 1f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 467,
+  "kind": "Color",
+  "text": "new Color(0.03f, 0.05f, 0.09f, 0.88f)",
+  "rgba": [
+   0.03,
+   0.05,
+   0.09,
+   0.88
+  ],
+  "hex": "#080D17",
+  "hdr": false,
+  "statement": "background.color = new Color(0.03f, 0.05f, 0.09f, 0.88f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 529,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "ConfigureText(text, textObject, 20, TextAnchor.UpperLeft, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 783,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "teamScoreText = CreateColumnText(left, \"TeamScoreText\", 38, TextAnchor.UpperLeft, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 785,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "strikerText = CreateColumnText(left, \"StrikerText\", 26, TextAnchor.UpperLeft, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 789,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "oversText = CreateColumnText(middle, \"OversText\", 32, TextAnchor.UpperCenter, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 790,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "targetText = CreateColumnText(middle, \"TargetText\", 32, TextAnchor.UpperCenter, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 794,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "bowlerText = CreateColumnText(right, \"BowlerText\", 32, TextAnchor.UpperRight, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 854,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 0f, 0.62f)",
+  "rgba": [
+   0.0,
+   0.0,
+   0.0,
+   0.62
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "frame.color = new Color(0f, 0f, 0f, 0.62f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/CricketMatchHud.cs",
+  "line": 870,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "meterLabel = CreateOverlayText(group.transform, \"MeterLabel\", 26, Color.white, TextAnchor.LowerCenter,"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 282,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 0f, 0.85f)",
+  "rgba": [
+   0.0,
+   0.0,
+   0.0,
+   0.85
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "dim.color = new Color(0f, 0f, 0f, 0.85f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 295,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.08f, 0.13f, 0.97f)",
+  "rgba": [
+   0.05,
+   0.08,
+   0.13,
+   0.97
+  ],
+  "hex": "#0D1421",
+  "hdr": false,
+  "statement": "panelBackground.color = new Color(0.05f, 0.08f, 0.13f, 0.97f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 307,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "new Color(0.96f, 0.88f, 0.18f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 310,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "summaryText = CreateText(panel.transform, \"InningsSummaryText\", 34, TextAnchor.MiddleCenter, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 312,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.93f, 1f, 1f)",
+  "rgba": [
+   0.85,
+   0.93,
+   1.0,
+   1.0
+  ],
+  "hex": "#D9EDFF",
+  "hdr": false,
+  "statement": "new Color(0.85f, 0.93f, 1f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 314,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.86f, 0.78f, 1f)",
+  "rgba": [
+   0.72,
+   0.86,
+   0.78,
+   1.0
+  ],
+  "hex": "#B8DBC7",
+  "hdr": false,
+  "statement": "new Color(0.72f, 0.86f, 0.78f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 316,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.86f, 0.95f, 1f)",
+  "rgba": [
+   0.78,
+   0.86,
+   0.95,
+   1.0
+  ],
+  "hex": "#C7DBF2",
+  "hdr": false,
+  "statement": "new Color(0.78f, 0.86f, 0.95f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/InningsSummaryPanel.cs",
+  "line": 318,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "new Color(0.96f, 0.88f, 0.18f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 135,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 0f, 0.82f)",
+  "rgba": [
+   0.0,
+   0.0,
+   0.0,
+   0.82
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "dim.color = new Color(0f, 0f, 0f, 0.82f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 148,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.08f, 0.13f, 0.97f)",
+  "rgba": [
+   0.05,
+   0.08,
+   0.13,
+   0.97
+  ],
+  "hex": "#0D1421",
+  "hdr": false,
+  "statement": "panelBackground.color = new Color(0.05f, 0.08f, 0.13f, 0.97f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 160,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "new Color(0.96f, 0.88f, 0.18f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 166,
+  "kind": "Named",
+  "text": "Color.clear",
+  "rgba": [
+   0,
+   0,
+   0,
+   0.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "CreateText(panel.transform, \"SpacerText\", 10, TextAnchor.MiddleCenter, Color.clear).text = \" \";"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 168,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "option1Text = CreateText(panel.transform, \"Option1Text\", 34, TextAnchor.MiddleLeft, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 171,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "option2Text = CreateText(panel.transform, \"Option2Text\", 34, TextAnchor.MiddleLeft, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 174,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "option3Text = CreateText(panel.transform, \"Option3Text\", 34, TextAnchor.MiddleLeft, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 177,
+  "kind": "Named",
+  "text": "Color.clear",
+  "rgba": [
+   0,
+   0,
+   0,
+   0.0
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "CreateText(panel.transform, \"SpacerText2\", 10, TextAnchor.MiddleCenter, Color.clear).text = \" \";"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 180,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.86f, 0.95f, 1f)",
+  "rgba": [
+   0.78,
+   0.86,
+   0.95,
+   1.0
+  ],
+  "hex": "#C7DBF2",
+  "hdr": false,
+  "statement": "new Color(0.78f, 0.86f, 0.95f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchModeMenu.cs",
+  "line": 184,
+  "kind": "Color",
+  "text": "new Color(0.6f, 0.68f, 0.78f, 1f)",
+  "rgba": [
+   0.6,
+   0.68,
+   0.78,
+   1.0
+  ],
+  "hex": "#99ADC7",
+  "hdr": false,
+  "statement": "new Color(0.6f, 0.68f, 0.78f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 341,
+  "kind": "Color",
+  "text": "new Color(0f, 0f, 0f, 0.88f)",
+  "rgba": [
+   0.0,
+   0.0,
+   0.0,
+   0.88
+  ],
+  "hex": "#000000",
+  "hdr": false,
+  "statement": "dim.color = new Color(0f, 0f, 0f, 0.88f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 354,
+  "kind": "Color",
+  "text": "new Color(0.05f, 0.08f, 0.13f, 0.97f)",
+  "rgba": [
+   0.05,
+   0.08,
+   0.13,
+   0.97
+  ],
+  "hex": "#0D1421",
+  "hdr": false,
+  "statement": "panelBackground.color = new Color(0.05f, 0.08f, 0.13f, 0.97f);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 366,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "new Color(0.96f, 0.88f, 0.18f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 369,
+  "kind": "Named",
+  "text": "Color.white",
+  "rgba": [
+   1,
+   1,
+   1,
+   1.0
+  ],
+  "hex": "#FFFFFF",
+  "hdr": false,
+  "statement": "resultText = CreateText(panel.transform, \"ResultText\", 42, TextAnchor.MiddleCenter, Color.white);"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 372,
+  "kind": "Color",
+  "text": "new Color(0.85f, 0.93f, 1f, 1f)",
+  "rgba": [
+   0.85,
+   0.93,
+   1.0,
+   1.0
+  ],
+  "hex": "#D9EDFF",
+  "hdr": false,
+  "statement": "new Color(0.85f, 0.93f, 1f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 375,
+  "kind": "Color",
+  "text": "new Color(0.78f, 0.86f, 0.95f, 1f)",
+  "rgba": [
+   0.78,
+   0.86,
+   0.95,
+   1.0
+  ],
+  "hex": "#C7DBF2",
+  "hdr": false,
+  "statement": "new Color(0.78f, 0.86f, 0.95f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 378,
+  "kind": "Color",
+  "text": "new Color(0.72f, 0.86f, 0.78f, 1f)",
+  "rgba": [
+   0.72,
+   0.86,
+   0.78,
+   1.0
+  ],
+  "hex": "#B8DBC7",
+  "hdr": false,
+  "statement": "new Color(0.72f, 0.86f, 0.78f, 1f));"
+ },
+ {
+  "file": "Assets/_Cricket/Scripts/Presentation/UI/MatchResultPanel.cs",
+  "line": 381,
+  "kind": "Color",
+  "text": "new Color(0.96f, 0.88f, 0.18f, 1f)",
+  "rgba": [
+   0.96,
+   0.88,
+   0.18,
+   1.0
+  ],
+  "hex": "#F5E02E",
+  "hdr": false,
+  "statement": "new Color(0.96f, 0.88f, 0.18f, 1f));"
+ }
+]

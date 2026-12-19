@@ -1,0 +1,43 @@
+{
+  "rigStandard": "Unity Humanoid Avatar Compatible (28 Bones)",
+  "rootBone": "Hips",
+  "humanoidBoneMapping": {
+    "Hips": "Hips",
+    "Spine": "Spine",
+    "Chest": "Chest",
+    "UpperChest": "UpperChest",
+    "Neck": "Neck",
+    "Head": "Head",
+    "LeftShoulder": "LeftShoulder",
+    "LeftUpperArm": "LeftUpperArm",
+    "LeftLowerArm": "LeftLowerArm",
+    "LeftHand": "LeftHand",
+    "RightShoulder": "RightShoulder",
+    "RightUpperArm": "RightUpperArm",
+    "RightLowerArm": "RightLowerArm",
+    "RightHand": "RightHand",
+    "LeftUpperLeg": "LeftUpperLeg",
+    "LeftLowerLeg": "LeftLowerLeg",
+    "LeftFoot": "LeftFoot",
+    "LeftToes": "LeftToes",
+    "RightUpperLeg": "RightUpperLeg",
+    "RightLowerLeg": "RightLowerLeg",
+    "RightFoot": "RightFoot",
+    "RightToes": "RightToes"
+  },
+  "equipmentSockets": {
+    "RightHandBat": "BatAttach_R",
+    "LeftHandBat": "BatAttach_L"
+  },
+  "ikConstraints": [
+    "TwoBoneIK_LeftArm",
+    "TwoBoneIK_RightArm",
+    "TwoBoneIK_LeftLeg",
+    "TwoBoneIK_RightLeg",
+    "MultiAim_HeadBallTracking",
+    "BatGripTwoHandIK",
+    "CatchingHandBallIK",
+    "WicketkeeperGloveIK",
+    "FootGroundContactIK"
+  ]
+}

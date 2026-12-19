@@ -1,0 +1,2930 @@
+{
+"refs": {
+"Assets/TutorialInfo/Icons/URP.png": [
+"Assets/Readme.asset"
+],
+"Assets/TutorialInfo/StyleSheets/ReadmeEditorDark.uss": [
+"Assets/Readme.asset"
+],
+"Assets/TutorialInfo/Readme.cs": [
+"Assets/Readme.asset"
+],
+"Assets/TutorialInfo/StyleSheets/ReadmeEditor.uss": [
+"Assets/Readme.asset"
+],
+"Assets/TutorialInfo/StyleSheets/ReadmeEditorLight.uss": [
+"Assets/Readme.asset"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_ScoopShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_GuardTaking_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_BatTapping_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_ReadyPos_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Caught_BatterReact.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_OnDrive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Stumping_BatterReact.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_GuardTaking_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_IdleToBattingStance.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_ReverseSweep_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_NervousIdle_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_EdgedShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_MistimedShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_LeaveBall_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_EyeTracking_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_BackFoot_StraightDrive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_NervousIdle_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_HeadMovement_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_OffDrive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Open_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_PaddleSweep_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Caught_WalkBack.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_LBW_PadImpact.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_EdgeReaction.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_LegGlance_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Open_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_LowBacklift_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_BattingToRunning.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_RunningPush_QuickSingle_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_HeadTracking.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_OffDrive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_PullShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_BigSixHit_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_LBW_Appeal.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_HighBacklift_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_Defensive_BackFootBlock_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_FootAdjust_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_MissedBallReaction.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Aggressive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Bowled_BatsmanReact.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_PaddleSweep_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_ReviewAppeal_DRS.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Bowled_LookBack.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_Defensive_ForwardBlock_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_SwitchHit_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_HookShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_PullShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Normal_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_ExtraCoverDrive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Breathing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_CoverDrive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_RunOut_AttemptGround.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_ExtraCoverDrive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_ReverseSweep_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Bowled_Disappointment.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_LookingAround.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_LeaveBall_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_EyeTracking_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_RunningPush_QuickSingle_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Defensive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_SquareCut_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Standing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_FlickShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_ScoopShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_FlickShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_ReadyPos_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_LateCut_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_SquareCut_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_BeatenBatsman.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_Defensive_ForwardBlock_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_RampShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_IncomingBatsmanWalkIn.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_CoverDrive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Normal_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_FrontFoot_StraightDrive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_SweepShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_BeatenMovement_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_EdgedShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_FrontFoot_StraightDrive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_Defensive_BackFootBlock_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_FootAdjust_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Closed_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Defensive_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_HighBacklift_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_LowBacklift_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_HookShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Aggressive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_BigSixHit_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Wicket/Wicket_Bowled_WalkAway.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_BeatenMovement_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_BackFoot_StraightDrive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_RampShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_BatTapping_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_Uppercut_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_LateCut_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_Uppercut_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_OnDrive_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_LegGlance_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_MistimedShot_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_Closed_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Stance_HeadMovement_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_SwitchHit_RH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_RunningToIdle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller",
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Batting/Bat_Shot_SweepShot_LH.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_SlowerVariation.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_WristSpin.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_Outswing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_ShortRunup.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_BackFootLanding.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_Googly.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_TopSpinner.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_Flighted.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_FollowThrough.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_Doosra.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_JumpDeliveryStride.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_IdleToBowlingRunup.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_WideDelivery.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_ArmCircle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_Recovery.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_Gather.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_ShoulderRotation.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_Yorker.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_LegSpin.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_LongRunup.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_BallRelease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_FastOverarm.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_FingerSpin.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_OffSpin.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_LeftArmFast.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_FastInswing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_HipRotation.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_ReturnToMark.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_Idle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_MediumRunup.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Spin_ArmBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_SprintRunup.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_Bouncer.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_SlowerBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_FullLength.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Var_RightArmFast.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_FollowThroughToIdle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_FrontFootLanding.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_WalkApproach.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Bowling/Bowl_Fast_RunupPrep.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Catch.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_CelebrateWicket.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_FistPump.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Turning.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_StandingUp.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_EncourageTeam.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Boundary.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_WalkBackStance.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_AggressiveCeleb.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_AskForCatch.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/AvatarMasks/Mask_UpperBody.mask": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Wicket.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Winning.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_TeamHighFive.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_PointFieldPos.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_Cheering.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_CalmCeleb.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Walking.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Talking.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_AdjustWristband.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_AdjustPads.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_LookAtBowler.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_CallForBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_WeightShifting.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Listening.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Jogging.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_HighFive.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_CelebrateCatch.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_AdjustGloves.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_LookAtCaptain.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_MissedCatchFrust.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_AdjustHelmet.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_Celebrate4.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_SmallHandMoves.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_InspectBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_Pointing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_Clapping.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Normal.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Six.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_PointToSky.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_FootAdjustments.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Sitting.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_MoveFielder.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_Celebrate6.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_ChestBump.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_PolishBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_TalkNonStriker.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_SignalNoRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_TeamHug.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bowl_WalkBack.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_FinalOver.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_RaiseBatMilestone.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Field_RaiseHands.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Stopping.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_ArmsRaised.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_TapBat.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_CallForRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_Disappointment.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_GroupHuddle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Gesture_Bat_Frustration.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_HighFive.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_RunTeammates.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Idle/Idle_Reacting.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Celebrations/Celebrate_Jumping.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Celebrations.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_High.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Jumping.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_IdleStance.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_RelayThrow.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_TwoHanded.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Collect_SlowBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_MoveForward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SprintRight.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_Sliding.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_Overarm.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SidewaysShuffle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_ToWicketkeeper.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_Boundary.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_AlertPosition.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SuddenBraking.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_RunAwayFromBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SprintLeft.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_DivingForward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_DivingBackward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_QuickRelease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_DiveToStandUp.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_Running.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_Diving.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Overhead.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_ToNonStrikerEnd.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Sliding.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_IdleToFieldingAlert.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SmallSideSteps.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Straightforward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_OneHanded.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Low.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_CloseIn.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_DirectionChange.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_TwoHanded.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_MoveBackward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_Deflection.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_LongDistance.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SprintForward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Boundary.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_OneHanded.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Running.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_RunningThrow.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_Underarm.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_Reflex.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_Low.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_Sidearm.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_ToBowler.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SprintBackward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_JumpingThrow.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_RunTowardsBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_PickupToThrow.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Pickup_NormalGround.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_WhileJumping.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_Collect_FastBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Catching/Catch_AfterDeflection.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Fielding/Field_SuddenAcceleration.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Throwing/Throw_ToStrikerEnd.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_ReachCrease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_SharpTurnCrease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_CancelRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_FallAfterDive.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_TripleRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_Deceleration.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_BatTrailing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_StretchBatCrease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_DoubleRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_GroundBat.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_TurnLeft.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_FastSprint.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_TurnRight.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_ReturnToCrease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_CarryingBat.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_MidwayDirectionChange.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_QuickSingle.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_ShortAcceleration.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_Normal.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_RecoverFromGround.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_CallForRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_DiveToCrease.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_SlowDownAfterRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Running/Run_LookAtPartner.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_ShortRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_SixRuns.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_NotOut.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_OneRun.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_WideBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_LegBye.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_FourRuns.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_NewBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_Out.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_EndOfOver.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_DeadBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_NoBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_Bye.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Gestures/Umpire_Signal_DrinkBreak.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_StumpingPrep.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_MoveLeft.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_RemoveBails.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_CollectBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_DiveForward.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_Appealing.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_WideBallCollect.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_StumpingAction.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_CatchLow.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_CelebrateDismissal.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Transitions/Trans_WKCrouchToStand.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_LateralMovement.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_DeepCrouch.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_FootAdjustments.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_GatherBall.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_LowBallCollect.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_CatchBehindStumps.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_DiveLeft.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_ReadyStance.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_NormalCrouch.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_MoveRight.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_DiveRight.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_CatchHigh.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_StandingUp.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Animations/Wicketkeeping/WK_TakeAfterDefensive.anim": [
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller"
+],
+"Assets/CricketAnimation/Textures/CricketBall_Red_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Ball_Red.mat"
+],
+"Assets/CricketAnimation/Textures/Default_Flat_Normal.png": [
+"Assets/CricketAnimation/Materials/Mat_Ball_Red.mat",
+"Assets/CricketAnimation/Materials/Mat_Ball_Tennis.mat",
+"Assets/CricketAnimation/Materials/Mat_Ball_White.mat",
+"Assets/CricketAnimation/Materials/Mat_CricketBat.mat",
+"Assets/CricketAnimation/Materials/Mat_Kit_TeamBlue.mat",
+"Assets/CricketAnimation/Materials/Mat_Kit_TeamGreen.mat",
+"Assets/CricketAnimation/Materials/Mat_Kit_TestWhite.mat",
+"Assets/CricketAnimation/Materials/Mat_Kit_Umpire.mat",
+"Assets/CricketAnimation/Materials/Mat_Outfield_Grass.mat",
+"Assets/CricketAnimation/Materials/Mat_Pitch_Clay.mat",
+"Assets/CricketAnimation/Materials/Mat_ProtectiveGear.mat",
+"Assets/CricketAnimation/Materials/Mat_Stumps_Wood.mat"
+],
+"Assets/CricketAnimation/Textures/CricketBall_Tennis_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Ball_Tennis.mat"
+],
+"Assets/CricketAnimation/Textures/CricketBall_White_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Ball_White.mat"
+],
+"Assets/CricketAnimation/Textures/CricketBat_Willow_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_CricketBat.mat",
+"Assets/CricketAnimation/Materials/Mat_Stumps_Wood.mat"
+],
+"Assets/CricketAnimation/Textures/Kit_TeamBlue_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Kit_TeamBlue.mat"
+],
+"Assets/CricketAnimation/Textures/Kit_TeamGreen_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Kit_TeamGreen.mat"
+],
+"Assets/CricketAnimation/Textures/Kit_TestWhite_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Kit_TestWhite.mat",
+"Assets/CricketAnimation/Materials/Mat_ProtectiveGear.mat"
+],
+"Assets/CricketAnimation/Textures/Kit_Umpire_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Kit_Umpire.mat"
+],
+"Assets/CricketAnimation/Textures/Outfield_Grass_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Outfield_Grass.mat"
+],
+"Assets/CricketAnimation/Textures/CricketPitch_Clay_Albedo.png": [
+"Assets/CricketAnimation/Materials/Mat_Pitch_Clay.mat"
+],
+"Assets/CricketAnimation/AnimationControllers/Cricket_Batting.controller": [
+"Assets/CricketAnimation/Prefabs/Players/PF_Batsman_LH.prefab",
+"Assets/CricketAnimation/Prefabs/Players/PF_Batsman_RH.prefab",
+"Assets/CricketAnimation/Scenes/Cricket_Animation_Demo.unity"
+],
+"Assets/CricketAnimation/AnimationControllers/Cricket_Bowling.controller": [
+"Assets/CricketAnimation/Prefabs/Players/PF_FastBowler.prefab",
+"Assets/CricketAnimation/Prefabs/Players/PF_SpinBowler.prefab"
+],
+"Assets/CricketAnimation/AnimationControllers/Cricket_Fielding.controller": [
+"Assets/CricketAnimation/Prefabs/Players/PF_Fielder_Diving.prefab",
+"Assets/CricketAnimation/Prefabs/Players/PF_Fielder_Regular.prefab"
+],
+"Assets/CricketAnimation/AnimationControllers/Cricket_Running.controller": [
+"Assets/CricketAnimation/Prefabs/Players/PF_NonStriker_Batsman.prefab"
+],
+"Assets/CricketAnimation/AnimationControllers/Cricket_Umpire.controller": [
+"Assets/CricketAnimation/Prefabs/Players/PF_Umpire.prefab"
+],
+"Assets/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper.controller": [
+"Assets/CricketAnimation/Prefabs/Players/PF_Wicketkeeper.prefab"
+],
+"Assets/CricketArena/Generated/Textures/BatGrip_Normal.png": [
+"Assets/CricketArena/Generated/BatGrip.mat"
+],
+"Assets/CricketArena/Generated/Textures/BatGrip_Albedo.png": [
+"Assets/CricketArena/Generated/BatGrip.mat"
+],
+"Assets/CricketArena/Generated/Textures/Willow_Normal.png": [
+"Assets/CricketArena/Generated/BatWillow.mat",
+"Assets/CricketArena/Generated/Materials/PavilionTimber.mat"
+],
+"Assets/CricketArena/Generated/Textures/Willow_Albedo.png": [
+"Assets/CricketArena/Generated/BatWillow.mat",
+"Assets/CricketArena/Generated/Materials/PavilionTimber.mat"
+],
+"Assets/CricketArena/Generated/Textures/BoundaryRope_Albedo.png": [
+"Assets/CricketArena/Generated/BoundaryRope.mat"
+],
+"Assets/CricketArena/Generated/Textures/BoundaryRope_Normal.png": [
+"Assets/CricketArena/Generated/BoundaryRope.mat",
+"Assets/CricketArena/Generated/Materials/CricketBallSeam_AAA.mat"
+],
+"Assets/CricketArena/Generated/Textures/Concrete_Albedo.png": [
+"Assets/CricketArena/Generated/Concrete.mat",
+"Assets/CricketArena/Generated/Materials/DarkConcrete.mat",
+"Assets/CricketArena/Generated/Materials/PavilionStone.mat",
+"Assets/CricketArena/Generated/Materials/TrackAsphalt.mat"
+],
+"Assets/CricketArena/Generated/Textures/Concrete_Normal.png": [
+"Assets/CricketArena/Generated/Concrete.mat",
+"Assets/CricketArena/Generated/Materials/DarkConcrete.mat",
+"Assets/CricketArena/Generated/Materials/PavilionStone.mat",
+"Assets/CricketArena/Generated/Materials/TrackAsphalt.mat"
+],
+"Assets/CricketArena/Generated/Grass_Detail_Normal.asset": [
+"Assets/CricketArena/Generated/Grass.mat"
+],
+"Assets/CricketArena/Generated/Grass_Detail.asset": [
+"Assets/CricketArena/Generated/Grass.mat"
+],
+"Assets/CricketArena/Generated/Textures/BrushedSteel_Normal.png": [
+"Assets/CricketArena/Generated/Metal.mat",
+"Assets/CricketArena/Generated/RoofTruss.mat"
+],
+"Assets/CricketArena/Generated/Textures/BrushedSteel_Albedo.png": [
+"Assets/CricketArena/Generated/Metal.mat",
+"Assets/CricketArena/Generated/RoofTruss.mat"
+],
+"Assets/CricketArena/Generated/Pitch_Worn_Normal.asset": [
+"Assets/CricketArena/Generated/PitchClay.mat"
+],
+"Assets/CricketArena/Generated/Pitch_Worn.asset": [
+"Assets/CricketArena/Generated/PitchClay.mat"
+],
+"Assets/CricketArena/Generated/Textures/RoofCladding_Albedo.png": [
+"Assets/CricketArena/Generated/RoofMetal.mat"
+],
+"Assets/CricketArena/Generated/Textures/RoofCladding_Normal.png": [
+"Assets/CricketArena/Generated/RoofMetal.mat"
+],
+"Assets/CricketArena/Generated/Textures/WoodStump_Albedo.png": [
+"Assets/CricketArena/Generated/Wood.mat"
+],
+"Assets/CricketArena/Generated/Textures/WoodStump_Normal.png": [
+"Assets/CricketArena/Generated/Wood.mat"
+],
+"Assets/CricketArena/Shaders/CricketAtmosphericSky.shader": [
+"Assets/CricketArena/Generated/Materials/CricketAtmosphericSky.mat"
+],
+"Assets/CricketArena/Generated/Textures/BallLeather_Albedo.png": [
+"Assets/CricketArena/Generated/Materials/CricketBallLeather_AAA.mat"
+],
+"Assets/CricketArena/Generated/Textures/BallLeather_Normal.png": [
+"Assets/CricketArena/Generated/Materials/CricketBallLeather_AAA.mat"
+],
+"Assets/CricketArena/Generated/Textures/LeatherPad_Normal.png": [
+"Assets/CricketArena/Generated/Materials/CushionGold.mat",
+"Assets/CricketArena/Generated/Materials/CushionTeal.mat",
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerPads.mat",
+"Assets/_Cricket/Art/Equipment/BattingGloveShell.mat",
+"Assets/_Cricket/Art/Equipment/BattingPadRibs.mat",
+"Assets/_Cricket/Art/Equipment/BattingPadShell.mat",
+"Assets/_Cricket/Art/Equipment/BattingPadStraps.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Sneaker_laces_22_22.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Sneaker_leather_19_19.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Sneaker_leather_23_23.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Sneaker_midsole_20_20.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Sneaker_outsole_21_21.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_laces_22.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_leather_19.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_leather_23.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_midsole_20.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_outsole_21.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Sneaker_laces_18_18.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Sneaker_leather_15_15.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Sneaker_leather_19_19.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Sneaker_midsole_16_16.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Sneaker_outsole_17_17.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Goalkeeper_gloves_latex_13.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Goalkeeper_gloves_wrist_strap_14.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_laces_18.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_leather_15.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_leather_19.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_midsole_16.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_outsole_17.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Sneaker_laces_17_17.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Sneaker_leather_14_14.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Sneaker_leather_18_18.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Sneaker_midsole_15_15.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Sneaker_outsole_16_16.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_laces_17.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_leather_14.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_leather_18.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_midsole_15.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_outsole_16.mat"
+],
+"Assets/CricketArena/Generated/Textures/LeatherPad_Albedo.png": [
+"Assets/CricketArena/Generated/Materials/CushionGold.mat",
+"Assets/CricketArena/Generated/Materials/CushionTeal.mat",
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerPads.mat",
+"Assets/_Cricket/Art/Equipment/BattingGloveShell.mat",
+"Assets/_Cricket/Art/Equipment/BattingPadRibs.mat",
+"Assets/_Cricket/Art/Equipment/BattingPadShell.mat"
+],
+"Assets/CricketArena/Shaders/CricketVolumetricLightBeam.shader": [
+"Assets/CricketArena/Generated/Materials/FloodlightBeam.mat"
+],
+"Assets/CricketArena/Generated/Textures/SponsorAtlas_Albedo.png": [
+"Assets/CricketArena/Generated/Materials/LedPerimeter.mat",
+"Assets/CricketArena/Generated/Materials/LedRibbon.mat"
+],
+"Assets/CricketArena/Shaders/CricketLedBoard.shader": [
+"Assets/CricketArena/Generated/Materials/LedPerimeter.mat",
+"Assets/CricketArena/Generated/Materials/LedRibbon.mat"
+],
+"Assets/CricketArena/Generated/Textures/Pitch_Normal.png": [
+"Assets/CricketArena/Generated/Materials/PitchPBR.mat"
+],
+"Assets/CricketArena/Generated/Textures/Pitch_Mask.png": [
+"Assets/CricketArena/Generated/Materials/PitchPBR.mat"
+],
+"Assets/CricketArena/Generated/Textures/Pitch_Albedo.png": [
+"Assets/CricketArena/Generated/Materials/PitchPBR.mat"
+],
+"Assets/CricketArena/Shaders/CricketPitch.shader": [
+"Assets/CricketArena/Generated/Materials/PitchPBR.mat"
+],
+"Assets/CricketArena/Shaders/CricketTurfOutfield.shader": [
+"Assets/CricketArena/Generated/Materials/TurfOutfield.mat"
+],
+"Assets/CricketArena/Generated/Textures/Grass_Albedo.png": [
+"Assets/CricketArena/Generated/Materials/TurfOutfield.mat"
+],
+"Assets/CricketArena/Generated/Textures/Grass_Normal.png": [
+"Assets/CricketArena/Generated/Materials/TurfOutfield.mat"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Eyes_3.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Config/Bowling/Yorker.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadShell.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_midsole_15.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/Materials/CushionTeal.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetGrille.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Art/Characters/Players/Ayaan_Roy.fbx": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/CricketAnimation/Models/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/Materials/TurfOutfield.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Tongue_7.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Jersey_number_12.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Materials/PlayerBlue.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/CricketArena/Generated/Materials/CushionGold.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Metal.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/CricketBall.prefab": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_laces_17.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Config/Teams/RedcliffUniform.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Config/Players/Dev_Nair.asset",
+"Assets/_Cricket/Config/Players/Kofi_Mensah.asset",
+"Assets/_Cricket/Config/Players/Ravi_Sen.asset"
+],
+"Assets/CricketArena/Generated/Materials/PitchPBR.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/LedRibbon.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/CreasePaint.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_leather_23.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/CrowdFigures_3.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Stands.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Jersey_number_12.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/HiddenSlot.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/Materials/InteriorGlow.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Jersey_number_outline_11.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Materials/OutfieldGrass.physicsMaterial": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Config/Players/Kofi_Mensah.asset",
+"Assets/_Cricket/Config/Players/Mateo_Silva.asset",
+"Assets/_Cricket/Config/Players/Ravi_Sen.asset"
+],
+"Assets/CricketArena/Generated/Materials/PavilionStone.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/SeatGold.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadRibs.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Generated/CrowdWhite.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/CricketAtmosphericSky.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/CrowdBlue.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Materials/PitchBounce.physicsMaterial": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/CricketArena/Generated/StadiumRoof.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_laces_22.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Eyebrows_4.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Teeth_6.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Config/Bowling/FastGoodLength.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/Roof_Support_Trusses.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Grass.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/LedPerimeter.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/TrackAsphalt.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Concrete.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadShell.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Tongue_7.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Football_shirt_9.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Config/Players/Ayaan_Roy.asset",
+"Assets/_Cricket/Config/Players/Dev_Nair.asset",
+"Assets/_Cricket/Config/Players/Jamil_Cruz.asset",
+"Assets/_Cricket/Config/Players/Tomas_Vale.asset"
+],
+"Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadStraps.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveRightFingerPads.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/Settings/CricketMatchVolume.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveRightShell.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerPads.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Generated/AdvertisingBoards.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/TintedGlass.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Scripts/Gameplay/Animation/CricketAnimationIntegrator.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Eyelashes_5.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/BoundaryRope.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Skin_0.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketFacialController.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketPostProcessDirector.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetPadding.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Config/Bowling/Outswinger.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/PlayerAccent.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketLiveScoreboardDisplay.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Skin_details_2.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/PlayerDetail.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Art/Characters/Players/Kofi_Mensah.fbx": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/CricketAnimation/Models/Players/Kofi_Mensah.prefab",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_midsole_20.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketVfxManager.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetGrille.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Generated/CricketEquipmentMeshes.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/PlayerTrim.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_leather_18.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/CrowdFigures_2.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/PlayerHelmet.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Shaders/CricketCrowdInstanced.shader": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Wood.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadRibs.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Generated/Concrete_Spectator_Aisles.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Buzz_cut_19.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Shaders/CricketGrassBlade.shader": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_leather_14.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/PlayerSkin.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Uniform_trousers_8.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveShell.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Scripts/CricketPrototypeGame.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/_Cricket/Config/Players/Kofi_Mensah.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Eyebrows_4.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketAtmosphereController.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Boards.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Pitch.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/RoofTruss.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/FloodlightBeam.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/ExteriorGround.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Arm_guards_18.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketGrassRenderer.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Skin_0.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveShell.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_outsole_21.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/Sightscreen.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Skin_details_2.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Eyelashes_5.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/Materials/ParkFoliage.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketPlayerPoseUpgrader.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/Materials/PavilionTimber.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Scripts/Presentation/CricketProceduralPlayer.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/StadiumMeshes_CricketPrototypeStadium.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketQualityManager.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Config/Players/Tomas_Vale.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/SeatSlate.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Config/Players/Ayaan_Roy.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Uniform_trousers_8.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/PlayerPads.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/SeatTeal.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/CricketAnimation/Scripts/CricketAnimationManager.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/CrowdFigures_0.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Mouth_1.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Eyes_3.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Scripts/Stadium/StadiumLighting.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Sneaker_leather_19.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/CricketArena/Generated/InnerCircle.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/DarkConcrete.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Scripts/Visuals/StadiumCrowdRenderer.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Football_shirt_collar_and_cuffs_10.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadStraps.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Jersey_number_outline_11.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerSegmentRight.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketCinematicCameraRig.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/Stand_Columns.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetShell.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Sneaker_outsole_16.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Hair_24.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Mouth_1.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Scripts/Gameplay/Animation/CricketAnimationAdapter.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Config/Bowling/OffSpin.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Football_shirt_collar_and_cuffs_10.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/Materials/SkylineTower.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/CrowdYellow.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketStadiumAmbience.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Teeth_6.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/CrowdRed.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Config/Teams/MeridianUniform.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Config/Players/Ayaan_Roy.asset",
+"Assets/_Cricket/Config/Players/Elias_Okoro.asset",
+"Assets/_Cricket/Config/Players/Jamil_Cruz.asset",
+"Assets/_Cricket/Config/Players/Mateo_Silva.asset",
+"Assets/_Cricket/Config/Players/Tomas_Vale.asset"
+],
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/CricketArena/Generated/RoofMetal.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Scripts/Stadium/PitchAnchors.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerSegmentLeft.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Generated/CrowdFigures_1.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/Materials/FloodlightLampArray.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerPads.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Football_shirt_9.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/_Cricket/Scripts/Presentation/Camera/CricketMatchCamera.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Scripts/Visuals/StadiumLedBoardController.cs": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetPadding.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetShell.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Generated/BoundaryRope.asset": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/CricketArena/Generated/PlayerWhites.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Arm_guards_13.mat": [
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity",
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab"
+],
+"Assets/CricketArena/Generated/StadiumMeshes_Stadium.asset": [
+"Assets/CricketArena/Scenes/Stadium.unity"
+],
+"Assets/Settings/SampleSceneProfile.asset": [
+"Assets/Scenes/SampleScene.unity",
+"Assets/Settings/Mobile_RPAsset.asset",
+"Assets/Settings/PC_High_RPAsset.asset",
+"Assets/Settings/PC_Low_RPAsset.asset",
+"Assets/Settings/PC_Medium_RPAsset.asset",
+"Assets/Settings/PC_RPAsset.asset",
+"Assets/Settings/PC_Ultra_RPAsset.asset"
+],
+"Assets/Settings/Mobile_Renderer.asset": [
+"Assets/Settings/Mobile_RPAsset.asset"
+],
+"Assets/Settings/PC_High_Renderer.asset": [
+"Assets/Settings/PC_High_RPAsset.asset"
+],
+"Assets/Settings/PC_Low_Renderer.asset": [
+"Assets/Settings/PC_Low_RPAsset.asset"
+],
+"Assets/Settings/PC_Medium_Renderer.asset": [
+"Assets/Settings/PC_Medium_RPAsset.asset"
+],
+"Assets/Settings/PC_Renderer.asset": [
+"Assets/Settings/PC_RPAsset.asset"
+],
+"Assets/Settings/PC_Ultra_Renderer.asset": [
+"Assets/Settings/PC_Ultra_RPAsset.asset"
+],
+"Assets/Settings/DefaultVolumeProfile.asset": [
+"Assets/Settings/UniversalRenderPipelineGlobalSettings.asset"
+],
+"Assets/CricketArena/Generated/Textures/HelmetShell_Normal.png": [
+"Assets/_Cricket/Art/Equipment/BattingHelmetPadding.mat",
+"Assets/_Cricket/Art/Equipment/BattingHelmetShell.mat"
+],
+"Assets/_Cricket/Scripts/Gameplay/Bowling/DeliveryProfile.cs": [
+"Assets/_Cricket/Config/Bowling/FastGoodLength.asset",
+"Assets/_Cricket/Config/Bowling/OffSpin.asset",
+"Assets/_Cricket/Config/Bowling/Outswinger.asset",
+"Assets/_Cricket/Config/Bowling/Yorker.asset"
+],
+"Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearance.cs": [
+"Assets/_Cricket/Config/Players/Ayaan_Roy.asset",
+"Assets/_Cricket/Config/Players/Dev_Nair.asset",
+"Assets/_Cricket/Config/Players/Elias_Okoro.asset",
+"Assets/_Cricket/Config/Players/Jamil_Cruz.asset",
+"Assets/_Cricket/Config/Players/Kofi_Mensah.asset",
+"Assets/_Cricket/Config/Players/Mateo_Silva.asset",
+"Assets/_Cricket/Config/Players/Ravi_Sen.asset",
+"Assets/_Cricket/Config/Players/Tomas_Vale.asset"
+],
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab": [
+"Assets/_Cricket/Config/Players/Elias_Okoro.asset"
+],
+"Assets/_Cricket/Scripts/Presentation/CricketTeamUniform.cs": [
+"Assets/_Cricket/Config/Teams/MeridianUniform.asset",
+"Assets/_Cricket/Config/Teams/RedcliffUniform.asset"
+],
+"Assets/_Cricket/Config/Teams/MeridianJerseyPattern.asset": [
+"Assets/_Cricket/Config/Teams/MeridianUniform.asset"
+],
+"Assets/_Cricket/Config/Teams/RedcliffJerseyPattern.asset": [
+"Assets/_Cricket/Config/Teams/RedcliffUniform.asset"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_Open_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_SweepShot_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_Normal_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_Closed_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_HookShot_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_SquareCut_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_PullShot_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_Defensive_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_HighBacklift_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_CoverDrive_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_Defensive_BackFootBlock_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_Aggressive_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_FrontFoot_StraightDrive_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_ReadyPos_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_BigSixHit_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_NervousIdle_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Shot_Defensive_ForwardBlock_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Batting/Bat_Stance_LowBacklift_RH.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Batting_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Bowling/Bowl_Fast_FollowThrough.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Bowling/Bowl_Fast_MediumRunup.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Bowling/Bowl_Fast_ReturnToMark.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Bowling/Bowl_Spin_FingerSpin.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Bowling/Bowl_Fast_Idle.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Bowling/Bowl_Fast_BallRelease.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Idle/Idle_Standing.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller",
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller",
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_Normal.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_Six.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_Jumping.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_Wicket.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_FistPump.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_Boundary.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_ArmsRaised.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_HighFive.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Celebrations/Celebrate_Catch.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Throwing/Throw_Overarm.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Catching/Catch_DivingForward.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Catching/Catch_Straightforward.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_FastSprint.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller",
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Fielding/Field_IdleStance.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_Normal.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller",
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_DiveToCrease.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_GroundBat.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_TurnRight.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_TurnLeft.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_RecoverFromGround.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Running/Run_CarryingBat.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_OneRun.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_DeadBall.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_DrinkBreak.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_ShortRun.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_FourRuns.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_NotOut.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_SixRuns.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_EndOfOver.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_Bye.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_NewBall.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_WideBall.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_LegBye.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_Out.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Gestures/Umpire_Signal_NoBall.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_ReadyStance.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_DiveRight.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_DiveForward.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_DeepCrouch.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_StumpingAction.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_StandingUp.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_CatchBehindStumps.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_DiveLeft.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/ConvertedClips/Wicketkeeping/WK_NormalCrouch.anim": [
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller"
+],
+"Assets/_Cricket/CricketAnimation/Materials/BallRed.mat": [
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/RedCricketBall.prefab"
+],
+"Assets/_Cricket/Scripts/CricketBallActor.cs": [
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/RedCricketBall.prefab",
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/TennisCricketBall.prefab",
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/WhiteCricketBall.prefab",
+"Assets/_Cricket/Prefabs/CricketBall.prefab"
+],
+"Assets/_Cricket/CricketAnimation/Materials/BallTennis.mat": [
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/TennisCricketBall.prefab"
+],
+"Assets/_Cricket/CricketAnimation/Materials/BallWhite.mat": [
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/WhiteCricketBall.prefab"
+],
+"Assets/_Cricket/CricketAnimation/Materials/BatWood.mat": [
+"Assets/_Cricket/CricketAnimation/Equipment/Bat/CricketBat.prefab"
+],
+"Assets/_Cricket/CricketAnimation/Materials/StumpWood.mat": [
+"Assets/_Cricket/CricketAnimation/Equipment/Stumps/Wicket.prefab"
+],
+"Assets/_Cricket/Art/Characters/Players/Elias_Okoro.fbx": [
+"Assets/_Cricket/CricketAnimation/Models/Players/Elias_Okoro.prefab",
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Wicketkeeper_Retargeted.controller": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Umpire_Retargeted.controller": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Running_Retargeted.controller": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/CricketAnimation/Scripts/CricketAnimationConfig.cs": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Bowling_Retargeted.controller": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Celebrations_Retargeted.controller": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/_Cricket/CricketAnimation/AnimationControllers/Cricket_Fielding_Retargeted.controller": [
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset"
+],
+"Assets/CricketArena/Generated/Materials/CricketBallSeam_AAA.mat": [
+"Assets/_Cricket/Prefabs/CricketBall.prefab"
+],
+"Assets/_Cricket/Art/Equipment/CricketBallSeam_AAA.asset": [
+"Assets/_Cricket/Prefabs/CricketBall.prefab"
+],
+"Assets/_Cricket/Art/Equipment/CricketBallSphere_AAA.asset": [
+"Assets/_Cricket/Prefabs/CricketBall.prefab"
+],
+"Assets/CricketArena/Generated/Materials/CricketBallLeather_AAA.mat": [
+"Assets/_Cricket/Prefabs/CricketBall.prefab"
+],
+"Assets/CricketArena/Scripts/Visuals/CricketBallVisual.cs": [
+"Assets/_Cricket/Prefabs/CricketBall.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Eyes_3.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Jersey_number_12.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Eyebrows_4.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Tongue_7.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Uniform_trousers_8.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Football_shirt_collar_and_cuffs_10.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_leather_15.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Skin_details_2.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_laces_18.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Teeth_6.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Football_shirt_9.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_leather_19.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Eyelashes_5.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Mouth_1.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_midsole_16.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Goalkeeper_gloves_wrist_strap_14.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Skin_0.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Goalkeeper_gloves_latex_13.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Sneaker_outsole_17.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Jersey_number_outline_11.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Hair_20.mat": [
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab"
+],
+"Assets/CricketArena/Shaders/CricketArmSleeve.shader": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Arm_guards_18.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Arm_guards_13.mat"
+],
+"Assets/CricketArena/Generated/Textures/FabricWeave_Normal.png": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Arm_guards_18.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Football_shirt_9_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Football_shirt_collar_and_cuffs_10_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Uniform_trousers_8_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Football_shirt_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Football_shirt_collar_and_cuffs_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Uniform_trousers_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Football_shirt_9_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Football_shirt_collar_and_cuffs_10_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Uniform_trousers_8_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Football_shirt_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Football_shirt_collar_and_cuffs_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Uniform_trousers_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Arm_guards_13.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Football_shirt_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Football_shirt_collar_and_cuffs_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Football_shirt_9_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Football_shirt_collar_and_cuffs_10_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Uniform_trousers_8_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Uniform_trousers_8.mat"
+],
+"Assets/CricketArena/Shaders/CricketCharacterCloth.shader": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Football_shirt_9_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Football_shirt_collar_and_cuffs_10_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Ayaan_Roy_Uniform_trousers_8_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Football_shirt_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Football_shirt_collar_and_cuffs_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Uniform_trousers_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Football_shirt_9_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Football_shirt_collar_and_cuffs_10_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Elias_Okoro_Uniform_trousers_8_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Football_shirt_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Football_shirt_collar_and_cuffs_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Uniform_trousers_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Football_shirt_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Football_shirt_collar_and_cuffs_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Football_shirt_9_9.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Football_shirt_collar_and_cuffs_10_10.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Kofi_Mensah_Uniform_trousers_8_8.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Uniform_trousers_8.mat"
+],
+"Assets/CricketArena/Generated/Textures/EyeIris_Albedo.png": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Eyes_3.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Eyes_3.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Eyes_3.mat"
+],
+"Assets/CricketArena/Shaders/CricketCharacterEye.shader": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Eyes_3.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Eyes_3.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Eyes_3.mat"
+],
+"Assets/CricketArena/Generated/Textures/SkinDetail_Normal.png": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Skin_0.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Skin_details_2.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Skin_0.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Skin_details_2.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Skin_0.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Skin_details_2.mat"
+],
+"Assets/CricketArena/Shaders/CricketCharacterSkin.shader": [
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Skin_0.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Ayaan_Roy_Skin_details_2.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Skin_0.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Elias_Okoro_Skin_details_2.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Skin_0.mat",
+"Assets/_Cricket/Prefabs/Players/Materials/Kofi_Mensah_Skin_details_2.mat"
+],
+"Assets/CricketArena/Shaders/CricketSlotHide.shader": [
+"Assets/_Cricket/Prefabs/Players/Materials/HiddenSlot.mat"
+],
+"Assets/_Cricket/Materials/Crease.mat": [
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/_Cricket/Materials/BatWood.mat": [
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/_Cricket/Materials/Pitch.mat": [
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+],
+"Assets/_Cricket/Materials/Grass.mat": [
+"Assets/_Cricket/Scenes/CricketPrototype.unity"
+]
+},
+"script_refs": {
+"Assets/CricketArena/Generated/BatGrip.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketBatAttacher.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs"
+],
+"Assets/CricketArena/Generated/BatWillow.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketBatAttacher.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs"
+],
+"Assets/CricketArena/Generated/Boards.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)"
+],
+"Assets/CricketArena/Generated/BoundaryRope.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs (filename only)"
+],
+"Assets/CricketArena/Generated/Concrete.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs (filename only)"
+],
+"Assets/CricketArena/Generated/CricketDaySky.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/CrowdBlue.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/CrowdRed.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/CrowdWhite.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/CrowdYellow.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/Grass.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)"
+],
+"Assets/CricketArena/Generated/Metal.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs (filename only)"
+],
+"Assets/CricketArena/Generated/PitchClay.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerAccent.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerDetail.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerHelmet.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerPads.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerSkin.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerTrim.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/PlayerWhites.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/RoofMetal.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/RoofTruss.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/SeamRed.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/Wood.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)"
+],
+"Assets/_Cricket/CricketAnimation/Materials/Grass.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)"
+],
+"Assets/_Cricket/CricketAnimation/Materials/PlayerSkin.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/_Cricket/Materials/Grass.mat": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs (filename only)",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)"
+],
+"Assets/CricketArena/Generated/CricketBallSeam.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/Grass_Detail.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/Grass_Detail_Normal.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/Pitch_Worn.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/Pitch_Worn_Normal.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/CricketArena/Generated/StadiumRoof.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs"
+],
+"Assets/Settings/CricketMatchVolume.asset": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs"
+],
+"Assets/_Cricket/Prefabs/CricketBall.prefab": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketStadiumMatchSetup.cs",
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+"Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+],
+"Assets/CricketArena/Scenes/CricketPrototypeStadium.unity": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketBatAttacher.cs",
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketGraphicsAudit.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPlayModeVerifier.cs",
+"Assets/CricketArena/Editor/CricketPrototypeMerger.cs",
+"Assets/CricketArena/Editor/CricketQualityPresetsBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumMatchSetup.cs",
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs",
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+],
+"Assets/CricketArena/Scenes/Stadium.unity": [
+"Assets/CricketArena/Editor/CricketArenaVisualUpgrade.cs",
+"Assets/CricketArena/Editor/CricketBatAttacher.cs",
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketGraphicsAudit.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPlayModeVerifier.cs",
+"Assets/CricketArena/Editor/CricketPrototypeMerger.cs",
+"Assets/CricketArena/Editor/CricketQualityPresetsBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumMatchSetup.cs",
+"Assets/CricketArena/Editor/StadiumBuilder.cs",
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs",
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerPads.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveShell.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetGrille.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetPadding.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetShell.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadRibs.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadShell.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadStraps.mat": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerPads.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerSegmentLeft.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveFingerSegmentRight.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveRightFingerPads.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveRightShell.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingGloveShell.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetGrille.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetPadding.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingHelmetShell.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadRibs.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadShell.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs"
+],
+"Assets/_Cricket/Art/Equipment/BattingPadStraps.asset": [
+"Assets/CricketArena/Editor/CricketCharacterEquipmentBuilder.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Prefabs/Players/Materials/HiddenSlot.mat": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/Config/Players/Ayaan_Roy.asset": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/Config/Players/Tomas_Vale.asset": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs"
+],
+"Assets/CricketArena/Generated/Textures/EyeIris_Albedo.png": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+],
+"Assets/CricketArena/Generated/Textures/FabricWeave_Normal.png": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+],
+"Assets/CricketArena/Generated/Textures/LeatherPad_Normal.png": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/SkinDetail_Normal.png": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/_Cricket/CricketAnimation/Models/Players/Ayaan_Roy.prefab": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/CricketAnimation/Models/Players/Elias_Okoro.prefab": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/CricketAnimation/Models/Players/Kofi_Mensah.prefab": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/Prefabs/Players/Ayaan_Roy.prefab": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/Prefabs/Players/Elias_Okoro.prefab": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/_Cricket/Prefabs/Players/Kofi_Mensah.prefab": [
+"Assets/CricketArena/Editor/CricketCharacterPbrUpgrader.cs"
+],
+"Assets/CricketArena/Generated/Materials/CricketBallLeather_AAA.mat": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/CricketArena/Generated/Materials/CricketBallSeam_AAA.mat": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/CricketArena/Generated/CricketEquipmentMeshes.asset": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+],
+"Assets/_Cricket/Art/Equipment/CricketBallSeam_AAA.asset": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/_Cricket/Art/Equipment/CricketBallSphere_AAA.asset": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs"
+],
+"Assets/CricketArena/Generated/Textures/BallLeather_Albedo.png": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/BallLeather_Normal.png": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/BoundaryRope_Normal.png": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/HelmetShell_Normal.png": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/LeatherPad_Albedo.png": [
+"Assets/CricketArena/Editor/CricketEquipmentUpgrader.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/_Cricket/Scenes/CricketPrototype.unity": [
+"Assets/CricketArena/Editor/CricketGraphicsAudit.cs",
+"Assets/CricketArena/Editor/CricketPrototypeMerger.cs",
+"Assets/_Cricket/Editor/CricketPrototypeBuilder.cs",
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs"
+],
+"Assets/CricketArena/Generated/Sightscreen.mat": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs (filename only)",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs (filename only)"
+],
+"Assets/CricketArena/Generated/Materials/CricketAtmosphericSky.mat": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/FloodlightBeam.mat": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/BatGrip_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/BatGrip_Normal.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/BoundaryRope_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/BrushedSteel_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/BrushedSteel_Normal.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/Concrete_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/Concrete_Normal.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/RoofCladding_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/RoofCladding_Normal.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/Willow_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/Willow_Normal.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/WoodStump_Albedo.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/WoodStump_Normal.png": [
+"Assets/CricketArena/Editor/CricketGraphicsFoundationBuilder.cs",
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs"
+],
+"Assets/CricketArena/Generated/Textures/Grass_Albedo.png": [
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/Grass_Normal.png": [
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/Pitch_Albedo.png": [
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/Pitch_Mask.png": [
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/Pitch_Normal.png": [
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Textures/SponsorAtlas_Albedo.png": [
+"Assets/CricketArena/Editor/CricketPbrTextureGenerator.cs",
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/Screenshots/bowler_runup.png": [
+"Assets/CricketArena/Editor/CricketPlayModeVerifier.cs"
+],
+"Assets/Settings/PC_Renderer.asset": [
+"Assets/CricketArena/Editor/CricketQualityPresetsBuilder.cs"
+],
+"Assets/Settings/PC_RPAsset.asset": [
+"Assets/CricketArena/Editor/CricketQualityPresetsBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/CushionGold.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/CushionTeal.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/DarkConcrete.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/ExteriorGround.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/FloodlightLampArray.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/InteriorGlow.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/LedPerimeter.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/LedRibbon.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/ParkFoliage.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/PavilionStone.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/PavilionTimber.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/PitchPBR.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/SeatGold.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/SeatSlate.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/SeatTeal.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/SkylineTower.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/TintedGlass.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/TrackAsphalt.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/TurfOutfield.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/CricketArena/Generated/Materials/WhitePaint.mat": [
+"Assets/CricketArena/Editor/CricketStadiumArchitectureBuilder.cs"
+],
+"Assets/_Cricket/CricketAnimation/ScriptableObjects/CricketAnimationConfig.asset": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs",
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationRetargeter.cs",
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationSetup.cs"
+],
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/RedCricketBall.prefab": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs"
+],
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/TennisCricketBall.prefab": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs"
+],
+"Assets/_Cricket/CricketAnimation/Equipment/Ball/WhiteCricketBall.prefab": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs"
+],
+"Assets/_Cricket/CricketAnimation/Equipment/Bat/CricketBat.prefab": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs"
+],
+"Assets/_Cricket/CricketAnimation/Equipment/Stumps/Wicket.prefab": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs"
+],
+"Assets/CricketAnimation/Scenes/Cricket_Animation_Demo.unity": [
+"Assets/_Cricket/CricketAnimation/Editor/CricketAnimationBuilder.cs"
+],
+"Assets/_Cricket/Config/Players/Elias_Okoro.asset": [
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs"
+],
+"Assets/_Cricket/Config/Players/Kofi_Mensah.asset": [
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs"
+],
+"Assets/_Cricket/Config/Players/Mateo_Silva.asset": [
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs"
+],
+"Assets/_Cricket/Config/Players/Ravi_Sen.asset": [
+"Assets/_Cricket/Scripts/Gameplay/Match/CricketStadiumMatchController.cs"
+],
+"Assets/CricketArena/Generated/StadiumMeshes_CricketPrototypeStadium.asset": [
+"Assets/_Cricket/Tests/Editor/CricketVisualIntegrityEditModeTests.cs"
+]
+}
+}

@@ -1,0 +1,5716 @@
+[
+ {
+  "path": "Assets/Ball Release Point.glb",
+  "size_bytes": 224,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [],
+  "images": [],
+  "nodes": 1,
+  "meshes": 0,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/Batter Placeholder.glb",
+  "size_bytes": 4715044,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [
+   {
+    "name": "BattingPadShell",
+    "baseColorFactor": [
+     0.71056664,
+     0.6920712,
+     0.620915949,
+     1
+    ],
+    "baseColorHex": "#B5B09E",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.74,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 1,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -2
+       ],
+       "scale": [
+        2,
+        3
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingPadRibs",
+    "baseColorFactor": [
+     0.7484142,
+     0.729347169,
+     0.673859537,
+     1
+    ],
+    "baseColorHex": "#BFBAAC",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.7,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 1,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -2
+       ],
+       "scale": [
+        2,
+        3
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingPadStraps",
+    "baseColorFactor": [
+     0.00719440542,
+     0.0469641834,
+     0.06372379,
+     1
+    ],
+    "baseColorHex": "#020C10",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingGloveFingerPads",
+    "baseColorFactor": [
+     0.7484142,
+     0.729347169,
+     0.655930758,
+     1
+    ],
+    "baseColorHex": "#BFBAA7",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 1,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -1
+       ],
+       "scale": [
+        3,
+        2
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingGloveShell",
+    "baseColorFactor": [
+     0.6920712,
+     0.673859537,
+     0.6038274,
+     1
+    ],
+    "baseColorHex": "#B0AC9A",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.76,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 1,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -1
+       ],
+       "scale": [
+        2,
+        2
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingHelmetShell",
+    "baseColorFactor": [
+     0.00719440542,
+     0.0469641834,
+     0.05925351,
+     1
+    ],
+    "baseColorHex": "#020C0F",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.08,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingHelmetGrille",
+    "baseColorFactor": [
+     0.5382356,
+     0.5704816,
+     0.638283253,
+     1
+    ],
+    "baseColorHex": "#8991A3",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.86,
+    "roughnessFactor": 0.279999971,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BattingHelmetPadding",
+    "baseColorFactor": [
+     0.0116454232,
+     0.0134117408,
+     0.0173890926,
+     1
+    ],
+    "baseColorHex": "#030304",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.86,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BatWillow",
+    "baseColorFactor": [
+     0.868899465,
+     0.8073461,
+     0.71056664,
+     1
+    ],
+    "baseColorHex": "#DECEB5",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 4
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BatGrip",
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "baseColorHex": "#FFFFFF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 6,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -2
+       ],
+       "scale": [
+        2,
+        3
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Skin_0",
+    "baseColorFactor": [
+     0.27383846,
+     0.112804495,
+     0.0508759022,
+     1
+    ],
+    "baseColorHex": "#461D0D",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Mouth_1",
+    "baseColorFactor": [
+     0.083535105,
+     0.015325197,
+     0.0134117408,
+     1
+    ],
+    "baseColorHex": "#150403",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.840000033,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Skin_details_2",
+    "baseColorFactor": [
+     0.007492765,
+     0.00434156274,
+     0.0028439085,
+     0.146973863
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 0.146973863,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Eyes_3",
+    "baseColorFactor": [
+     0.673859537,
+     0.620915949,
+     0.5704816,
+     1
+    ],
+    "baseColorHex": "#AC9E91",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 7
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Eyebrows_4",
+    "baseColorFactor": [
+     0.00719440542,
+     0.00489630643,
+     0.003935938,
+     1
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Eyelashes_5",
+    "baseColorFactor": [
+     0.00719440542,
+     0.00489630643,
+     0.003935938,
+     1
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Teeth_6",
+    "baseColorFactor": [
+     0.178867444,
+     0.154872477,
+     0.119280159,
+     1
+    ],
+    "baseColorHex": "#2E271E",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.74,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Tongue_7",
+    "baseColorFactor": [
+     0.083535105,
+     0.015325197,
+     0.0134117408,
+     1
+    ],
+    "baseColorHex": "#150403",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.840000033,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Uniform_trousers_8",
+    "baseColorFactor": [
+     0.0134117408,
+     0.0300740954,
+     0.03310476,
+     1
+    ],
+    "baseColorHex": "#030808",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Football_shirt_9",
+    "baseColorFactor": [
+     0.007194355,
+     0.119279832,
+     0.139984518,
+     1
+    ],
+    "baseColorHex": "#021E24",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Football_shirt_collar_and_cuffs_10",
+    "baseColorFactor": [
+     0.00489630643,
+     0.06372379,
+     0.07828831,
+     1
+    ],
+    "baseColorHex": "#011014",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Jersey_number_outline_11",
+    "baseColorFactor": [
+     0.0100228209,
+     0.0173890926,
+     0.0272117779,
+     1
+    ],
+    "baseColorHex": "#030407",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Jersey_number_12",
+    "baseColorFactor": [
+     0.71056664,
+     0.447988421,
+     0.06372379,
+     1
+    ],
+    "baseColorHex": "#B57210",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "HiddenSlot",
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "baseColorHex": "#FFFFFF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "MASK",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Arm_guards_18",
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "baseColorHex": "#FFFFFF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Sneaker_leather_19",
+    "baseColorFactor": [
+     0.0100228209,
+     0.03310476,
+     0.039681904,
+     1
+    ],
+    "baseColorHex": "#03080A",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Sneaker_midsole_20",
+    "baseColorFactor": [
+     0.673859537,
+     0.673859537,
+     0.638283253,
+     1
+    ],
+    "baseColorHex": "#ACACA3",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Sneaker_outsole_21",
+    "baseColorFactor": [
+     0.0134117408,
+     0.015325197,
+     0.0196066462,
+     1
+    ],
+    "baseColorHex": "#030405",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Sneaker_laces_22",
+    "baseColorFactor": [
+     0.7484142,
+     0.476999849,
+     0.06372379,
+     1
+    ],
+    "baseColorHex": "#BF7A10",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Sneaker_leather_23",
+    "baseColorFactor": [
+     0.0100228209,
+     0.03310476,
+     0.039681904,
+     1
+    ],
+    "baseColorHex": "#03080A",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Ayaan_Roy_Hair_24",
+    "baseColorFactor": [
+     0.00719440542,
+     0.00489630643,
+     0.003935938,
+     1
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [
+   {
+    "index": 0,
+    "name": "LeatherPad_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#7F7FFE",
+    "mean_rgb": [
+     127,
+     127,
+     254
+    ],
+    "unique": 2001,
+    "top": [
+     {
+      "hex": "#7F80FF",
+      "pct": 1.22
+     },
+     {
+      "hex": "#8080FF",
+      "pct": 1.19
+     },
+     {
+      "hex": "#7F7FFF",
+      "pct": 1.18
+     },
+     {
+      "hex": "#807FFF",
+      "pct": 1.17
+     },
+     {
+      "hex": "#7E80FF",
+      "pct": 1.0
+     },
+     {
+      "hex": "#7F7EFF",
+      "pct": 0.99
+     }
+    ],
+    "bytes": 309897,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img0.png"
+   },
+   {
+    "index": 1,
+    "name": "LeatherPad_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#F8F3E9",
+    "mean_rgb": [
+     248,
+     243,
+     233
+    ],
+    "unique": 76,
+    "top": [
+     {
+      "hex": "#F9F4EA",
+      "pct": 8.44
+     },
+     {
+      "hex": "#F8F3E9",
+      "pct": 8.34
+     },
+     {
+      "hex": "#FAF5EB",
+      "pct": 8.11
+     },
+     {
+      "hex": "#F7F2E8",
+      "pct": 7.78
+     },
+     {
+      "hex": "#FBF6EC",
+      "pct": 6.97
+     },
+     {
+      "hex": "#F6F1E7",
+      "pct": 6.85
+     }
+    ],
+    "bytes": 216339,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img1.png"
+   },
+   {
+    "index": 2,
+    "name": "HelmetShell_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8080FE",
+    "mean_rgb": [
+     128,
+     128,
+     254
+    ],
+    "unique": 841,
+    "top": [
+     {
+      "hex": "#6F6FFD",
+      "pct": 1.52
+     },
+     {
+      "hex": "#7070FD",
+      "pct": 1.01
+     },
+     {
+      "hex": "#9090FD",
+      "pct": 0.99
+     },
+     {
+      "hex": "#6F6EFD",
+      "pct": 0.83
+     },
+     {
+      "hex": "#6E6FFD",
+      "pct": 0.83
+     },
+     {
+      "hex": "#908FFD",
+      "pct": 0.82
+     }
+    ],
+    "bytes": 262572,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img2.png"
+   },
+   {
+    "index": 3,
+    "name": "Willow_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8080FF",
+    "mean_rgb": [
+     128,
+     128,
+     255
+    ],
+    "unique": 701,
+    "top": [
+     {
+      "hex": "#7A80FF",
+      "pct": 2.5
+     },
+     {
+      "hex": "#7B80FF",
+      "pct": 2.5
+     },
+     {
+      "hex": "#8180FF",
+      "pct": 2.44
+     },
+     {
+      "hex": "#8380FF",
+      "pct": 2.43
+     },
+     {
+      "hex": "#8080FF",
+      "pct": 2.39
+     },
+     {
+      "hex": "#8480FF",
+      "pct": 2.38
+     }
+    ],
+    "bytes": 117766,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img3.png"
+   },
+   {
+    "index": 4,
+    "name": "Willow_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8F6B3F",
+    "mean_rgb": [
+     143,
+     107,
+     63
+    ],
+    "unique": 779,
+    "top": [
+     {
+      "hex": "#906C3F",
+      "pct": 2.05
+     },
+     {
+      "hex": "#916D40",
+      "pct": 1.62
+     },
+     {
+      "hex": "#8E6A3E",
+      "pct": 1.54
+     },
+     {
+      "hex": "#8D693D",
+      "pct": 1.47
+     },
+     {
+      "hex": "#8D6A3E",
+      "pct": 1.42
+     },
+     {
+      "hex": "#8C693D",
+      "pct": 1.39
+     }
+    ],
+    "bytes": 118157,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img4.png"
+   },
+   {
+    "index": 5,
+    "name": "BatGrip_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8080FA",
+    "mean_rgb": [
+     128,
+     128,
+     250
+    ],
+    "unique": 2269,
+    "top": [
+     {
+      "hex": "#8257F8",
+      "pct": 3.08
+     },
+     {
+      "hex": "#7DA8F8",
+      "pct": 3.08
+     },
+     {
+      "hex": "#7D50F6",
+      "pct": 2.76
+     },
+     {
+      "hex": "#82AFF6",
+      "pct": 2.76
+     },
+     {
+      "hex": "#9F83FB",
+      "pct": 2.29
+     },
+     {
+      "hex": "#607CFB",
+      "pct": 2.29
+     }
+    ],
+    "bytes": 160371,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img5.png"
+   },
+   {
+    "index": 6,
+    "name": "BatGrip_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#1A272C",
+    "mean_rgb": [
+     26,
+     39,
+     44
+    ],
+    "unique": 37,
+    "top": [
+     {
+      "hex": "#162126",
+      "pct": 7.79
+     },
+     {
+      "hex": "#172328",
+      "pct": 7.12
+     },
+     {
+      "hex": "#152025",
+      "pct": 6.65
+     },
+     {
+      "hex": "#18252A",
+      "pct": 6.45
+     },
+     {
+      "hex": "#151F24",
+      "pct": 6.12
+     },
+     {
+      "hex": "#19262B",
+      "pct": 5.0
+     }
+    ],
+    "bytes": 33404,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img6.png"
+   },
+   {
+    "index": 7,
+    "name": "EyeIris_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#998E89",
+    "mean_rgb": [
+     153,
+     142,
+     137
+    ],
+    "unique": 75,
+    "top": [
+     {
+      "hex": "#998F8A",
+      "pct": 59.94
+     },
+     {
+      "hex": "#998E89",
+      "pct": 7.41
+     },
+     {
+      "hex": "#998F89",
+      "pct": 5.91
+     },
+     {
+      "hex": "#9A8E89",
+      "pct": 4.6
+     },
+     {
+      "hex": "#9A8E88",
+      "pct": 4.21
+     },
+     {
+      "hex": "#9A8D88",
+      "pct": 2.59
+     }
+    ],
+    "bytes": 49142,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Batter_Placeholder.glb__img7.png"
+   }
+  ],
+  "nodes": 346,
+  "meshes": 16,
+  "textures": 8,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 2
+ },
+ {
+  "path": "Assets/Bowler Placeholder.glb",
+  "size_bytes": 4508920,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [
+   {
+    "name": "Kofi_Mensah_Skin_0",
+    "baseColorFactor": [
+     0.106538951,
+     0.03968175,
+     0.0196065474,
+     1
+    ],
+    "baseColorHex": "#1B0A05",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Mouth_1",
+    "baseColorFactor": [
+     0.083535105,
+     0.015325197,
+     0.0134117408,
+     1
+    ],
+    "baseColorHex": "#150403",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.840000033,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Skin_details_2",
+    "baseColorFactor": [
+     0.00420286739,
+     0.00250263931,
+     0.00170634652,
+     0.146973863
+    ],
+    "baseColorHex": "#010100",
+    "baseColorAlpha": 0.146973863,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Eyes_3",
+    "baseColorFactor": [
+     0.673859537,
+     0.620915949,
+     0.5704816,
+     1
+    ],
+    "baseColorHex": "#AC9E91",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 0
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Eyebrows_4",
+    "baseColorFactor": [
+     0.00719440542,
+     0.00489630643,
+     0.003935938,
+     1
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Eyelashes_5",
+    "baseColorFactor": [
+     0.00719440542,
+     0.00489630643,
+     0.003935938,
+     1
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Teeth_6",
+    "baseColorFactor": [
+     0.178867444,
+     0.154872477,
+     0.119280159,
+     1
+    ],
+    "baseColorHex": "#2E271E",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.74,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Tongue_7",
+    "baseColorFactor": [
+     0.083535105,
+     0.015325197,
+     0.0134117408,
+     1
+    ],
+    "baseColorHex": "#150403",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.840000033,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Uniform_trousers_8",
+    "baseColorFactor": [
+     0.0272117779,
+     0.0245150011,
+     0.03310476,
+     1
+    ],
+    "baseColorHex": "#070608",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Football_shirt_9",
+    "baseColorFactor": [
+     0.214041144,
+     0.0196065344,
+     0.0300739575,
+     1
+    ],
+    "baseColorHex": "#370508",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Football_shirt_collar_and_cuffs_10",
+    "baseColorFactor": [
+     0.10653922,
+     0.0134117408,
+     0.0196066462,
+     1
+    ],
+    "baseColorHex": "#1B0305",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Jersey_number_outline_11",
+    "baseColorFactor": [
+     0.0100228209,
+     0.0173890926,
+     0.0272117779,
+     1
+    ],
+    "baseColorHex": "#030407",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Jersey_number_12",
+    "baseColorFactor": [
+     0.71056664,
+     0.447988421,
+     0.06372379,
+     1
+    ],
+    "baseColorHex": "#B57210",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Arm_guards_13",
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "baseColorHex": "#FFFFFF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Sneaker_leather_14",
+    "baseColorFactor": [
+     0.0272117779,
+     0.0196066462,
+     0.0245150011,
+     1
+    ],
+    "baseColorHex": "#070506",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Sneaker_midsole_15",
+    "baseColorFactor": [
+     0.673859537,
+     0.673859537,
+     0.638283253,
+     1
+    ],
+    "baseColorHex": "#ACACA3",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Sneaker_outsole_16",
+    "baseColorFactor": [
+     0.0134117408,
+     0.015325197,
+     0.0196066462,
+     1
+    ],
+    "baseColorHex": "#030405",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Sneaker_laces_17",
+    "baseColorFactor": [
+     0.7484142,
+     0.476999849,
+     0.06372379,
+     1
+    ],
+    "baseColorHex": "#BF7A10",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Sneaker_leather_18",
+    "baseColorFactor": [
+     0.0272117779,
+     0.0196066462,
+     0.0245150011,
+     1
+    ],
+    "baseColorHex": "#070506",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Kofi_Mensah_Buzz_cut_19",
+    "baseColorFactor": [
+     0.00719440542,
+     0.00489630643,
+     0.003935938,
+     1
+    ],
+    "baseColorHex": "#020101",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [
+   {
+    "index": 0,
+    "name": "EyeIris_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#998E89",
+    "mean_rgb": [
+     153,
+     142,
+     137
+    ],
+    "unique": 75,
+    "top": [
+     {
+      "hex": "#998F8A",
+      "pct": 59.94
+     },
+     {
+      "hex": "#998E89",
+      "pct": 7.41
+     },
+     {
+      "hex": "#998F89",
+      "pct": 5.91
+     },
+     {
+      "hex": "#9A8E89",
+      "pct": 4.6
+     },
+     {
+      "hex": "#9A8E88",
+      "pct": 4.21
+     },
+     {
+      "hex": "#9A8D88",
+      "pct": 2.59
+     }
+    ],
+    "bytes": 49142,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Bowler_Placeholder.glb__img0.png"
+   },
+   {
+    "index": 1,
+    "name": "LeatherPad_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#7F7FFE",
+    "mean_rgb": [
+     127,
+     127,
+     254
+    ],
+    "unique": 2001,
+    "top": [
+     {
+      "hex": "#7F80FF",
+      "pct": 1.22
+     },
+     {
+      "hex": "#8080FF",
+      "pct": 1.19
+     },
+     {
+      "hex": "#7F7FFF",
+      "pct": 1.18
+     },
+     {
+      "hex": "#807FFF",
+      "pct": 1.17
+     },
+     {
+      "hex": "#7E80FF",
+      "pct": 1.0
+     },
+     {
+      "hex": "#7F7EFF",
+      "pct": 0.99
+     }
+    ],
+    "bytes": 309897,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Bowler_Placeholder.glb__img1.png"
+   }
+  ],
+  "nodes": 106,
+  "meshes": 1,
+  "textures": 2,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/Cricket Cinematic Post Process.glb",
+  "size_bytes": 220,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [],
+  "images": [],
+  "nodes": 1,
+  "meshes": 0,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/Cricket Prototype Game.glb",
+  "size_bytes": 204,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [],
+  "images": [],
+  "nodes": 1,
+  "meshes": 0,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/Cricket Stadium Match Controller.glb",
+  "size_bytes": 224,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [],
+  "images": [],
+  "nodes": 1,
+  "meshes": 0,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Ball/Cricket_Ball_Red.glb",
+  "size_bytes": 17388,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Ball_Red_Leather",
+    "baseColorFactor": [
+     0.6,
+     0.08,
+     0.1,
+     1.0
+    ],
+    "baseColorHex": "#99141A",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.38,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Ball_Red_Seam",
+    "baseColorFactor": [
+     0.95,
+     0.93,
+     0.88,
+     1.0
+    ],
+    "baseColorHex": "#F2EDE0",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.7,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Ball/Cricket_Ball_Tennis.glb",
+  "size_bytes": 17400,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Ball_Tennis_Leather",
+    "baseColorFactor": [
+     0.78,
+     0.9,
+     0.18,
+     1.0
+    ],
+    "baseColorHex": "#C7E62E",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.38,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Ball_Tennis_Seam",
+    "baseColorFactor": [
+     0.96,
+     0.96,
+     0.94,
+     1.0
+    ],
+    "baseColorHex": "#F5F5F0",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.7,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Ball/Cricket_Ball_White.glb",
+  "size_bytes": 17396,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Ball_White_Leather",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.38,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Ball_White_Seam",
+    "baseColorFactor": [
+     0.15,
+     0.42,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#266B33",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.7,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Bat/Cricket_Bat.glb",
+  "size_bytes": 5380,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Bat_Grip",
+    "baseColorFactor": [
+     0.12,
+     0.12,
+     0.14,
+     1.0
+    ],
+    "baseColorHex": "#1F1F24",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.85,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Bat_Willow",
+    "baseColorFactor": [
+     0.88,
+     0.75,
+     0.55,
+     1.0
+    ],
+    "baseColorHex": "#E0BF8C",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/ProtectiveGear/Cricket_BattingGloves.glb",
+  "size_bytes": 3064,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "BattingGloves",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.5,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/ProtectiveGear/Cricket_BattingPads.glb",
+  "size_bytes": 3036,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Pads_White",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.93,
+     1.0
+    ],
+    "baseColorHex": "#F2F2ED",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/ProtectiveGear/Cricket_Helmet.glb",
+  "size_bytes": 12568,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Helmet_Shell",
+    "baseColorFactor": [
+     0.08,
+     0.2,
+     0.44,
+     1.0
+    ],
+    "baseColorHex": "#143370",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.3,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Helmet_Grille",
+    "baseColorFactor": [
+     0.75,
+     0.76,
+     0.78,
+     1.0
+    ],
+    "baseColorHex": "#BFC2C7",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.8,
+    "roughnessFactor": 0.25,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/ProtectiveGear/Cricket_LegGuard.glb",
+  "size_bytes": 2116,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "LegGuard",
+    "baseColorFactor": [
+     0.92,
+     0.92,
+     0.9,
+     1.0
+    ],
+    "baseColorHex": "#EBEBE6",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/ProtectiveGear/Cricket_Shoes.glb",
+  "size_bytes": 3028,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "CricketShoes",
+    "baseColorFactor": [
+     0.96,
+     0.96,
+     0.97,
+     1.0
+    ],
+    "baseColorHex": "#F5F5F7",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.42,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/ProtectiveGear/Cricket_WicketkeepingGloves.glb",
+  "size_bytes": 3068,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "WKGloves",
+    "baseColorFactor": [
+     0.12,
+     0.48,
+     0.28,
+     1.0
+    ],
+    "baseColorHex": "#1F7A47",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Stumps/Cricket_Bail.glb",
+  "size_bytes": 2464,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Bail_Wood",
+    "baseColorFactor": [
+     0.85,
+     0.7,
+     0.48,
+     1.0
+    ],
+    "baseColorHex": "#D9B27A",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Stumps/Cricket_Stump_Single.glb",
+  "size_bytes": 2708,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Stump_Wood",
+    "baseColorFactor": [
+     0.9,
+     0.78,
+     0.56,
+     1.0
+    ],
+    "baseColorHex": "#E6C78F",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.42,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Equipment/Stumps/Cricket_Stumps_Set.glb",
+  "size_bytes": 5652,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Stump_Wood",
+    "baseColorFactor": [
+     0.9,
+     0.78,
+     0.56,
+     1.0
+    ],
+    "baseColorHex": "#E6C78F",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.42,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 1,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Batsman/Cricket_Batsman_LH.glb",
+  "size_bytes": 86636,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Batsman_LH_Jersey",
+    "baseColorFactor": [
+     0.1,
+     0.3,
+     0.66,
+     1.0
+    ],
+    "baseColorHex": "#1A4CA8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_LH_Trousers",
+    "baseColorFactor": [
+     0.08,
+     0.24,
+     0.56,
+     1.0
+    ],
+    "baseColorHex": "#143D8F",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_LH_Skin",
+    "baseColorFactor": [
+     0.84,
+     0.66,
+     0.52,
+     1.0
+    ],
+    "baseColorHex": "#D6A885",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_LH_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_LH_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_LH_Accent",
+    "baseColorFactor": [
+     0.95,
+     0.68,
+     0.05,
+     1.0
+    ],
+    "baseColorHex": "#F2AD0D",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Batsman/Cricket_Batsman_RH.glb",
+  "size_bytes": 86564,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Batsman_RH_Jersey",
+    "baseColorFactor": [
+     0.95,
+     0.94,
+     0.91,
+     1.0
+    ],
+    "baseColorHex": "#F2F0E8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_RH_Trousers",
+    "baseColorFactor": [
+     0.95,
+     0.94,
+     0.91,
+     1.0
+    ],
+    "baseColorHex": "#F2F0E8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_RH_Skin",
+    "baseColorFactor": [
+     0.76,
+     0.56,
+     0.42,
+     1.0
+    ],
+    "baseColorHex": "#C28F6B",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_RH_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_RH_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Batsman_RH_Accent",
+    "baseColorFactor": [
+     0.08,
+     0.24,
+     0.48,
+     1.0
+    ],
+    "baseColorHex": "#143D7A",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Batsman/Cricket_NonStriker_Batsman.glb",
+  "size_bytes": 86740,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_NonStriker_Batsman_Jersey",
+    "baseColorFactor": [
+     0.95,
+     0.94,
+     0.91,
+     1.0
+    ],
+    "baseColorHex": "#F2F0E8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_NonStriker_Batsman_Trousers",
+    "baseColorFactor": [
+     0.95,
+     0.94,
+     0.91,
+     1.0
+    ],
+    "baseColorHex": "#F2F0E8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_NonStriker_Batsman_Skin",
+    "baseColorFactor": [
+     0.62,
+     0.43,
+     0.31,
+     1.0
+    ],
+    "baseColorHex": "#9E6E4F",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_NonStriker_Batsman_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_NonStriker_Batsman_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_NonStriker_Batsman_Accent",
+    "baseColorFactor": [
+     0.08,
+     0.24,
+     0.48,
+     1.0
+    ],
+    "baseColorHex": "#143D7A",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Bowler/Cricket_FastBowler.glb",
+  "size_bytes": 67784,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_FastBowler_Jersey",
+    "baseColorFactor": [
+     0.09,
+     0.42,
+     0.25,
+     1.0
+    ],
+    "baseColorHex": "#176B40",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_FastBowler_Trousers",
+    "baseColorFactor": [
+     0.07,
+     0.34,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#125733",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_FastBowler_Skin",
+    "baseColorFactor": [
+     0.72,
+     0.52,
+     0.38,
+     1.0
+    ],
+    "baseColorHex": "#B88561",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_FastBowler_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_FastBowler_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_FastBowler_Accent",
+    "baseColorFactor": [
+     0.94,
+     0.83,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#F0D433",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Bowler/Cricket_SpinBowler.glb",
+  "size_bytes": 76108,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_SpinBowler_Jersey",
+    "baseColorFactor": [
+     0.09,
+     0.42,
+     0.25,
+     1.0
+    ],
+    "baseColorHex": "#176B40",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_SpinBowler_Trousers",
+    "baseColorFactor": [
+     0.07,
+     0.34,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#125733",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_SpinBowler_Skin",
+    "baseColorFactor": [
+     0.68,
+     0.48,
+     0.36,
+     1.0
+    ],
+    "baseColorHex": "#AD7A5C",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_SpinBowler_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_SpinBowler_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_SpinBowler_Accent",
+    "baseColorFactor": [
+     0.94,
+     0.83,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#F0D433",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Fielder/Cricket_Fielder_Diving.glb",
+  "size_bytes": 67864,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Fielder_Diving_Jersey",
+    "baseColorFactor": [
+     0.1,
+     0.3,
+     0.66,
+     1.0
+    ],
+    "baseColorHex": "#1A4CA8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Diving_Trousers",
+    "baseColorFactor": [
+     0.08,
+     0.24,
+     0.56,
+     1.0
+    ],
+    "baseColorHex": "#143D8F",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Diving_Skin",
+    "baseColorFactor": [
+     0.58,
+     0.39,
+     0.27,
+     1.0
+    ],
+    "baseColorHex": "#946345",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Diving_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Diving_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Diving_Accent",
+    "baseColorFactor": [
+     0.95,
+     0.68,
+     0.05,
+     1.0
+    ],
+    "baseColorHex": "#F2AD0D",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Fielder/Cricket_Fielder_Regular.glb",
+  "size_bytes": 76112,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Fielder_Regular_Jersey",
+    "baseColorFactor": [
+     0.09,
+     0.42,
+     0.25,
+     1.0
+    ],
+    "baseColorHex": "#176B40",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Regular_Trousers",
+    "baseColorFactor": [
+     0.07,
+     0.34,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#125733",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Regular_Skin",
+    "baseColorFactor": [
+     0.74,
+     0.54,
+     0.4,
+     1.0
+    ],
+    "baseColorHex": "#BD8A66",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Regular_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Regular_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Fielder_Regular_Accent",
+    "baseColorFactor": [
+     0.94,
+     0.83,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#F0D433",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Players/Cricket_Player_Base_ODIKit_Blue.glb",
+  "size_bytes": 76280,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Player_Base_ODIKit_Blue_Jersey",
+    "baseColorFactor": [
+     0.1,
+     0.3,
+     0.66,
+     1.0
+    ],
+    "baseColorHex": "#1A4CA8",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_ODIKit_Blue_Trousers",
+    "baseColorFactor": [
+     0.08,
+     0.24,
+     0.56,
+     1.0
+    ],
+    "baseColorHex": "#143D8F",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_ODIKit_Blue_Skin",
+    "baseColorFactor": [
+     0.64,
+     0.45,
+     0.32,
+     1.0
+    ],
+    "baseColorHex": "#A37352",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_ODIKit_Blue_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_ODIKit_Blue_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_ODIKit_Blue_Accent",
+    "baseColorFactor": [
+     0.95,
+     0.68,
+     0.05,
+     1.0
+    ],
+    "baseColorHex": "#F2AD0D",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Players/Cricket_Player_Base_T20Kit_Red.glb",
+  "size_bytes": 67948,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Player_Base_T20Kit_Red_Jersey",
+    "baseColorFactor": [
+     0.72,
+     0.12,
+     0.14,
+     1.0
+    ],
+    "baseColorHex": "#B81F24",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_T20Kit_Red_Trousers",
+    "baseColorFactor": [
+     0.16,
+     0.16,
+     0.18,
+     1.0
+    ],
+    "baseColorHex": "#29292E",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_T20Kit_Red_Skin",
+    "baseColorFactor": [
+     0.82,
+     0.63,
+     0.49,
+     1.0
+    ],
+    "baseColorHex": "#D1A17D",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_T20Kit_Red_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_T20Kit_Red_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_T20Kit_Red_Accent",
+    "baseColorFactor": [
+     0.96,
+     0.82,
+     0.18,
+     1.0
+    ],
+    "baseColorHex": "#F5D12E",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Players/Cricket_Player_Base_TestKit.glb",
+  "size_bytes": 76152,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Player_Base_TestKit_Jersey",
+    "baseColorFactor": [
+     0.96,
+     0.95,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F5F2EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_TestKit_Trousers",
+    "baseColorFactor": [
+     0.96,
+     0.95,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F5F2EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_TestKit_Skin",
+    "baseColorFactor": [
+     0.76,
+     0.56,
+     0.42,
+     1.0
+    ],
+    "baseColorHex": "#C28F6B",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_TestKit_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_TestKit_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Player_Base_TestKit_Accent",
+    "baseColorFactor": [
+     0.1,
+     0.3,
+     0.18,
+     1.0
+    ],
+    "baseColorHex": "#1A4C2E",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Umpire/Cricket_Umpire.glb",
+  "size_bytes": 74040,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Umpire_Jersey",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Umpire_Trousers",
+    "baseColorFactor": [
+     0.14,
+     0.16,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#242933",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Umpire_Skin",
+    "baseColorFactor": [
+     0.78,
+     0.58,
+     0.45,
+     1.0
+    ],
+    "baseColorHex": "#C79473",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Umpire_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Umpire_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Umpire_Accent",
+    "baseColorFactor": [
+     0.14,
+     0.16,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#242933",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/CricketAnimation/Models/Wicketkeeper/Cricket_Wicketkeeper.glb",
+  "size_bytes": 86676,
+  "asset": {
+   "version": "2.0",
+   "generator": "CricketAnimationAssetPack Generator 1.0"
+  },
+  "materials": [
+   {
+    "name": "Cricket_Wicketkeeper_Jersey",
+    "baseColorFactor": [
+     0.09,
+     0.42,
+     0.25,
+     1.0
+    ],
+    "baseColorHex": "#176B40",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.78,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Wicketkeeper_Trousers",
+    "baseColorFactor": [
+     0.07,
+     0.34,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#125733",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Wicketkeeper_Skin",
+    "baseColorFactor": [
+     0.8,
+     0.6,
+     0.46,
+     1.0
+    ],
+    "baseColorHex": "#CC9975",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.55,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Wicketkeeper_Shoes",
+    "baseColorFactor": [
+     0.95,
+     0.95,
+     0.96,
+     1.0
+    ],
+    "baseColorHex": "#F2F2F5",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.45,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Wicketkeeper_Gear",
+    "baseColorFactor": [
+     0.94,
+     0.94,
+     0.92,
+     1.0
+    ],
+    "baseColorHex": "#F0F0EB",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.05,
+    "roughnessFactor": 0.4,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Cricket_Wicketkeeper_Accent",
+    "baseColorFactor": [
+     0.94,
+     0.83,
+     0.2,
+     1.0
+    ],
+    "baseColorHex": "#F0D433",
+    "baseColorAlpha": 1.0,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [],
+  "nodes": 30,
+  "meshes": 1,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 1
+ },
+ {
+  "path": "Assets/Main Camera.glb",
+  "size_bytes": 496,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [],
+  "images": [],
+  "nodes": 2,
+  "meshes": 0,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/Stadium.glb",
+  "size_bytes": 20798148,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [
+   {
+    "name": "TurfOutfield",
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "baseColorHex": "#FFFFFF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 0
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "PitchPBR",
+    "baseColorFactor": [
+     0.91140765,
+     0.868899465,
+     0.787412345,
+     1
+    ],
+    "baseColorHex": "#E8DEC9",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 1
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "CreasePaint",
+    "baseColorFactor": [
+     0.8900055,
+     0.8900055,
+     0.827571,
+     1
+    ],
+    "baseColorHex": "#E3E3D3",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.9,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Wood",
+    "baseColorFactor": [
+     0.827571,
+     0.787412345,
+     0.71056664,
+     1
+    ],
+    "baseColorHex": "#D3C9B5",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.76,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 3
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "BoundaryRope",
+    "baseColorFactor": [
+     0.868899465,
+     0.8480884,
+     0.8073461,
+     1
+    ],
+    "baseColorHex": "#DED8CE",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.840000033,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 5
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "CushionTeal",
+    "baseColorFactor": [
+     0.00489630643,
+     0.10653922,
+     0.13286832,
+     1
+    ],
+    "baseColorHex": "#011B22",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 7,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        0
+       ],
+       "scale": [
+        2,
+        1
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "CushionGold",
+    "baseColorFactor": [
+     0.6038274,
+     0.318546832,
+     0.0173890926,
+     1
+    ],
+    "baseColorHex": "#9A5104",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.659999967,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 7,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        0
+       ],
+       "scale": [
+        2,
+        1
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "TrackAsphalt",
+    "baseColorFactor": [
+     0.0272117779,
+     0.0300740954,
+     0.0363064632,
+     1
+    ],
+    "baseColorHex": "#070809",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 9,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -17
+       ],
+       "scale": [
+        18,
+        18
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "RoofTruss",
+    "baseColorFactor": [
+     0.06372379,
+     0.083535105,
+     0.10653922,
+     1
+    ],
+    "baseColorHex": "#10151B",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.75,
+    "roughnessFactor": 0.62,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 11,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -3
+       ],
+       "scale": [
+        4,
+        4
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "LedPerimeter",
+    "baseColorFactor": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "baseColorHex": "#FFFFFF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 12
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Concrete",
+    "baseColorFactor": [
+     0.673859537,
+     0.6920712,
+     0.729347169,
+     1
+    ],
+    "baseColorHex": "#ACB0BA",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.840000033,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 9,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -11
+       ],
+       "scale": [
+        12,
+        12
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "DarkConcrete",
+    "baseColorFactor": [
+     0.162647188,
+     0.178867444,
+     0.204901814,
+     1
+    ],
+    "baseColorHex": "#292E34",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.86,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 9,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -13
+       ],
+       "scale": [
+        14,
+        14
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Metal",
+    "baseColorFactor": [
+     0.5382356,
+     0.5704816,
+     0.638283253,
+     1
+    ],
+    "baseColorHex": "#8991A3",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.78,
+    "roughnessFactor": 0.56,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 11,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -5
+       ],
+       "scale": [
+        6,
+        6
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "TintedGlass",
+    "baseColorFactor": [
+     0.0116454232,
+     0.0272117779,
+     0.0469641834,
+     1
+    ],
+    "baseColorHex": "#03070C",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.18,
+    "roughnessFactor": 0.100000024,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "SeatTeal",
+    "baseColorFactor": [
+     0.00489630643,
+     0.09462962,
+     0.119280159,
+     1
+    ],
+    "baseColorHex": "#01181E",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.64,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "SeatSlate",
+    "baseColorFactor": [
+     0.0173890926,
+     0.0245150011,
+     0.039681904,
+     1
+    ],
+    "baseColorHex": "#04060A",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.68,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "SeatGold",
+    "baseColorFactor": [
+     0.5382356,
+     0.27383846,
+     0.0173890926,
+     1
+    ],
+    "baseColorHex": "#894604",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.64,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "RoofMetal",
+    "baseColorFactor": [
+     0.5704816,
+     0.638283253,
+     0.6920712,
+     1
+    ],
+    "baseColorHex": "#91A3B0",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.65,
+    "roughnessFactor": 0.539999962,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 14,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -5
+       ],
+       "scale": [
+        24,
+        6
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "PavilionStone",
+    "baseColorFactor": [
+     0.476999849,
+     0.4623614,
+     0.420033336,
+     1
+    ],
+    "baseColorHex": "#7A766B",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.82,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 9,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -7
+       ],
+       "scale": [
+        8,
+        8
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "PavilionTimber",
+    "baseColorFactor": [
+     0.195994154,
+     0.08898153,
+     0.0300740954,
+     1
+    ],
+    "baseColorHex": "#321708",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.72,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 16,
+     "extensions": {
+      "KHR_texture_transform": {
+       "offset": [
+        0,
+        -1
+       ],
+       "scale": [
+        6,
+        2
+       ]
+      }
+     }
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "InteriorGlow",
+    "baseColorFactor": [
+     0.0469641834,
+     0.0363064632,
+     0.02198094,
+     1
+    ],
+    "baseColorHex": "#0C0906",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.8,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "Sightscreen",
+    "baseColorFactor": [
+     0.827571,
+     0.827571,
+     0.7677688,
+     1
+    ],
+    "baseColorHex": "#D3D3C4",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.86,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "LedRibbon",
+    "baseColorFactor": [
+     0.827571,
+     0.91140765,
+     1,
+     1
+    ],
+    "baseColorHex": "#D3E8FF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 1.0,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": {
+     "index": 12
+    },
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "ExteriorGround",
+    "baseColorFactor": [
+     0.0116454232,
+     0.02198094,
+     0.00854038,
+     1
+    ],
+    "baseColorHex": "#030602",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.94,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "SkylineTower",
+    "baseColorFactor": [
+     0.03310476,
+     0.0469641834,
+     0.0732389539,
+     1
+    ],
+    "baseColorHex": "#080C13",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0.25,
+    "roughnessFactor": 0.580000043,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "ParkFoliage",
+    "baseColorFactor": [
+     0.0116454232,
+     0.0469641834,
+     0.00854038,
+     1
+    ],
+    "baseColorHex": "#030C02",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.92,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   },
+   {
+    "name": "FloodlightLampArray",
+    "baseColorFactor": [
+     0.827571,
+     0.8900055,
+     1,
+     1
+    ],
+    "baseColorHex": "#D3E3FF",
+    "baseColorAlpha": 1,
+    "metallicFactor": 0,
+    "roughnessFactor": 0.5,
+    "emissiveFactor": [
+     0,
+     0,
+     0
+    ],
+    "emissiveHex": "#000000",
+    "baseColorTexture": null,
+    "alphaMode": "OPAQUE",
+    "doubleSided": false
+   }
+  ],
+  "images": [
+   {
+    "index": 0,
+    "name": "Grass_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     1024,
+     1024
+    ],
+    "mean_hex": "#224E15",
+    "mean_rgb": [
+     34,
+     78,
+     21
+    ],
+    "unique": 121,
+    "top": [
+     {
+      "hex": "#224E15",
+      "pct": 9.89
+     },
+     {
+      "hex": "#214C14",
+      "pct": 8.89
+     },
+     {
+      "hex": "#204B14",
+      "pct": 7.38
+     },
+     {
+      "hex": "#224F15",
+      "pct": 5.64
+     },
+     {
+      "hex": "#234F15",
+      "pct": 5.28
+     },
+     {
+      "hex": "#214D14",
+      "pct": 4.78
+     }
+    ],
+    "bytes": 693148,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img0.png"
+   },
+   {
+    "index": 1,
+    "name": "Pitch_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     1024,
+     2048
+    ],
+    "mean_hex": "#8D7450",
+    "mean_rgb": [
+     141,
+     116,
+     80
+    ],
+    "unique": 4739,
+    "top": [
+     {
+      "hex": "#917551",
+      "pct": 2.31
+     },
+     {
+      "hex": "#907450",
+      "pct": 2.1
+     },
+     {
+      "hex": "#947752",
+      "pct": 1.72
+     },
+     {
+      "hex": "#957853",
+      "pct": 1.72
+     },
+     {
+      "hex": "#937752",
+      "pct": 1.62
+     },
+     {
+      "hex": "#927651",
+      "pct": 1.52
+     }
+    ],
+    "bytes": 1645607,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img1.png"
+   },
+   {
+    "index": 2,
+    "name": "WoodStump_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#7F80FF",
+    "mean_rgb": [
+     127,
+     128,
+     255
+    ],
+    "unique": 115,
+    "top": [
+     {
+      "hex": "#8A80FF",
+      "pct": 3.9
+     },
+     {
+      "hex": "#757FFF",
+      "pct": 3.59
+     },
+     {
+      "hex": "#8A7FFF",
+      "pct": 3.34
+     },
+     {
+      "hex": "#7580FF",
+      "pct": 3.34
+     },
+     {
+      "hex": "#8980FF",
+      "pct": 2.8
+     },
+     {
+      "hex": "#767FFF",
+      "pct": 2.78
+     }
+    ],
+    "bytes": 65875,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img2.png"
+   },
+   {
+    "index": 3,
+    "name": "WoodStump_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8B6D41",
+    "mean_rgb": [
+     139,
+     109,
+     65
+    ],
+    "unique": 92,
+    "top": [
+     {
+      "hex": "#14334D",
+      "pct": 15.82
+     },
+     {
+      "hex": "#8F6636",
+      "pct": 6.23
+     },
+     {
+      "hex": "#B0874C",
+      "pct": 5.94
+     },
+     {
+      "hex": "#C28F1F",
+      "pct": 4.3
+     },
+     {
+      "hex": "#AF864C",
+      "pct": 3.51
+     },
+     {
+      "hex": "#906736",
+      "pct": 2.98
+     }
+    ],
+    "bytes": 97747,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img3.png"
+   },
+   {
+    "index": 4,
+    "name": "BoundaryRope_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     128
+    ],
+    "mean_hex": "#7F7FFE",
+    "mean_rgb": [
+     127,
+     127,
+     254
+    ],
+    "unique": 1002,
+    "top": [
+     {
+      "hex": "#7572FE",
+      "pct": 0.72
+     },
+     {
+      "hex": "#8A8FFE",
+      "pct": 0.72
+     },
+     {
+      "hex": "#7570FE",
+      "pct": 0.71
+     },
+     {
+      "hex": "#8A8EFE",
+      "pct": 0.7
+     },
+     {
+      "hex": "#7571FE",
+      "pct": 0.69
+     },
+     {
+      "hex": "#8A8DFE",
+      "pct": 0.68
+     }
+    ],
+    "bytes": 81359,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img4.png"
+   },
+   {
+    "index": 5,
+    "name": "BoundaryRope_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     128
+    ],
+    "mean_hex": "#7C8389",
+    "mean_rgb": [
+     124,
+     131,
+     137
+    ],
+    "unique": 562,
+    "top": [
+     {
+      "hex": "#153264",
+      "pct": 3.59
+     },
+     {
+      "hex": "#122C57",
+      "pct": 3.3
+     },
+     {
+      "hex": "#153265",
+      "pct": 2.99
+     },
+     {
+      "hex": "#F4F1E4",
+      "pct": 2.58
+     },
+     {
+      "hex": "#132D5A",
+      "pct": 2.19
+     },
+     {
+      "hex": "#132C58",
+      "pct": 2.1
+     }
+    ],
+    "bytes": 66474,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img5.png"
+   },
+   {
+    "index": 6,
+    "name": "LeatherPad_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#7F7FFE",
+    "mean_rgb": [
+     127,
+     127,
+     254
+    ],
+    "unique": 2001,
+    "top": [
+     {
+      "hex": "#7F80FF",
+      "pct": 1.22
+     },
+     {
+      "hex": "#8080FF",
+      "pct": 1.19
+     },
+     {
+      "hex": "#7F7FFF",
+      "pct": 1.18
+     },
+     {
+      "hex": "#807FFF",
+      "pct": 1.17
+     },
+     {
+      "hex": "#7E80FF",
+      "pct": 1.0
+     },
+     {
+      "hex": "#7F7EFF",
+      "pct": 0.99
+     }
+    ],
+    "bytes": 309897,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img6.png"
+   },
+   {
+    "index": 7,
+    "name": "LeatherPad_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#F8F3E9",
+    "mean_rgb": [
+     248,
+     243,
+     233
+    ],
+    "unique": 76,
+    "top": [
+     {
+      "hex": "#F9F4EA",
+      "pct": 8.44
+     },
+     {
+      "hex": "#F8F3E9",
+      "pct": 8.34
+     },
+     {
+      "hex": "#FAF5EB",
+      "pct": 8.11
+     },
+     {
+      "hex": "#F7F2E8",
+      "pct": 7.78
+     },
+     {
+      "hex": "#FBF6EC",
+      "pct": 6.97
+     },
+     {
+      "hex": "#F6F1E7",
+      "pct": 6.85
+     }
+    ],
+    "bytes": 216339,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img7.png"
+   },
+   {
+    "index": 8,
+    "name": "Concrete_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#7F80FD",
+    "mean_rgb": [
+     127,
+     128,
+     253
+    ],
+    "unique": 11827,
+    "top": [
+     {
+      "hex": "#8080FF",
+      "pct": 0.62
+     },
+     {
+      "hex": "#807FFF",
+      "pct": 0.62
+     },
+     {
+      "hex": "#7F7FFF",
+      "pct": 0.61
+     },
+     {
+      "hex": "#7F80FF",
+      "pct": 0.59
+     },
+     {
+      "hex": "#807EFF",
+      "pct": 0.58
+     },
+     {
+      "hex": "#7F81FF",
+      "pct": 0.57
+     }
+    ],
+    "bytes": 431076,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img8.png"
+   },
+   {
+    "index": 9,
+    "name": "Concrete_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#797D83",
+    "mean_rgb": [
+     121,
+     125,
+     131
+    ],
+    "unique": 212,
+    "top": [
+     {
+      "hex": "#7D8188",
+      "pct": 4.43
+     },
+     {
+      "hex": "#7E8289",
+      "pct": 4.37
+     },
+     {
+      "hex": "#797D83",
+      "pct": 4.24
+     },
+     {
+      "hex": "#7C8087",
+      "pct": 4.23
+     },
+     {
+      "hex": "#7F838A",
+      "pct": 4.06
+     },
+     {
+      "hex": "#787C82",
+      "pct": 4.05
+     }
+    ],
+    "bytes": 249538,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img9.png"
+   },
+   {
+    "index": 10,
+    "name": "BrushedSteel_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8080FF",
+    "mean_rgb": [
+     128,
+     128,
+     255
+    ],
+    "unique": 983,
+    "top": [
+     {
+      "hex": "#7F80FF",
+      "pct": 1.75
+     },
+     {
+      "hex": "#8080FF",
+      "pct": 1.75
+     },
+     {
+      "hex": "#807FFF",
+      "pct": 1.72
+     },
+     {
+      "hex": "#7F7FFF",
+      "pct": 1.71
+     },
+     {
+      "hex": "#8081FF",
+      "pct": 1.69
+     },
+     {
+      "hex": "#807EFF",
+      "pct": 1.66
+     }
+    ],
+    "bytes": 227872,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img10.png"
+   },
+   {
+    "index": 11,
+    "name": "BrushedSteel_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#9DA5AD",
+    "mean_rgb": [
+     157,
+     165,
+     173
+    ],
+    "unique": 83,
+    "top": [
+     {
+      "hex": "#9DA4AC",
+      "pct": 3.9
+     },
+     {
+      "hex": "#9CA3AB",
+      "pct": 3.9
+     },
+     {
+      "hex": "#9CA4AB",
+      "pct": 3.81
+     },
+     {
+      "hex": "#A1A9B1",
+      "pct": 3.78
+     },
+     {
+      "hex": "#A0A8B0",
+      "pct": 3.78
+     },
+     {
+      "hex": "#9BA3AA",
+      "pct": 3.76
+     }
+    ],
+    "bytes": 209675,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img11.png"
+   },
+   {
+    "index": 12,
+    "name": "SponsorAtlas_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     2048,
+     512
+    ],
+    "mean_hex": "#565F5D",
+    "mean_rgb": [
+     86,
+     95,
+     93
+    ],
+    "unique": 14,
+    "top": [
+     {
+      "hex": "#F7F7FA",
+      "pct": 14.1
+     },
+     {
+      "hex": "#141721",
+      "pct": 13.77
+     },
+     {
+      "hex": "#610D14",
+      "pct": 13.48
+     },
+     {
+      "hex": "#0A3D29",
+      "pct": 13.27
+     },
+     {
+      "hex": "#0A1F47",
+      "pct": 13.18
+     },
+     {
+      "hex": "#F5F0E6",
+      "pct": 4.4
+     }
+    ],
+    "bytes": 32272,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img12.png"
+   },
+   {
+    "index": 13,
+    "name": "RoofCladding_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#7F80FB",
+    "mean_rgb": [
+     127,
+     128,
+     251
+    ],
+    "unique": 708,
+    "top": [
+     {
+      "hex": "#5C80FA",
+      "pct": 2.18
+     },
+     {
+      "hex": "#A380FA",
+      "pct": 2.16
+     },
+     {
+      "hex": "#5C7FFA",
+      "pct": 2.09
+     },
+     {
+      "hex": "#A37FFA",
+      "pct": 2.07
+     },
+     {
+      "hex": "#A280FA",
+      "pct": 1.1
+     },
+     {
+      "hex": "#5D80FA",
+      "pct": 1.09
+     }
+    ],
+    "bytes": 86608,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img13.png"
+   },
+   {
+    "index": 14,
+    "name": "RoofCladding_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#B8BFC6",
+    "mean_rgb": [
+     184,
+     191,
+     198
+    ],
+    "unique": 32,
+    "top": [
+     {
+      "hex": "#C6CDD5",
+      "pct": 9.16
+     },
+     {
+      "hex": "#B0B7BE",
+      "pct": 6.1
+     },
+     {
+      "hex": "#C3CBD2",
+      "pct": 6.1
+     },
+     {
+      "hex": "#C5CDD5",
+      "pct": 6.1
+     },
+     {
+      "hex": "#BEC5CD",
+      "pct": 6.1
+     },
+     {
+      "hex": "#C0C7CF",
+      "pct": 6.1
+     }
+    ],
+    "bytes": 7010,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img14.png"
+   },
+   {
+    "index": 15,
+    "name": "Willow_Normal.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8080FF",
+    "mean_rgb": [
+     128,
+     128,
+     255
+    ],
+    "unique": 701,
+    "top": [
+     {
+      "hex": "#7A80FF",
+      "pct": 2.5
+     },
+     {
+      "hex": "#7B80FF",
+      "pct": 2.5
+     },
+     {
+      "hex": "#8180FF",
+      "pct": 2.44
+     },
+     {
+      "hex": "#8380FF",
+      "pct": 2.43
+     },
+     {
+      "hex": "#8080FF",
+      "pct": 2.39
+     },
+     {
+      "hex": "#8480FF",
+      "pct": 2.38
+     }
+    ],
+    "bytes": 117766,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img15.png"
+   },
+   {
+    "index": 16,
+    "name": "Willow_Albedo.png",
+    "mimeType": "image/png",
+    "uri": "",
+    "size": [
+     512,
+     512
+    ],
+    "mean_hex": "#8F6B3F",
+    "mean_rgb": [
+     143,
+     107,
+     63
+    ],
+    "unique": 779,
+    "top": [
+     {
+      "hex": "#906C3F",
+      "pct": 2.05
+     },
+     {
+      "hex": "#916D40",
+      "pct": 1.62
+     },
+     {
+      "hex": "#8E6A3E",
+      "pct": 1.54
+     },
+     {
+      "hex": "#8D693D",
+      "pct": 1.47
+     },
+     {
+      "hex": "#8D6A3E",
+      "pct": 1.42
+     },
+     {
+      "hex": "#8C693D",
+      "pct": 1.39
+     }
+    ],
+    "bytes": 118157,
+    "extracted": "C:\\Users\\apela\\AppData\\Local\\Temp\\opencode\\cricket_audit\\glb_images\\Stadium.glb__img16.png"
+   }
+  ],
+  "nodes": 124,
+  "meshes": 44,
+  "textures": 17,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ },
+ {
+  "path": "Assets/Sun.glb",
+  "size_bytes": 600,
+  "asset": {
+   "version": "2.0",
+   "generator": "Unity 6000.7.0f1 glTFast 6.22.0"
+  },
+  "materials": [],
+  "images": [],
+  "nodes": 2,
+  "meshes": 0,
+  "textures": 0,
+  "has_vertex_color": false,
+  "animations": 0,
+  "skins": 0
+ }
+]

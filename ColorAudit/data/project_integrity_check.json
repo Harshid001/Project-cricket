@@ -1,0 +1,77 @@
+{
+ "checked_at": "2026-12-19 13:38:47",
+ "roots": [
+  "Assets",
+  "Packages",
+  "ProjectSettings"
+ ],
+ "baseline_files": 3397,
+ "current_files": 3399,
+ "changed_files": [
+  {
+   "path": "Assets/Screenshots/GroundingAudit/ground_after_bowler.png",
+   "baseline_sha256": "9CE8003E9E6BD29DAE828AE61F098BB974E71409FF10F77D8287C48E5D0CA168",
+   "baseline_bytes": 923374,
+   "current_sha256": "D94F58492C82E3D660108EF6AD41833449987F2AC11C3CB6B3C4B54C173F1C16",
+   "current_bytes": 1336566,
+   "mtime": "2026-12-19 12:29:50"
+  },
+  {
+   "path": "Assets/Screenshots/GroundingAudit/ground_after_outfield.png",
+   "baseline_sha256": "4FAC42A11410AED4438BD802BD6D9C1BAE32F9E2A99A233E0EF547B6B8CABC09",
+   "baseline_bytes": 1147415,
+   "current_sha256": "ECF324D1821FDF3F63D047A66E17F8DF8047A24AA6FEC27770D6A3DB9C17DC5E",
+   "current_bytes": 1523575,
+   "mtime": "2026-12-19 12:29:50"
+  },
+  {
+   "path": "Assets/Screenshots/GroundingAudit/ground_after_outfield_close.png",
+   "baseline_sha256": "A79FFFCE8C8B0013140871F7D2F4A51A75B6C1BEB00FC40F5405B0FAE2C8CED5",
+   "baseline_bytes": 1051984,
+   "current_sha256": "4FA0CEBAA7F18C9C63E62C7836FD6760A1563144D9354FAD449BF7AE250B9DA1",
+   "current_bytes": 1513396,
+   "mtime": "2026-12-19 11:57:33"
+  },
+  {
+   "path": "Assets/Screenshots/GroundingAudit/ground_after_wicketkeeper.png",
+   "baseline_sha256": "D07B7B7ED9A3DE6E6EEA151E8F5E5D9239043C9F50C8F30948A36153C18086D2",
+   "baseline_bytes": 1293675,
+   "current_sha256": "FEAD7AB19034BD7BF8685159E9FE38A56C2181C53553C1AB0FEAF573299E3E53",
+   "current_bytes": 1316906,
+   "mtime": "2026-12-19 12:24:25"
+  },
+  {
+   "path": "Assets/_Cricket/Scripts/Presentation/CricketPlayerAppearanceApplier.cs",
+   "baseline_sha256": "28E727D452B89825F65D87F4AAD993E7CCF6824824CE17F4C27D73B47B680605",
+   "baseline_bytes": 47072,
+   "current_sha256": "21339732CE38BA1EF5E19ABD460F5A89CCC6B4C6E52424C556DF64DF5D7262A3",
+   "current_bytes": 60304,
+   "mtime": "2026-12-19 13:29:19"
+  },
+  {
+   "path": "Assets/_Cricket/Scripts/Presentation/CricketProceduralPlayer.cs",
+   "baseline_sha256": "6997A779FB17143824F973D898CB4B72134770770CEE39D431515989E22C31A0",
+   "baseline_bytes": 55431,
+   "current_sha256": "4573345EB17F2C586887F5742930212F13C7B252FAC395941DD18010A4FB25FC",
+   "current_bytes": 55840,
+   "mtime": "2026-12-19 12:05:06"
+  }
+ ],
+ "added_files": [
+  {
+   "path": "Assets/Screenshots/GroundingAudit/ground_after_slip.png",
+   "bytes": 1434192,
+   "sha256": "E7D00D17B1C24A08758CBC7B36FBE58D53DC879FF64E01BABC9606B5C980FD3C",
+   "mtime": "2026-12-19 12:24:25"
+  },
+  {
+   "path": "Assets/Screenshots/GroundingAudit/ground_after_slip.png.meta",
+   "bytes": 3144,
+   "sha256": "353A0664C9E64586A3556EE739F701D14B770797A7C03DE878DB08040379D3FA",
+   "mtime": "2026-12-19 12:34:08"
+  }
+ ],
+ "removed_files": [],
+ "changed_by_this_audit": 0,
+ "note": "Audit made zero write operations to the Unity project directories. Any entries above are concurrent external modifications (external process / live Unity Editor) observed between the baseline snapshot (2026-12-19 12:04:57) and the checked_at time. This audit only wrote inside the sibling ColorAudit/ folder and the OS temp workspace."
+}

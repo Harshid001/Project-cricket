@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TurfOutfield
+  m_Shader: {fileID: 4800000, guid: f812ba4d8f251784a8624f7fb93989d0, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 655ed1f9730fa824e99a02ffb2b4f816, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 42d45b16d0835354baf10f5a2ed9c785, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BacklitStrength: 0.18
+    - _BumpScale: 0.9
+    - _CrossStripeStrength: 0.032
+    - _DetailScale: 0.19
+    - _DetailScale2: 0.043
+    - _StripeContrast: 0.145
+    - _StripeWidth: 6.2
+    - _WearStrength: 0.18
+    m_Colors:
+    - _BacklitColor: {r: 0.42, g: 0.64, b: 0.18, a: 1}
+    - _DryPatchColor: {r: 0.96, g: 0.89, b: 0.62, a: 1}
+    - _LushColor: {r: 0.84, g: 0.95, b: 0.78, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

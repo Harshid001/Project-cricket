@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4466353e5085e3e4abfeb66b2de7f37f, type: 3}
+  m_Name: Yorker
+  m_EditorClassIdentifier: 
+  deliveryName: Yorker
+  bowlerType: 0
+  speedMetersPerSecond: 38
+  pitchLengthMeters: 1.6
+  pitchLineMeters: -0.04
+  bounceHeight: 0.046
+  swingStrength: 0.15
+  spinStrength: 0.1
+  lateralSwingSign: -1

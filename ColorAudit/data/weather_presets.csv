@@ -1,0 +1,79 @@
+﻿preset,enum,field,label,hex,r,g,b,alpha,rgba,source_line
+ClearAfternoon,0,sunColor,Sun Color,#FFF2DE,255,242,222,1.0,1.0 0.95 0.87 1.0,531
+ClearAfternoon,0,skyTop,Sky Zenith (Top),#2159B8,33,89,184,1.0,0.13 0.35 0.72 1.0,534
+ClearAfternoon,0,skyMid,Sky Mid,#5796DE,87,150,222,1.0,0.34 0.59 0.87 1.0,535
+ClearAfternoon,0,skyHorizon,Sky Horizon,#B3D4ED,179,212,237,1.0,0.7 0.83 0.93 1.0,536
+ClearAfternoon,0,skyGround,Sky Ground Bounce,#333D29,51,61,41,1.0,0.2 0.24 0.16 1.0,537
+ClearAfternoon,0,sunDiscColor,Sun Disc,#FFF2D1,255,242,209,1.0,1.0 0.95 0.82 1.0,538
+ClearAfternoon,0,sunHaloColor,Sun Halo,#FFDBA8,255,219,168,1.0,1.0 0.86 0.66 1.0,539
+ClearAfternoon,0,cloudShadow,Cloud Shadow Tint,#ADBDD1,173,189,209,1.0,0.68 0.74 0.82 1.0,540
+ClearAfternoon,0,cloudLight,Cloud Lit Color,#FFFCF5,255,252,245,1.0,1.0 0.99 0.96 1.0,541
+ClearAfternoon,0,ambientSky,Ambient Sky,#85ADE6,133,173,230,1.0,0.52 0.68 0.9 1.0,547
+ClearAfternoon,0,ambientEquator,Ambient Equator,#617357,97,115,87,1.0,0.38 0.45 0.34 1.0,548
+ClearAfternoon,0,ambientGround,Ambient Ground,#38402B,56,64,43,1.0,0.22 0.25 0.17 1.0,549
+ClearAfternoon,0,fogColor,Fog Color,#ADC9E6,173,201,230,1.0,0.68 0.79 0.9 1.0,550
+OvercastCloudy,1,sunColor,Sun Color,#EBF2FF,235,242,255,1.0,0.92 0.95 1.0 1.0,360
+OvercastCloudy,1,skyTop,Sky Zenith (Top),#526680,82,102,128,1.0,0.32 0.4 0.5 1.0,363
+OvercastCloudy,1,skyMid,Sky Mid,#7A8A9E,122,138,158,1.0,0.48 0.54 0.62 1.0,364
+OvercastCloudy,1,skyHorizon,Sky Horizon,#A3B0BD,163,176,189,1.0,0.64 0.69 0.74 1.0,365
+OvercastCloudy,1,skyGround,Sky Ground Bounce,#333B30,51,59,48,1.0,0.2 0.23 0.19 1.0,366
+OvercastCloudy,1,sunDiscColor,Sun Disc,#E6EBF5,230,235,245,1.0,0.9 0.92 0.96 1.0,367
+OvercastCloudy,1,sunHaloColor,Sun Halo,#BFC9D9,191,201,217,1.0,0.75 0.79 0.85 1.0,368
+OvercastCloudy,1,cloudShadow,Cloud Shadow Tint,#75808F,117,128,143,1.0,0.46 0.5 0.56 1.0,369
+OvercastCloudy,1,cloudLight,Cloud Lit Color,#C7D1DB,199,209,219,1.0,0.78 0.82 0.86 1.0,370
+OvercastCloudy,1,ambientSky,Ambient Sky,#8F9EB3,143,158,179,1.0,0.56 0.62 0.7 1.0,376
+OvercastCloudy,1,ambientEquator,Ambient Equator,#616B66,97,107,102,1.0,0.38 0.42 0.4 1.0,377
+OvercastCloudy,1,ambientGround,Ambient Ground,#333829,51,56,41,1.0,0.2 0.22 0.16 1.0,378
+OvercastCloudy,1,fogColor,Fog Color,#9EABB8,158,171,184,1.0,0.62 0.67 0.72 1.0,379
+GoldenSunset,2,sunColor,Sun Color,#FFA85C,255,168,92,1.0,1.0 0.66 0.36 1.0,394
+GoldenSunset,2,skyTop,Sky Zenith (Top),#243D7A,36,61,122,1.0,0.14 0.24 0.48 1.0,397
+GoldenSunset,2,skyMid,Sky Mid,#756180,117,97,128,1.0,0.46 0.38 0.5 1.0,398
+GoldenSunset,2,skyHorizon,Sky Horizon,#F28F4D,242,143,77,1.0,0.95 0.56 0.3 1.0,399
+GoldenSunset,2,skyGround,Sky Ground Bounce,#33291F,51,41,31,1.0,0.2 0.16 0.12 1.0,400
+GoldenSunset,2,sunDiscColor,Sun Disc,#FFC76B,255,199,107,1.0,1.0 0.78 0.42 1.0,401
+GoldenSunset,2,sunHaloColor,Sun Halo,#FF8538,255,133,56,1.0,1.0 0.52 0.22 1.0,402
+GoldenSunset,2,cloudShadow,Cloud Shadow Tint,#6B4D61,107,77,97,1.0,0.42 0.3 0.38 1.0,403
+GoldenSunset,2,cloudLight,Cloud Lit Color,#FFB370,255,179,112,1.0,1.0 0.7 0.44 1.0,404
+GoldenSunset,2,ambientSky,Ambient Sky,#70668C,112,102,140,1.0,0.44 0.4 0.55 1.0,410
+GoldenSunset,2,ambientEquator,Ambient Equator,#7A5C47,122,92,71,1.0,0.48 0.36 0.28 1.0,411
+GoldenSunset,2,ambientGround,Ambient Ground,#33291C,51,41,28,1.0,0.2 0.16 0.11 1.0,412
+GoldenSunset,2,fogColor,Fog Color,#C28C6B,194,140,107,1.0,0.76 0.55 0.42 1.0,413
+DuskTwilight,3,sunColor,Sun Color,#F08A57,240,138,87,1.0,0.94 0.54 0.34 1.0,428
+DuskTwilight,3,skyTop,Sky Zenith (Top),#0A1438,10,20,56,1.0,0.04 0.08 0.22 1.0,431
+DuskTwilight,3,skyMid,Sky Mid,#242957,36,41,87,1.0,0.14 0.16 0.34 1.0,432
+DuskTwilight,3,skyHorizon,Sky Horizon,#7A4D57,122,77,87,1.0,0.48 0.3 0.34 1.0,433
+DuskTwilight,3,skyGround,Sky Ground Bounce,#12141A,18,20,26,1.0,0.07 0.08 0.1 1.0,434
+DuskTwilight,3,sunDiscColor,Sun Disc,#FF9E52,255,158,82,1.0,1.0 0.62 0.32 1.0,435
+DuskTwilight,3,sunHaloColor,Sun Halo,#D96B42,217,107,66,1.0,0.85 0.42 0.26 1.0,436
+DuskTwilight,3,cloudShadow,Cloud Shadow Tint,#292942,41,41,66,1.0,0.16 0.16 0.26 1.0,437
+DuskTwilight,3,cloudLight,Cloud Lit Color,#AD6B61,173,107,97,1.0,0.68 0.42 0.38 1.0,438
+DuskTwilight,3,ambientSky,Ambient Sky,#2E385C,46,56,92,1.0,0.18 0.22 0.36 1.0,444
+DuskTwilight,3,ambientEquator,Ambient Equator,#2E2938,46,41,56,1.0,0.18 0.16 0.22 1.0,445
+DuskTwilight,3,ambientGround,Ambient Ground,#12140F,18,20,15,1.0,0.07 0.08 0.06 1.0,446
+DuskTwilight,3,fogColor,Fog Color,#3D3347,61,51,71,1.0,0.24 0.2 0.28 1.0,447
+NightFloodlit,4,sunColor,Sun Color,#8CADF2,140,173,242,1.0,0.55 0.68 0.95 1.0,462
+NightFloodlit,4,skyTop,Sky Zenith (Top),#03050E,3,5,14,1.0,0.012 0.02 0.055 1.0,465
+NightFloodlit,4,skyMid,Sky Mid,#060916,6,9,22,1.0,0.022 0.036 0.085 1.0,466
+NightFloodlit,4,skyHorizon,Sky Horizon,#0E1322,14,19,34,1.0,0.055 0.075 0.135 1.0,467
+NightFloodlit,4,skyGround,Sky Ground Bounce,#040506,4,5,6,1.0,0.015 0.018 0.025 1.0,468
+NightFloodlit,4,sunDiscColor,Sun Disc,#B3CCFF,179,204,255,1.0,0.7 0.8 1.0 1.0,469
+NightFloodlit,4,sunHaloColor,Sun Halo,#334773,51,71,115,1.0,0.2 0.28 0.45 1.0,470
+NightFloodlit,4,cloudShadow,Cloud Shadow Tint,#080A14,8,10,20,1.0,0.03 0.04 0.08 1.0,471
+NightFloodlit,4,cloudLight,Cloud Lit Color,#171C2E,23,28,46,1.0,0.09 0.11 0.18 1.0,472
+NightFloodlit,4,ambientSky,Ambient Sky,#1C243D,28,36,61,1.0,0.11 0.14 0.24 1.0,478
+NightFloodlit,4,ambientEquator,Ambient Equator,#161A26,22,26,38,1.0,0.085 0.1 0.15 1.0,479
+NightFloodlit,4,ambientGround,Ambient Ground,#090B08,9,11,8,1.0,0.035 0.042 0.032 1.0,480
+NightFloodlit,4,fogColor,Fog Color,#0A0E1A,10,14,26,1.0,0.04 0.055 0.1 1.0,481
+LightRain,5,sunColor,Sun Color,#D6E3F5,214,227,245,1.0,0.84 0.89 0.96 1.0,496
+LightRain,5,skyTop,Sky Zenith (Top),#334257,51,66,87,1.0,0.2 0.26 0.34 1.0,499
+LightRain,5,skyMid,Sky Mid,#526173,82,97,115,1.0,0.32 0.38 0.45 1.0,500
+LightRain,5,skyHorizon,Sky Horizon,#758594,117,133,148,1.0,0.46 0.52 0.58 1.0,501
+LightRain,5,skyGround,Sky Ground Bounce,#242B24,36,43,36,1.0,0.14 0.17 0.14 1.0,502
+LightRain,5,sunDiscColor,Sun Disc,#D1DBEB,209,219,235,1.0,0.82 0.86 0.92 1.0,503
+LightRain,5,sunHaloColor,Sun Halo,#A6B3C7,166,179,199,1.0,0.65 0.7 0.78 1.0,504
+LightRain,5,cloudShadow,Cloud Shadow Tint,#475261,71,82,97,1.0,0.28 0.32 0.38 1.0,505
+LightRain,5,cloudLight,Cloud Lit Color,#8C99A8,140,153,168,1.0,0.55 0.6 0.66 1.0,506
+LightRain,5,ambientSky,Ambient Sky,#758599,117,133,153,1.0,0.46 0.52 0.6 1.0,512
+LightRain,5,ambientEquator,Ambient Equator,#525C59,82,92,89,1.0,0.32 0.36 0.35 1.0,513
+LightRain,5,ambientGround,Ambient Ground,#292E21,41,46,33,1.0,0.16 0.18 0.13 1.0,514
+LightRain,5,fogColor,Fog Color,#738291,115,130,145,1.0,0.45 0.51 0.57 1.0,515
